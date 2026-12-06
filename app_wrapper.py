@@ -170,11 +170,11 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 <body>
 <main class="wrap">
 <header>
-  <div class="brand"><div class="logo">PJ</div><div><h1>POMP NET MOHAMMAD</h1><div class="sub">💙━━━━━━━━━━━━━━━━━━💙<br>🚀 PompNet | MoeinVenom · پنل مدیریت و اشتراک</div></div></div>
-  <div class="badge">پیش‌نمایش فقط‌خواندنی · READ ONLY</div>
+  <div class="brand"><div class="logo">PM</div><div><h1>POMP NET MOHAMMAD</h1><div class="sub">💙━━━━━━━━━━━━━━━━━━💙<br>🚀 PompNet | MoeinVenom · پنل مدیریت و اشتراک</div></div></div>
+  <div class="badge">نمایش اطلاعات · READ ONLY</div>
 </header>
 <section class="hero">
-  <h2>داشبورد نمایشی سوپر جینکس</h2>
+  <h2>داشبورد اختصاصی POMP NET MOHAMMAD</h2>
   <p>این صفحه فقط آمار تجمیعی پردازش فعلی پنل را نمایش می‌دهد. ساخت، حذف، ویرایش کاربر یا تغییر تنظیمات از این صفحه انجام نمی‌شود و داشبورد اصلی دست‌نخورده باقی می‌ماند.</p>
   <div class="actions"><a class="btn" href="/dashboard">ورود به داشبورد اصلی</a><a class="btn secondary" href="/health">بررسی سلامت سرویس</a></div>
 </section>

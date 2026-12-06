@@ -122,7 +122,7 @@ def main():
 
     config_items = []
     for index, config_host in enumerate(config_hosts, start=1):
-        config_name = f"⚡👑 POMPNET-MOEINVENOM-{index:02d}"
+        config_name = f"👑💎 POMP NET MOHAMMAD • {index:02d}"
         config_value = generate_vless_link(
             uid, config_host, remark=config_name,
             protocol=snapshot.get("protocol", DEFAULT_PROTOCOL),
@@ -149,7 +149,7 @@ def main():
     block = block.replace(data_anchor, data_replacement, 1)
 
     config_section = '''  <div class="pn-subscription-live">
-    <div><strong>اشتراک زندهٔ POMP NET</strong><small>دریافت مستقیم از مسیر اصلی /sub/{uid}؛ خروجی هستهٔ فعال، نه دادهٔ نمونه</small></div>
+    <div><strong>👑💎 POMP NET MOHAMMAD</strong><small>دریافت مستقیم از مسیر اصلی /sub/{uid}؛ خروجی هستهٔ فعال، نه دادهٔ نمونه</small></div>
     <a class="pn-config-btn pn-sub-download" href="{sub_e}" target="_blank" rel="noopener">دریافت اشتراک واقعی ↗</a>
   </div>
   <div class="pn-config-toolbar"><span>کانفیگ‌های ساخته‌شده از اطلاعات همین کاربر</span><button type="button" class="pn-config-btn pn-copy-all" data-config="{all_config_attr}" onclick="copyConfig(this)">کپی همه</button></div>

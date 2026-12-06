@@ -6,8 +6,8 @@ import re
 import tempfile
 
 MAIN = Path("/app/main.py")
-MARKER = "POMP NET SUPER JINX INFO PAGE"
-# POMP NET JINX PASS ARTWORK V2
+MARKER = "PompNet | MoeinVenom INFO PAGE"
+# POMP NET POMPNET PASS ARTWORK V2
 
 SUB_PATTERN = re.compile(
     r'@app\.get\(\s*["\']/sub/\{uuid\}["\'].*?'
@@ -33,7 +33,7 @@ def main():
 
     original = MAIN.read_text(encoding="utf-8")
     if MARKER in original:
-        print("POMP NET SUPER JINX INFO PAGE: ALREADY INSTALLED")
+        print("PompNet | MoeinVenom INFO PAGE: ALREADY INSTALLED")
         return
 
     sub_match = SUB_PATTERN.search(original)
@@ -63,22 +63,22 @@ def main():
     login_js_source = login_js_path.read_text(encoding="utf-8")
     logo_match = re.search(r"const logoSvg = [\x60]([\s\S]*?)[\x60];", login_js_source)
     if not logo_match:
-        raise SystemExit("SAFE STOP: SUPER JINX logo SVG was not found")
+        raise SystemExit("SAFE STOP: PompNet | MoeinVenom logo SVG was not found")
     logo_b64 = base64.b64encode(logo_match.group(1).encode("utf-8")).decode("ascii")
     logo_html = (
-        '<div class="brand-mark pompnet-sub-mark" aria-label="POMP NET SUPER JINX">'
-        '<img alt="نشان تصویری POMP NET SUPER JINX" '
+        '<div class="brand-mark pompnet-sub-mark" aria-label="PompNet | MoeinVenom">'
+        '<img alt="نشان تصویری PompNet | MoeinVenom" '
         'src="data:image/svg+xml;base64,' + logo_b64 + '"></div>'
     )
 
     replacements = {
         '<div class="brand-mark">AHB</div>': logo_html,
         'snapshot.get("label", "AHB Panel")': 'snapshot.get("label", "POMP NET MOHAMMAD")',
-        '<title>{label} | AHB PANEL</title>': '<title>{label} | POMP NET MOHAMMAD — SUPER JINX</title>',
-        '<div class="brand-name">PANEL</div>': '<div class="brand-name">NET · SUPER JINX</div>',
+        '<title>{label} | AHB PANEL</title>': '<title>{label} | 🚀 PompNet | MoeinVenom</title>',
+        '<div class="brand-name">PANEL</div>': '<div class="brand-name">NET · PompNet | MoeinVenom</div>',
         '<div class="brand-sub">اتصال سریع، بدون محدودیت</div>': '<div class="brand-sub">POMP NET MOHAMMAD</div>',
-        '<h1>طرح ویژه</h1>': '<h1>اشتراک SUPER JINX</h1>',
-        '<b>AHB PANEL</b>': '<b>POMP NET MOHAMMAD — SUPER JINX</b>',
+        '<h1>طرح ویژه</h1>': '<h1>اشتراک PompNet | MoeinVenom</h1>',
+        '<b>AHB PANEL</b>': '<b>🚀 PompNet | MoeinVenom</b>',
     }
 
     for old, new in replacements.items():
@@ -92,7 +92,7 @@ def main():
         re.S,
     )
     replacement_section = """  <section class="card section">
-    <div class="section-title"><h2>پروفایل اتصال واقعی</h2><span>JINX CONNECTION</span></div>
+    <div class="section-title"><h2>پروفایل اتصال واقعی</h2><span>POMPNET CONNECTION</span></div>
     <div class="fields">
       <div class="field"><span class="field-label">پروتکل</span><span class="field-value">{protocol}</span></div>
       <div class="field"><span class="field-label">پورت اتصال</span><span class="field-value">{escape_html(str(snapshot.get("port", 443)))}</span></div>
@@ -122,7 +122,7 @@ def main():
 
     config_items = []
     for index, config_host in enumerate(config_hosts, start=1):
-        config_name = f"⚡👑 POMP-NET-MOHAMMAD-SUPER-JINX-{index:02d}"
+        config_name = f"⚡👑 POMPNET-MOEINVENOM-{index:02d}"
         config_value = generate_vless_link(
             uid, config_host, remark=config_name,
             protocol=snapshot.get("protocol", DEFAULT_PROTOCOL),
@@ -168,7 +168,7 @@ def main():
 
     theme_css = r"""
 
-/* POMP NET SUPER JINX REAL CONFIG LIST */
+/* PompNet | MoeinVenom REAL CONFIG LIST */
 .pn-config-toolbar{{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;color:#b8accb;font-size:11px}}
 .pn-config-list{{display:grid;gap:9px}}
 .pn-config-row{{display:flex;align-items:center;gap:11px;min-width:0;padding:12px;border:1px solid rgba(139,53,255,.20);border-radius:16px;background:linear-gradient(110deg,rgba(139,53,255,.09),rgba(22,140,255,.045)),rgba(5,5,12,.72)}}
@@ -190,7 +190,7 @@ def main():
 @media(max-width:430px){{.pn-config-row{{gap:7px;padding:9px}}.pn-config-index{{flex-basis:29px;height:31px}}.pn-config-main strong{{font-size:10px}}.pn-config-btn{{padding:8px 9px;font-size:9px}}}}
 
 
-/* SUPER JINX · image-led subscription header and real account cards */
+/* PompNet | MoeinVenom · image-led subscription header and real account cards */
 .top{{padding:12px 14px;border:1px solid rgba(139,53,255,.22);border-radius:20px;background:linear-gradient(110deg,rgba(12,9,24,.96),rgba(5,9,20,.96));box-shadow:0 15px 42px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.05)}}
 .hero{{position:relative;isolation:isolate;border:1px solid rgba(139,53,255,.34);box-shadow:0 22px 68px rgba(0,0,0,.38),0 0 40px rgba(139,53,255,.10),inset 0 1px rgba(255,255,255,.07)}}
 .hero:before{{content:"";position:absolute;inset:0;z-index:-1;opacity:.48;background:radial-gradient(ellipse at 82% 18%,rgba(22,140,255,.28),transparent 34%),radial-gradient(ellipse at 12% 88%,rgba(139,53,255,.25),transparent 40%),linear-gradient(120deg,transparent 35%,rgba(255,255,255,.025) 50%,transparent 65%)}}
@@ -204,7 +204,7 @@ def main():
 @media(max-width:700px){{.brand-mark{{width:88px;height:48px;border-radius:13px}}.top{{padding:10px;border-radius:16px}}.hero-grid{{grid-template-columns:1fr 116px;gap:10px}}.ring{{width:112px;height:112px}}.hero h1{{font-size:23px}}}}
 @media(max-width:430px){{.hero-grid{{grid-template-columns:1fr 92px}}.ring{{width:90px;height:90px}}.brand-name{{font-size:10px;letter-spacing:1px}}.brand-sub{{font-size:9px}}}}
 
-/* POMP NET SUPER JINX INFO PAGE */
+/* PompNet | MoeinVenom INFO PAGE */
 :root{{--bg:#050509;--card:rgba(17,12,31,.94);--card2:rgba(20,13,37,.88);--line:rgba(139,53,255,.24);--text:#f7f4ff;--muted:#a99cbd;--blue:#168cff;--purple:#8b35ff;--pink:#8b35ff;--green:#16e6a0}}
 body{{background:radial-gradient(900px 500px at 8% -10%,rgba(139,53,255,.20),transparent 58%),radial-gradient(700px 500px at 100% 12%,rgba(22,140,255,.14),transparent 58%),#050509}}
 .brand-mark{{width:112px;height:58px;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:16px;background:linear-gradient(140deg,rgba(139,53,255,.14),rgba(22,140,255,.12));border:1px solid rgba(139,53,255,.28);box-shadow:0 0 28px rgba(139,53,255,.18)}}
@@ -236,8 +236,8 @@ body{{background:radial-gradient(900px 500px at 8% -10%,rgba(139,53,255,.20),tra
     if sub_hash_before != sub_hash_after:
         raise SystemExit("SAFE STOP: /sub/{uuid} route changed")
 
-    if '/pass/{uid}' not in updated or 'JINX CONNECTION' not in updated or 'pompnet-sub-mark' not in updated:
-        raise SystemExit("SAFE STOP: JINX PASS UI validation failed")
+    if '/pass/{uid}' not in updated or 'POMPNET CONNECTION' not in updated or 'pompnet-sub-mark' not in updated:
+        raise SystemExit("SAFE STOP: POMPNET PASS UI validation failed")
 
     with tempfile.TemporaryDirectory(prefix="pompnet-jinx-check-") as folder:
         candidate = Path(folder) / "main.py"
@@ -247,7 +247,7 @@ body{{background:radial-gradient(900px 500px at 8% -10%,rgba(139,53,255,.20),tra
     atomic_write(MAIN, updated)
     py_compile.compile(str(MAIN), doraise=True)
 
-    print("POMP NET SUPER JINX INFO PAGE: OK")
+    print("PompNet | MoeinVenom INFO PAGE: OK")
     print("READ-ONLY /info PAGE DESIGN: UPDATED")
     print("ALIAS /pass/{uid}: ADDED")
     print("REAL /sub/{uuid} ROUTE: HASH-PRESERVED")

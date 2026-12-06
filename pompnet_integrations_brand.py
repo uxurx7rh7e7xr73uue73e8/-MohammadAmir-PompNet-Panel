@@ -149,7 +149,7 @@ def patch_news():
     saved = json.loads(NEWS.read_text(encoding="utf-8"))
     if (
         "@ahb_panel" in saved["message"]
-        or "POMP NET MOHAMMAD" not in saved["title"]
+        or "PompNet | MoeinVenom" not in saved["title"]
         or "@pompnet" not in saved["message"]
         or "@NovaTunneli" not in saved["message"]
     ):

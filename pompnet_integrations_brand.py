@@ -52,7 +52,7 @@ def patch_bot():
             ('BOT_NAME_EN = "AHB BOT"', 'BOT_NAME_EN = "POMP NET MOHAMMAD"'),
             (
                 'description=f"{BOT_NAME} ({BOT_NAME_EN}) — مدیریت کامل پنل AHBPanel از تلگرام",',
-                'description=f"{BOT_NAME} — {BOT_NAME_EN} | مدیریت پنل اختصاصی محمد از تلگرام | @pompnet",',
+                'description=f"{BOT_NAME} — {BOT_NAME_EN} | مدیریت پنل اختصاصی محمد از تلگرام",',
             ),
             (
                 'desc="از ای اچ بی بات"',
@@ -79,7 +79,6 @@ def patch_bot():
         f"🟢 ساخت و مدیریت کانفیگ‌ها\\n"
         f"📊 آمار زنده · 🔌 اتصالات\\n"
         f"📢 عضویت اجباری · 🗂 مدیریت ساب\\n\\n"
-        f"📣 کانال رسمی: @pompnet\\n"
         f"🛟 پشتیبانی: @NovaTunneli\\n\\n"
         f"از منوی زیر یک بخش را انتخاب کنید:"
     )
@@ -104,7 +103,6 @@ def patch_bot():
         'BOT_NAME_EN = "POMP NET MOHAMMAD"',
         "👑💎 POMP NET MOHAMMAD — ",
         "مدیریت واقعی پنل از تلگرام",
-        "@pompnet",
         "@NovaTunneli",
         "مدیریت پنل اختصاصی محمد از تلگرام",
     )
@@ -141,8 +139,6 @@ def patch_news():
 
     if "پشتیبانی: @NovaTunneli" not in message:
         message = message.rstrip() + "\n\nپشتیبانی: @NovaTunneli"
-    if "@pompnet" not in message:
-        message = message.rstrip() + "\nکانال رسمی: @pompnet"
 
     data["message"] = message
     atomic_write(NEWS, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
@@ -155,7 +151,6 @@ def patch_news():
     if (
         "@ahb_panel" in saved["message"]
         or any(old in saved["title"] + saved["message"] for old in forbidden)
-        or "@pompnet" not in saved["message"]
         or "@NovaTunneli" not in saved["message"]
     ):
         raise SystemExit("SAFE STOP: generic Telegram news validation failed")

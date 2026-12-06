@@ -1,4 +1,4 @@
-/* POMP NET MOHAMMAD — SUPER JINX
+/* 🚀 PompNet | MoeinVenom
    Premium login artwork. Authentication and setup requests remain untouched.
 */
 (function () {
@@ -56,14 +56,14 @@
     if (!anchor || !anchor.parentNode) return;
     const brand = document.createElement("section");
     brand.id = "pompnet-login-brand";
-    brand.setAttribute("aria-label", "POMP NET MOHAMMAD SUPER JINX");
+    brand.setAttribute("aria-label", "POMP NET MOHAMMAD PompNet | MoeinVenom");
     brand.innerHTML = `
       <div class="pompnet-logo-circle">
-        <img src="${logoImage}" alt="نشان تصویری اختصاصی POMP NET SUPER JINX">
+        <img src="${logoImage}" alt="نشان تصویری اختصاصی PompNet | MoeinVenom">
       </div>
       <div class="pompnet-login-title">
         <span class="pompnet-title-main">POMP NET MOHAMMAD</span>
-        <span class="pompnet-title-brand">SUPER JINX</span>
+        <span class="pompnet-title-brand">🚀 PompNet | MoeinVenom</span>
       </div>
       <div class="pompnet-login-credit">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</div>
       <div class="pompnet-login-caption">درگاه امن مدیریت کاربران، کانفیگ‌ها و اشتراک‌ها</div>

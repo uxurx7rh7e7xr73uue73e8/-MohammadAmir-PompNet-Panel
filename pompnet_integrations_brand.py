@@ -49,18 +49,18 @@ def patch_bot():
     if MARKER not in source:
         changes = (
             ('BOT_NAME = "ای اچ بی بات"', 'BOT_NAME = "POMP NET MOHAMMAD"'),
-            ('BOT_NAME_EN = "AHB BOT"', 'BOT_NAME_EN = "PompNet | MoeinVenom"'),
+            ('BOT_NAME_EN = "AHB BOT"', 'BOT_NAME_EN = "POMP NET MOHAMMAD"'),
             (
                 'description=f"{BOT_NAME} ({BOT_NAME_EN}) — مدیریت کامل پنل AHBPanel از تلگرام",',
                 'description=f"{BOT_NAME} — {BOT_NAME_EN} | مدیریت پنل اختصاصی محمد از تلگرام | @pompnet",',
             ),
             (
                 'desc="از ای اچ بی بات"',
-                'desc="از 🚀 PompNet | MoeinVenom"',
+                'desc="از 👑💎 POMP NET MOHAMMAD"',
             ),
             (
                 'label = data.get("label") or "px-" + os.urandom(3).hex()',
-                'label = data.get("label") or "⚡👑 POMPNET-MOEINVENOM-" + os.urandom(3).hex().upper()',
+                'label = data.get("label") or "👑💎 POMP NET MOHAMMAD — " + os.urandom(3).hex().upper()',
             ),
         )
         for old, new in changes:
@@ -101,8 +101,8 @@ def patch_bot():
     required = (
         MARKER,
         'BOT_NAME = "POMP NET MOHAMMAD"',
-        'BOT_NAME_EN = "PompNet | MoeinVenom"',
-        "⚡👑 POMPNET-MOEINVENOM-",
+        'BOT_NAME_EN = "POMP NET MOHAMMAD"',
+        "👑💎 POMP NET MOHAMMAD — ",
         "مدیریت واقعی پنل از تلگرام",
         "@pompnet",
         "@NovaTunneli",
@@ -128,13 +128,13 @@ def patch_news():
         raise SystemExit("SAFE STOP: news.json not found")
 
     data = json.loads(NEWS.read_text(encoding="utf-8"))
-    data["title"] = "اطلاعیه رسمی 🚀 PompNet | MoeinVenom"
+    data["title"] = "📢 اطلاعیه رسمی | اخبار سرویس"
 
     message = str(data.get("message") or "")
     message = message.replace("@ahb_panel", "@NovaTunneli")
     message = message.replace("@ahbpanel", "@NovaTunneli")
 
-    if "🚀 PompNet | MoeinVenom" not in message:
+    if "پشتیبانی: @NovaTunneli" not in message:
         message = message.rstrip() + (
             "\n\n━━━━━━━━━━━━━━━━━━"
             "\n⚡ 🚀 PompNet | MoeinVenom"
@@ -149,7 +149,7 @@ def patch_news():
     saved = json.loads(NEWS.read_text(encoding="utf-8"))
     if (
         "@ahb_panel" in saved["message"]
-        or "PompNet | MoeinVenom" not in saved["title"]
+        or any(old in saved["title"] + saved["message"] for old in ("AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX", "PompNet | MoeinVenom", "POMP NET MOHAMMAD"))
         or "@pompnet" not in saved["message"]
         or "@NovaTunneli" not in saved["message"]
     ):

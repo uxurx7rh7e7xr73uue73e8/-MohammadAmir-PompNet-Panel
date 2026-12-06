@@ -58,13 +58,13 @@ jobs:
             exit 1
           fi
           docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME = \"POMP NET MOHAMMAD\"' /app/telegram_bot.py"
-          docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME_EN = \"PompNet | MoeinVenom\"' /app/telegram_bot.py"
-          docker exec pompnet-smoke sh -c "grep -q 'POMPNET-MOEINVENOM-' /app/telegram_bot.py"
-          docker exec pompnet-smoke python -c "import json; n=json.load(open('/app/news.json')); assert 'PompNet | MoeinVenom' in n['title']; assert '@NovaTunneli' in n['message']; print('BOT AND NEWS BRANDING: OK')"
+          docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME_EN = \"POMP NET MOHAMMAD\"' /app/telegram_bot.py"
+          docker exec pompnet-smoke sh -c "grep -q 'POMP NET MOHAMMAD' /app/telegram_bot.py"
+          docker exec pompnet-smoke python -c "import json; n=json.load(open('/app/news.json')); assert 'اطلاعیه رسمی' in n['title']; assert not any(x in n['title'] + n['message'] for x in ['AHBPanel', 'AHB PANEL', 'SUPER JINX', 'POMP NET MOHAMMAD']); assert '@NovaTunneli' in n['message']; assert '👑💎 POMP NET MOHAMMAD' in open('/app/main.py').read(); print('BOT, GENERIC NEWS, CONFIG NAMES: OK')"
 
       - name: Verify preserved subscription routes
         run: |
-          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; print('SUBSCRIPTION ROUTES: OK')"
+          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; assert 'pn-live-planet' in open('/app/main.py').read(); print('SUBSCRIPTION ROUTES AND LIVE PLANET: OK')"
 
       - name: Container logs on failure
         if: failure()

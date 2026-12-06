@@ -52,8 +52,27 @@ h1,.section-title h2 {{ font-family:'Vazirmatn',sans-serif !important; letter-sp
 .field,.link-row,.qr-box,.server {{ border-color:rgba(150,60,255,.18) !important; }}
 .footer b {{ color:#c4a5ff !important; }}
 @media(max-width:620px) {{ .brand-mark {{ transform:scale(.96); }} .section {{ border-radius:19px !important; }} }}
+.pn-live-planet{{position:absolute;z-index:0;top:24px;right:26px;width:104px;height:104px;pointer-events:none;opacity:.92;filter:drop-shadow(0 0 24px rgba(139,53,255,.28))}}
+.pn-planet-core{{position:absolute;inset:23px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#e6d9ff 0 3%,#a879ff 12%,#6734bf 38%,#24134f 72%,#080510 100%);box-shadow:inset -12px -8px 18px rgba(0,0,0,.58),0 0 28px rgba(139,53,255,.42)}}
+.pn-planet-core:after{{content:"";position:absolute;inset:8px 3px;border-radius:50%;border:1px solid rgba(220,198,255,.20);transform:rotate(-25deg)}}
+.pn-orbit{{position:absolute;inset:13px 0;border:1px solid rgba(197,164,255,.65);border-radius:50%;transform:rotate(-28deg);animation:pnOrbitSpin 8s linear infinite}}
+.pn-orbit-two{{inset:4px 8px;border-color:rgba(22,140,255,.45);transform:rotate(55deg);animation:pnOrbitSpin 12s linear infinite reverse}}
+.pn-planet-moon{{position:absolute;top:14px;left:19px;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#fff,#8fcaff 60%,#6336b5);box-shadow:0 0 14px rgba(143,202,255,.85);animation:pnMoonFloat 4s ease-in-out infinite}}
+@keyframes pnOrbitSpin{{from{{transform:rotate(0deg)}}to{{transform:rotate(360deg)}}}}
+@keyframes pnMoonFloat{{0%,100%{{translate:0 0}}50%{{translate:5px -5px}}}}
+@media(max-width:620px){{.pn-live-planet{{top:14px;right:14px;width:76px;height:76px;opacity:.72}}.pn-planet-core{{inset:18px}}.pn-orbit{{inset:9px 0}}.pn-orbit-two{{inset:3px 6px}}}}
+@media(prefers-reduced-motion:reduce){{.pn-orbit,.pn-planet-moon{{animation:none}}}}
 </style>"""
     html = html.replace("</head>", font_link + premium_style + "</head>", 1)
+
+# Decorative animated orbital planet; visual-only and independent from connection status.
+planet_marker = 'class="pn-live-planet"'
+if planet_marker not in html:
+    hero_anchor = '<section class="card hero">'
+    if html.count(hero_anchor) != 1:
+        raise SystemExit("POMP NET subscription UI: hero anchor not found exactly once")
+    planet_markup = '''<section class="card hero">\n    <div class="pn-live-planet" aria-hidden="true"><span class="pn-orbit pn-orbit-one"></span><span class="pn-orbit pn-orbit-two"></span><span class="pn-planet-core"></span><span class="pn-planet-moon"></span></div>'''
+    html = html.replace(hero_anchor, planet_markup, 1)
 
 updated = source[:start] + html + source[end:]
 if updated != source:

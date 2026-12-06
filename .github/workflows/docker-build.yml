@@ -60,7 +60,7 @@ jobs:
           docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME = \"POMP NET MOHAMMAD\"' /app/telegram_bot.py"
           docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME_EN = \"PompNet | MoeinVenom\"' /app/telegram_bot.py"
           docker exec pompnet-smoke sh -c "grep -q 'POMPNET-MOEINVENOM-' /app/telegram_bot.py"
-          docker exec pompnet-smoke python -c "import json; n=json.load(open('/app/news.json')); assert 'POMP NET MOHAMMAD' in n['title']; assert '@NovaTunneli' in n['message']; print('BOT AND NEWS BRANDING: OK')"
+          docker exec pompnet-smoke python -c "import json; n=json.load(open('/app/news.json')); assert 'PompNet | MoeinVenom' in n['title']; assert '@NovaTunneli' in n['message']; print('BOT AND NEWS BRANDING: OK')"
 
       - name: Verify preserved subscription routes
         run: |

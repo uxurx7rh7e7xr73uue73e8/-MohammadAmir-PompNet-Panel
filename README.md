@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ POMP NET MOHAMMAD
-### SUPER JINX // NEXUS CONTROL DECK
+### PompNet | MoeinVenom // NEXUS CONTROL DECK
 
 **فراتر از یک پوسته؛ یک تجربهٔ مدیریتی با امضای اختصاصی POMP NET.**
 
@@ -10,7 +10,7 @@
 قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-SUPER%20JINX-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="Super Jinx">
+  <img src="https://img.shields.io/badge/PROJECT-SUPER%20JINX-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="PompNet | MoeinVenom">
   <img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-168CFF?style=for-the-badge" alt="Persian RTL">
   <img src="https://img.shields.io/badge/DEPLOY-RAILWAY-7B2CF5?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
   <img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
@@ -24,7 +24,7 @@
 
 <br>
 
-<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD SUPER JINX — interface showcase">
+<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD PompNet | MoeinVenom — interface showcase">
 
 <sub>تصویر معرفی رابط کاربری است؛ اعداد و داده‌های داخل تصویر نمونهٔ بصری‌اند، نه وضعیت زندهٔ سرور.</sub>
 
@@ -53,7 +53,7 @@
 | معرفی و قابلیت‌ها | [دربارهٔ پروژه](#about-project) |
 | مسیرهای پنل و اشتراک | [مسیرهای مهم](#important-routes) |
 | لینک اشتراک کاربران | [اشتراک واقعی](#real-subscription) |
-| صفحهٔ اختصاصی JINX PASS | [JINX PASS](#jinx-pass) |
+| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#jinx-pass) |
 | معماری و پروژه‌های مرجع | [معماری](#architecture) |
 | نصب و استقرار | [Railway](#railway-deploy) |
 | امنیت و حفظ اطلاعات | [حفظ داده](#data-security) |
@@ -79,7 +79,7 @@
 
 ## ✦ دربارهٔ پروژه
 
-**POMP NET MOHAMMAD — SUPER JINX** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
+**🚀 PompNet | MoeinVenom** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
 > **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
 
@@ -89,12 +89,12 @@
 
 | بخش | وضعیت / توضیح |
 |---|---|
-| هویت بصری POMP NET / SUPER JINX | پوسته و وصله‌های برندینگ در زمان Build |
+| هویت بصری POMP NET / PompNet | MoeinVenom | پوسته و وصله‌های برندینگ در زمان Build |
 | ورود مدیر | مسیر واقعی هسته: `/login` |
 | داشبورد مدیریت | داشبورد اصلی هسته: `/dashboard` |
 | پیش‌نمایش آماری | `/pompnet-preview`؛ فقط‌خواندنی، نه جایگزین پنل مدیریت |
 | اشتراک اصلی | `/sub/{uuid}` |
-| صفحهٔ JINX PASS | `/pass/{uid}` و مسیر اصلی سازگاری `/info/{uid}`؛ صفحهٔ اطلاعات و کانفیگ کاربر |
+| صفحهٔ POMPNET PASS | `/pass/{uid}` و مسیر اصلی سازگاری `/info/{uid}`؛ صفحهٔ اطلاعات و کانفیگ کاربر |
 | ربات تلگرام | وصلهٔ هویت نمایشی و نام پیش‌فرض؛ منطق دستورات هسته حفظ می‌شود |
 | وضعیت سرویس | `/health` |
 | وضعیت Xray | `/api/pompnet/xray` با توکن وضعیت |
@@ -112,7 +112,7 @@
 | `/dashboard` | داشبورد اصلی مدیریت |
 | `/pompnet-preview` | پیش‌نمایش آماری فقط‌خواندنی |
 | `/sub/{uuid}` | خروجی اشتراک اصلی |
-| `/pass/{uid}` | صفحهٔ اختصاصی JINX PASS |
+| `/pass/{uid}` | صفحهٔ اختصاصی POMPNET PASS |
 | `/info/{uid}` | مسیر سازگاری صفحهٔ اشتراک |
 | `/health` | بررسی سلامت برنامه |
 | `/api/pompnet/xray` | وضعیت Xray با توکن اختصاصی |
@@ -136,24 +136,24 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="jinx-pass"></a>
 
-## 💎 صفحهٔ اشتراک JINX PASS
+## 💎 صفحهٔ اشتراک POMPNET PASS
 
 صفحهٔ اختصاصی اشتراک، از همان رکورد کاربر و همان سازندهٔ کانفیگ هسته استفاده می‌کند؛ صفحهٔ جداگانهٔ نمایشی با اطلاعات ساختگی نیست.
 
 <div align="center">
 
-<img src="assets/pompnet-jinx-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک SUPER JINX PASS">
+<img src="assets/pompnet-jinx-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک PompNet | MoeinVenom PASS">
 
-<sub>طرح معرفی JINX PASS؛ مقادیر نمونه در تصویر ثابت‌اند و صفحهٔ اجرایی از رکورد همان کاربر داده می‌خواند.</sub>
+<sub>طرح معرفی POMPNET PASS؛ مقادیر نمونه در تصویر ثابت‌اند و صفحهٔ اجرایی از رکورد همان کاربر داده می‌خواند.</sub>
 
 </div>
 
 - نمایش وضعیت فعال/غیرفعال، حجم مصرف‌شده، حجم باقیمانده و زمان باقی‌مانده بر اساس اطلاعات همان کاربر
 - نمایش پروتکل، پورت، اثر انگشت و محدودیت‌های ثبت‌شده برای همان کانفیگ
-- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMP-NET-MOHAMMAD-SUPER-JINX`
+- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOEINVENOM`
 - کپی هر کانفیگ، کپی همهٔ کانفیگ‌ها و QR جداگانه برای هر کانفیگ
 - لینک اشتراک واقعی `/sub/{uuid}` برای افزودن به کلاینت؛ پورت عمومی HTTPS فقط در صورت تنظیم دامنه/TLS روی 443 است و پورت اختصاصی جدیدی برای مسیر ساب ایجاد نمی‌شود
-- مسیر `/pass/{uid}` به‌عنوان نام مستعار صفحهٔ JINX PASS، بدون حذف مسیر `/info/{uid}`
+- مسیر `/pass/{uid}` به‌عنوان نام مستعار صفحهٔ POMPNET PASS، بدون حذف مسیر `/info/{uid}`
 
 > نکتهٔ فنی: این صفحه فقط قابلیت‌هایی را نمایش می‌دهد که در رکورد و هستهٔ فعلی وجود دارند. نمایش کشور، پینگ یا پروتکل ساختگی اضافه نمی‌شود. فعال‌شدن هر پروتکل جدید نیازمند inbound و generator سازگار و تست اتصال مستقل است.
 
@@ -180,7 +180,7 @@ flowchart TD
     D --> E[مدیریت کاربران و تنظیمات]
     D --> F[ساخت کانفیگ و Subscription]
     D --> G[Xray و inboundهای پیکربندی‌شده]
-    C --> H[JINX PASS]
+    C --> H[POMPNET PASS]
     H --> F
 ```
 
@@ -198,7 +198,7 @@ flowchart TD
 
 ## 🎨 هویت و برند
 
-- نام محصول: **POMP NET MOHAMMAD — SUPER JINX**
+- نام محصول: **🚀 PompNet | MoeinVenom**
 - رنگ پایه: مشکی عمیق `#050509`
 - رنگ تأکیدی: بنفش نئونی `#8B35FF`
 - رنگ مکمل: آبی `#168CFF`
@@ -249,7 +249,7 @@ flowchart TD
 2. پاسخ مسیر `/health`
 3. ورود مدیر و بازشدن `/dashboard`
 4. ساخت کاربر آزمایشی و انتخاب inbound واقعی
-5. دریافت `/sub/{uuid}` و بازشدن JINX PASS
+5. دریافت `/sub/{uuid}` و بازشدن POMPNET PASS
 6. تست QR، کپی و افزودن اشتراک در کلاینت
 7. اتصال واقعی هر پروتکل از شبکهٔ موردنظر
 8. باقی‌ماندن داده‌ها پس از Restart
@@ -292,7 +292,7 @@ flowchart TD
 | `railway.json` | تنظیمات استقرار Railway |
 | `app_wrapper.py` | لایهٔ راه‌اندازی و مسیرهای کمکی |
 | `pompnet_brand.py` | وصله‌های برندینگ |
-| `pompnet_jinx_ui.py` | تغییرات رابط JINX PASS |
+| `pompnet_jinx_ui.py` | تغییرات رابط POMPNET PASS |
 | `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
 | `README.md` | راهنمای پروژه |
 
@@ -302,7 +302,7 @@ flowchart TD
 
 - [ ] تست خودکار رگرسیون مسیرهای ورود، داشبورد و اشتراک
 - [ ] تست قرارداد خروجی Subscription برای کلاینت‌های رایج
-- [ ] بررسی سازگاری صفحهٔ JINX PASS در نمایشگرهای کوچک
+- [ ] بررسی سازگاری صفحهٔ POMPNET PASS در نمایشگرهای کوچک
 - [ ] گزارش شفاف نسخهٔ هسته، نسخهٔ Xray و وضعیت Deploy
 - [ ] مستندسازی Backup و بازیابی امن Volume
 
@@ -312,7 +312,7 @@ flowchart TD
 
 <div align="center">
 
-**POMP NET MOHAMMAD — SUPER JINX**
+**🚀 PompNet | MoeinVenom**
 
 [کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
 
@@ -324,7 +324,7 @@ flowchart TD
 
 <div align="center">
 
-**POMP NET MOHAMMAD — SUPER JINX**  
+**🚀 PompNet | MoeinVenom**  
 `ENGINEERED WITH CARE · BUILT AROUND THE REAL CORE`
 
 ساخته‌شده برای تجربه‌ای حرفه‌ای‌تر؛ با حفظ هسته، داده‌ها و شفافیت فنی.

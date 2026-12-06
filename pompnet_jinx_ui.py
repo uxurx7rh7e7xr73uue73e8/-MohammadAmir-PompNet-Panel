@@ -220,7 +220,23 @@ body{{background:radial-gradient(900px 500px at 8% -10%,rgba(139,53,255,.20),tra
 .field{{border-color:rgba(139,53,255,.12);background:rgba(5,5,12,.62)}}
 .link-row{{border-color:rgba(139,53,255,.14);background:rgba(5,5,12,.62)}}
 .bottom{{background:rgba(5,5,9,.94);border-top-color:rgba(139,53,255,.18)}}
+
 .nav.active{{color:#b98cff}}
+/* Compact typography + animated dual-brand signature */
+.brand-name,.brand-sub{{display:inline-block;position:relative;text-shadow:0 0 14px rgba(150,80,255,.28)}}
+.brand-name{{font-size:10px!important;letter-spacing:1.35px!important;font-weight:900;animation:pnBrandGlow 3.8s ease-in-out infinite}}
+.brand-sub{{font-size:9px!important;letter-spacing:.55px;animation:pnBrandGlow 4.8s ease-in-out infinite reverse}}
+.brand-name:after{{content:"";position:absolute;inset:auto 0 -4px;height:1px;background:linear-gradient(90deg,transparent,#a879ff,#70baff,transparent);background-size:200% 100%;animation:pnBrandSweep 4s linear infinite}}
+.top,.hero,.section,.stat,.field,.link-row{{font-size:12px}}
+.hero h1{{font-size:clamp(17px,3.8vw,22px)!important}}
+.section-title h2{{font-size:13px!important}}
+.field-label,.stat-label,.muted,.hint{{font-size:10px!important}}
+.field-value,.stat-value{{font-size:12px!important}}
+.btn,.nav{{font-size:11px!important}}
+@keyframes pnBrandGlow{{0%,100%{{filter:brightness(.92);text-shadow:0 0 8px rgba(150,80,255,.18)}}50%{{filter:brightness(1.22);text-shadow:0 0 18px rgba(150,80,255,.55)}}}}
+@keyframes pnBrandSweep{{from{{background-position:200% 0}}to{{background-position:-200% 0}}}}
+@media(max-width:430px){{.brand-name{{font-size:9px!important}}.brand-sub{{font-size:8px!important}}.hero h1{{font-size:17px!important}}.section-title h2{{font-size:12px!important}}.field-label,.stat-label{{font-size:9px!important}}.field-value,.stat-value{{font-size:11px!important}}}}
+@media(prefers-reduced-motion:reduce){{.brand-name,.brand-sub,.brand-name:after{{animation:none!important}}}}
 """
     if "</style>" not in block:
         raise SystemExit("SAFE STOP: info-page style block not found")

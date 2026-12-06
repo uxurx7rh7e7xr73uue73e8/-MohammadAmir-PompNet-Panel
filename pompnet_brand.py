@@ -312,11 +312,11 @@ def apply_super_jinx_identity(data: str) -> str:
         name = "⚡👑 POMP NET MOHAMMAD — " + secrets.token_hex(3).upper()
         if name not in existing:
             return name
-    return "⚡👑 POMP-NET-MOHAMMAD-" + secrets.token_hex(5).upper()
+    return "👑💎 POMP NET MOHAMMAD — " + secrets.token_hex(5).upper()
 
 
 def sanitize_config_name(name: str) -> str:
-    prefix = "⚡👑 POMPNET-MOEINVENOM"
+    prefix = "👑💎 POMP NET MOHAMMAD"
     allowed_symbols = {"⚡", "👑", "✨", "💎", "🚀", "🪽", "🔮", "🌌", "✦", "•", "—"}
     cleaned = "".join(
         ch for ch in str(name or "")
@@ -342,7 +342,7 @@ def now_ir():'''
 
     data = data.replace(
         'mix_label = "Mix-" + random_config_name()[:6]',
-        'mix_label = "⚡👑 POMPNET-MOEINVENOM-MIX-" + secrets.token_hex(2).upper()',
+        'mix_label = "👑💎 POMP NET MOHAMMAD MIX — " + secrets.token_hex(2).upper()',
     )
 
     banner = """<div id="pompnet-super-jinx-banner" role="region" aria-label="PompNet | MoeinVenom">

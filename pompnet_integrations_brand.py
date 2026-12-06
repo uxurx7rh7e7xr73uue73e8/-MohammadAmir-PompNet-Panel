@@ -351,7 +351,7 @@ async function createSelectedJinxProtocols(){
   const created=[];let last=null;
   if(typeof toast==='function')toast('در حال ساخت اشتراک‌های چندپروتکلی…');
   for(const protocol of protocols){
-    const label=(name?name+'-':'')+'⚡👑 POMPNET-MOEINVENOM-'+protocol.toUpperCase().replace(/[^A-Z0-9-]/g,'-');
+    const label=(name?name+'-':'')+'👑💎 POMP NET MOHAMMAD — '+protocol.toUpperCase().replace(/[^A-Z0-9-]/g,'-');
     const result=await api('/api/links',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...base,label,protocol})});
     if(result){created.push(protocol);last=result;}
   }
@@ -391,7 +391,7 @@ def main():
     print("🚀 PompNet | MoeinVenom TELEGRAM BRAND: OK")
     print("BOT IDENTITY, WELCOME, AUTO CONFIG LABELS AND NEWS: VERIFIED")
     print("DASHBOARD LIVE PROTOCOL PICKER: VERIFIED")
-    print("DEFAULT CONFIG NAMES: PompNet | MoeinVenom")
+    print("DEFAULT CONFIG NAMES: POMP NET MOHAMMAD")
     print("TELEGRAM COMMANDS, CALLBACKS, PROTOCOL WIZARD AND CONFIG LOGIC: PRESERVED")
     print("UPSTREAM LICENSE AND COPYRIGHT NOTICES: PRESERVED")
 

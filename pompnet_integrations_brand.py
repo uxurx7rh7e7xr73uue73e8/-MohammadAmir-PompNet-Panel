@@ -72,7 +72,7 @@ def patch_bot():
         )
         welcome = '''def _welcome_text() -> str:
     return (
-        f"⚡ <b>POMP NET MOHAMMAD</b> · <b>PompNet | MoeinVenom</b>\\n"
+        f"👑💎 <b>POMP NET MOHAMMAD</b>\\n"
         f"{'─' * 22}\\n"
         f"قدرت ساخت، آزادی انتخاب، کنترل در دستان تو\\n\\n"
         f"✨ مدیریت واقعی پنل از تلگرام\\n"
@@ -132,28 +132,33 @@ def patch_news():
 
     message = str(data.get("message") or "")
     message = message.replace("@ahb_panel", "@NovaTunneli")
-    message = message.replace("@ahbpanel", "@NovaTunneli")\n    for old_brand in ("AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX", "PompNet | MoeinVenom", "POMP NET MOHAMMAD"):\n        message = message.replace(old_brand, "سرویس")
+    message = message.replace("@ahbpanel", "@NovaTunneli")
+    for old_brand in (
+        "AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX",
+        "PompNet | MoeinVenom", "POMP NET MOHAMMAD",
+    ):
+        message = message.replace(old_brand, "سرویس")
 
     if "پشتیبانی: @NovaTunneli" not in message:
-        message = message.rstrip() + (
-            "\n\n━━━━━━━━━━━━━━━━━━"
-            "\n⚡ 🚀 PompNet | MoeinVenom"
-            "\nقدرت ساخت، آزادی انتخاب، کنترل در دستان تو"
-            "\nپشتیبانی: @NovaTunneli"
-            "\nکانال رسمی: @pompnet"
-        )
+        message = message.rstrip() + "\n\nپشتیبانی: @NovaTunneli"
+    if "@pompnet" not in message:
+        message = message.rstrip() + "\nکانال رسمی: @pompnet"
 
     data["message"] = message
     atomic_write(NEWS, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
     saved = json.loads(NEWS.read_text(encoding="utf-8"))
+    forbidden = (
+        "AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX",
+        "PompNet | MoeinVenom", "POMP NET MOHAMMAD",
+    )
     if (
         "@ahb_panel" in saved["message"]
-        or any(old in saved["title"] + saved["message"] for old in ("AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX", "PompNet | MoeinVenom", "POMP NET MOHAMMAD"))
+        or any(old in saved["title"] + saved["message"] for old in forbidden)
         or "@pompnet" not in saved["message"]
         or "@NovaTunneli" not in saved["message"]
     ):
-        raise SystemExit("SAFE STOP: Telegram news branding validation failed")
+        raise SystemExit("SAFE STOP: generic Telegram news validation failed")
 
 
 def patch_core_config_names():

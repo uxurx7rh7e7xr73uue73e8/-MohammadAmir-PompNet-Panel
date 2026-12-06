@@ -8,8 +8,8 @@ if not MAIN.exists():
 source = MAIN.read_text(encoding="utf-8")
 
 # جلوگیری از نصب دوباره
-if "POMP NET MOHAMMAD — SUPER JINX" in source:
-    print("POMP NET SUPER JINX LOGIN BRAND: ALREADY INSTALLED")
+if "🚀 PompNet | MoeinVenom" in source:
+    print("PompNet | MoeinVenom LOGIN BRAND: ALREADY INSTALLED")
     raise SystemExit(0)
 
 OLD = """      <button type="submit" id="loginBtn">ورود</button>
@@ -41,7 +41,7 @@ NEW = """      <button type="submit" id="loginBtn">ورود</button>
           letter-spacing:2px;
           direction:ltr;
         ">
-          SUPER JINX
+          PompNet | MoeinVenom
         </div>
         <div style="
           margin-top:8px;
@@ -62,5 +62,5 @@ if count != 1:
 updated = source.replace(OLD, NEW, 1)
 MAIN.write_text(updated, encoding="utf-8")
 
-print("POMP NET MOHAMMAD — SUPER JINX LOGIN BRAND: OK")
+print("🚀 PompNet | MoeinVenom LOGIN BRAND: OK")
 print("AMIR BRANDING: NOT INSERTED")

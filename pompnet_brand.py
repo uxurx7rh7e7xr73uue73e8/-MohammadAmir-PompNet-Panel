@@ -309,15 +309,15 @@ def apply_super_jinx_identity(data: str) -> str:
     replacement = '''def random_config_name(existing=None):
     existing = existing or set()
     for _ in range(80):
-        name = "⚡👑 POMPNET-MOEINVENOM-" + secrets.token_hex(3).upper()
+        name = "⚡👑 POMP-NET-MOHAMMAD — " + secrets.token_hex(3).upper()
         if name not in existing:
             return name
-    return "⚡👑 POMPNET-MOEINVENOM-" + secrets.token_hex(5).upper()
+    return "⚡👑 POMP-NET-MOHAMMAD-" + secrets.token_hex(5).upper()
 
 
 def sanitize_config_name(name: str) -> str:
     prefix = "⚡👑 POMPNET-MOEINVENOM"
-    allowed_symbols = {"⚡", "👑", "✨", "💎", "🚀", "🪽", "🔮", "🌌", "✦", "•"}
+    allowed_symbols = {"⚡", "👑", "✨", "💎", "🚀", "🪽", "🔮", "🌌", "✦", "•", "—"}
     cleaned = "".join(
         ch for ch in str(name or "")
         if (ch.isascii() and (ch.isalnum() or ch in "-_ "))

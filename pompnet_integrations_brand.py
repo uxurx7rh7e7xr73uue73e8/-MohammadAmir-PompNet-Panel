@@ -132,7 +132,7 @@ def patch_news():
 
     message = str(data.get("message") or "")
     message = message.replace("@ahb_panel", "@NovaTunneli")
-    message = message.replace("@ahbpanel", "@NovaTunneli")
+    message = message.replace("@ahbpanel", "@NovaTunneli")\n    for old_brand in ("AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX", "PompNet | MoeinVenom", "POMP NET MOHAMMAD"):\n        message = message.replace(old_brand, "سرویس")
 
     if "پشتیبانی: @NovaTunneli" not in message:
         message = message.rstrip() + (
@@ -169,7 +169,7 @@ def patch_core_config_names():
         replacement = '''# POMP NET MOHAMMAD PompNet | MoeinVenom DEFAULT CONFIG NAMES
 def random_config_name(existing=None):
     existing = existing or set()
-    prefix = "⚡👑 POMPNET-MOEINVENOM-"
+    prefix = "👑💎 POMP NET MOHAMMAD — "
     alphabet = string.ascii_uppercase + string.digits
     for _ in range(80):
         suffix = "".join(secrets.choice(alphabet) for _ in range(8))
@@ -189,7 +189,7 @@ def random_config_name(existing=None):
         atomic_write(MAIN, source)
 
     saved = MAIN.read_text(encoding="utf-8")
-    if marker not in saved or 'prefix = "⚡👑 POMPNET-MOEINVENOM-"' not in saved:
+    if marker not in saved or 'prefix = "👑💎 POMP NET MOHAMMAD — "' not in saved:
         raise SystemExit("SAFE STOP: branded default config name validation failed")
     py_compile.compile(str(MAIN), doraise=True)
 

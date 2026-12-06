@@ -303,7 +303,7 @@
 }
 
 
-/* SUPER JINX LOGIN — responsive premium finish */
+/* PompNet | MoeinVenom LOGIN — responsive premium finish */
 body {
   background:
     radial-gradient(ellipse 52% 38% at 95% 8%,rgba(22,140,255,.17),transparent 72%),
@@ -367,7 +367,7 @@ body {
   .pompnet-login-title {letter-spacing:.1px}
 }
 
-/* SUPER JINX — final image-led login header */
+/* PompNet | MoeinVenom — final image-led login header */
 #pompnet-login-brand{margin:0 auto 24px;padding:0 4px;max-width:100%;text-align:center}
 .pompnet-logo-circle{width:clamp(88px,22vw,116px)!important;height:clamp(88px,22vw,116px)!important;margin:0 auto 17px!important;padding:5px!important;border-radius:28px!important;transform:none!important;background:linear-gradient(135deg,#168cff,#6737ff,#9b35ff)!important;box-shadow:0 0 0 6px rgba(139,53,255,.08),0 12px 40px rgba(88,45,255,.34),0 0 58px rgba(22,140,255,.16)!important}
 .pompnet-logo-circle img{width:100%;height:100%;display:block;object-fit:cover;border-radius:23px!important}
@@ -380,7 +380,7 @@ body {
 @media(max-width:600px){#pompnet-login-brand{margin-bottom:19px}.pompnet-logo-circle{margin-bottom:13px!important}}
 
 /* =========================================================
-   POMP NET SUPER JINX — PREMIUM LOGIN EXPERIENCE
+   PompNet | MoeinVenom — PREMIUM LOGIN EXPERIENCE
    Visual-only layer. Authentication DOM IDs and API untouched.
    ========================================================= */
 :root{color-scheme:dark}
@@ -424,7 +424,7 @@ body:after{width:300px;height:300px;bottom:-130px;left:-100px;background:rgba(13
 @media(max-width:600px){body{padding:10px!important}.card{padding:22px 17px 20px!important;margin:10px auto!important;border-radius:25px!important}#pompnet-login-brand{margin-bottom:19px}.pompnet-logo-stage{margin-top:1px;margin-bottom:12px}#loginBox,#setupBox{padding:20px 16px!important;border-radius:19px!important}#loginBox input,#setupBox input{min-height:55px!important}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
-/* SUPER JINX SIGNATURE LOGIN — full-width artwork and premium glass form */
+/* PompNet | MoeinVenom SIGNATURE LOGIN — full-width artwork and premium glass form */
 body{
   overflow-x:hidden!important;overflow-y:auto!important;
   min-height:100svh!important;align-items:flex-start!important;
@@ -534,7 +534,7 @@ body>.card>h1{display:none!important}
 @media(prefers-reduced-motion:reduce){body::before{animation:none!important}}
 
 
-/* SUPER JINX LOGIN FEATURE STRIP */
+/* PompNet | MoeinVenom LOGIN FEATURE STRIP */
 .pompnet-logo-circle{border-color:rgba(151,103,255,.72)!important;box-shadow:0 0 0 4px rgba(139,53,255,.08),0 16px 45px rgba(54,32,132,.34),0 0 42px rgba(22,140,255,.14)!important}
 .pompnet-logo-circle img{object-position:center!important;filter:saturate(1.12) contrast(1.04)!important}
 .pompnet-login-perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0 0;padding:12px 7px;border:1px solid rgba(139,53,255,.19);border-radius:15px;background:linear-gradient(100deg,rgba(139,53,255,.09),rgba(22,140,255,.06)),rgba(4,5,13,.72)}

@@ -13,7 +13,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     POMPNET_MAX_WS_CONNECTIONS=256 \
     POMPNET_WS_HANDSHAKE_LIMIT=60 \
     POMPNET_WS_HANDSHAKE_WINDOW=60 \
-    POMPNET_HSTS=1 \
+    POMPNET_HSTS=1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

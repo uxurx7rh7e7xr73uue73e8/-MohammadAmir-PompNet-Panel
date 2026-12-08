@@ -3,6 +3,7 @@ import re
 import hashlib
 import py_compile
 import os
+import base64
 import tempfile
 
 
@@ -298,6 +299,94 @@ table {
     return css.rstrip() + "\n\n" + marker + "\n" + layout_css
 
 
+
+def apply_super_jinx_identity(data: str) -> str:
+    """Brand new configuration remarks and add a dashboard identity banner."""
+    name_pattern = re.compile(
+        r"def random_config_name\(existing=None\):.*?\n\ndef now_ir\(\):",
+        re.S,
+    )
+    replacement = '''def random_config_name(existing=None):
+    existing = existing or set()
+    for _ in range(80):
+        name = "⚡👑 POMP NET MOHAMMAD — " + secrets.token_hex(3).upper()
+        if name not in existing:
+            return name
+    return "👑💎 POMP NET MOHAMMAD — " + secrets.token_hex(5).upper()
+
+
+def sanitize_config_name(name: str) -> str:
+    prefix = "👑💎 POMP NET MOHAMMAD"
+    allowed_symbols = {"⚡", "👑", "✨", "💎", "🚀", "🪽", "🔮", "🌌", "✦", "•", "—"}
+    cleaned = "".join(
+        ch for ch in str(name or "")
+        if (ch.isascii() and (ch.isalnum() or ch in "-_ "))
+        or ch in allowed_symbols
+    ).strip("-_ ")
+    if not cleaned or cleaned == prefix:
+        return random_config_name()
+    if cleaned.startswith(prefix):
+        return cleaned[:64]
+    suffix = cleaned[:12].strip("-_ ")
+    return (prefix + ("-" + suffix if suffix else "-" + secrets.token_hex(2).upper()))[:64]
+
+
+def auto_config_name() -> str:
+    return random_config_name()
+
+
+def now_ir():'''
+    data, count = name_pattern.subn(replacement, data, count=1)
+    if count != 1:
+        raise RuntimeError("SAFE STOP: config-name functions did not match exactly once")
+
+    data = data.replace(
+        'mix_label = "Mix-" + random_config_name()[:6]',
+        'mix_label = "👑💎 POMP NET MOHAMMAD MIX — " + secrets.token_hex(2).upper()',
+    )
+
+    banner = """<div id="pompnet-super-jinx-banner" role="region" aria-label="PompNet | MoeinVenom">
+  <div class="pn-jinx-mark" aria-hidden="true"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2307152b%22%2F%3E%3Cstop%20offset%3D%22.52%22%20stop-color%3D%22%23100a2a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23210b3b%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22wing%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2325baff%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%237552ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d45bff%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22metal%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23c9d9ff%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%238b63ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3CradialGradient%20id%3D%22core%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.25%22%20stop-color%3D%22%237de4ff%22%2F%3E%3Cstop%20offset%3D%22.62%22%20stop-color%3D%22%235e48ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23170b35%22%2F%3E%3C%2FradialGradient%3E%0A%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%2210%22%20result%3D%22b%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22b%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%0A%3C%2Fdefs%3E%0A%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%22488%22%20height%3D%22488%22%20rx%3D%22112%22%20fill%3D%22url(%23bg)%22%20stroke%3D%22url(%23wing)%22%20stroke-width%3D%2210%22%2F%3E%0A%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22205%22%20fill%3D%22none%22%20stroke%3D%22%238a63ff%22%20stroke-opacity%3D%22.22%22%20stroke-width%3D%223%22%2F%3E%0A%3Cg%20filter%3D%22url(%23glow)%22%20fill%3D%22url(%23wing)%22%20stroke%3D%22%23a6dfff%22%20stroke-opacity%3D%22.45%22%20stroke-width%3D%223%22%3E%0A%20%3Cpath%20d%3D%22M230%20248C174%20191%20119%20145%2053%20127c32%2050%2057%2085%2099%20117-45-22-83-31-124-30%2049%2038%2091%2063%20145%2075-37-4-70%201-103%2013%2061%2023%20111%2031%20166%2015z%22%2F%3E%0A%20%3Cpath%20d%3D%22M282%20248c56-57%20111-103%20177-121-32%2050-57%2085-99%20117%2045-22%2083-31%20124-30-49%2038-91%2063-145%2075%2037-4%2070%201%20103%2013-61%2023-111%2031-166%2015z%22%2F%3E%0A%20%3Cpath%20d%3D%22M221%20267c-56%201-111%2018-164%2053%2050%205%2088%203%20132-7-37%2021-63%2045-85%2075%2064-18%20112-41%20155-82z%22%2F%3E%0A%20%3Cpath%20d%3D%22M291%20267c56%201%20111%2018%20164%2053-50%205-88%203-132-7%2037%2021%2063%2045%2085%2075-64-18-112-41-155-82z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20filter%3D%22url(%23glow)%22%3E%0A%20%3Cpath%20d%3D%22M180%20153l25-59%2051%2044%2051-44%2025%2059-25%2022H205z%22%20fill%3D%22url(%23metal)%22%20stroke%3D%22%239feaff%22%20stroke-width%3D%225%22%2F%3E%0A%20%3Ccircle%20cx%3D%22205%22%20cy%3D%22105%22%20r%3D%2210%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22137%22%20r%3D%2212%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22307%22%20cy%3D%22105%22%20r%3D%2210%22%20fill%3D%22%23fff%22%2F%3E%0A%20%3Cpath%20d%3D%22M256%20165l89%2082-29%20125-60%2050-60-50-29-125z%22%20fill%3D%22url(%23core)%22%20stroke%3D%22url(%23metal)%22%20stroke-width%3D%229%22%2F%3E%0A%20%3Cpath%20d%3D%22M256%20202l-24%2062%2031-8-12%2070%2042-82-32%208%2018-50z%22%20fill%3D%22%23fff%22%20filter%3D%22url(%23glow)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cpath%20d%3D%22M256%2034v34M239%2051h34M62%20256h34M416%20256h34M256%20416v34%22%20stroke%3D%22%23b7eaff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.7%22%2F%3E%0A%3C%2Fsvg%3E"></div>
+  <div class="pn-jinx-copy">
+    <strong>POMP NET MOHAMMAD <em>PompNet | MoeinVenom</em></strong>
+    <small>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</small>
+    <p>پنل مدیریت و اشتراک اختصاصی محمد؛ مدیریت کانفیگ‌ها، کاربران و سرویس‌ها در یک محیط یکپارچه.</p>
+  </div>
+  <span class="pn-jinx-status"><i></i> PompNet | MoeinVenom SYSTEM</span>
+</div>"""
+    # PompNet | MoeinVenom SHARED WINGED ARTWORK
+    login_js_source = LOGIN_JS.read_text(encoding="utf-8")
+    logo_match = re.search(r"const logoSvg = [\x60]([\s\S]*?)[\x60];", login_js_source)
+    if not logo_match:
+        raise RuntimeError("SAFE STOP: shared PompNet | MoeinVenom logo artwork not found")
+    logo_b64 = base64.b64encode(logo_match.group(1).encode("utf-8")).decode("ascii")
+    logo_uri = "data:image/svg+xml;base64," + logo_b64
+    mark_pattern = re.compile(
+        r'(<div class="pn-jinx-mark" aria-hidden="true"><img alt="" src=")[^"]+("></div>)'
+    )
+    banner, logo_count = mark_pattern.subn(
+        lambda match: match.group(1) + logo_uri + match.group(2),
+        banner,
+        count=1,
+    )
+    if logo_count != 1:
+        raise RuntimeError("SAFE STOP: dashboard logo image anchor did not match exactly once")
+
+    page = "DASHBOARD_HTML"
+    block = get_html_block(data, page)
+    if not block:
+        raise RuntimeError("SAFE STOP: dashboard page not found for brand banner")
+    start, end, _ = block
+    html = data[start:end]
+    if 'id="pompnet-super-jinx-banner"' not in html:
+        main_anchor = '<main class="main" id="main">'
+        if main_anchor not in html:
+            raise RuntimeError("SAFE STOP: dashboard main container not found")
+        html = html.replace(main_anchor, main_anchor + "\n" + banner, 1)
+        data = data[:start] + html + data[end:]
+    return data
+
+
 def main():
     for path in (MAIN, CSS, LOGIN_CSS, LOGIN_JS):
         if not path.exists():
@@ -305,6 +394,7 @@ def main():
 
     original_data = MAIN.read_text(encoding="utf-8")
     data = original_data
+    data = apply_super_jinx_identity(data)
 
     # محافظت از مسیر Subscription
     sub_before = get_sub_route(original_data)
@@ -339,7 +429,9 @@ def main():
         "Coded by POMP NET": "",
 
         "به پنل مدیریت AHB خوش آمدید":
-            "به پنل مدیریت POMP NET خوش آمدید",
+            "به پنل پمپ نت محمد خوش آمدید",
+        "به پنل مدیریت POMP NET خوش آمدید":
+            "به پنل پمپ نت محمد خوش آمدید",
         "درگاه عمومی AHB Panel": "درگاه عمومی POMP NET",
         "این صفحه، درگاه عمومی AHB Panel است.":
             "این صفحه، درگاه عمومی POMP NET است.",
@@ -374,6 +466,23 @@ def main():
 
     for page in pages:
         data = replace_inside_html(data, page, ui_replacements)
+
+    # PompNet | MoeinVenom LANDING PORTAL DESIGN
+    landing_logo = "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2307152b%22%2F%3E%3Cstop%20offset%3D%22.52%22%20stop-color%3D%22%23100a2a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23210b3b%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22wing%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2325baff%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%237552ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d45bff%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22metal%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23c9d9ff%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%238b63ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3CradialGradient%20id%3D%22core%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.25%22%20stop-color%3D%22%237de4ff%22%2F%3E%3Cstop%20offset%3D%22.62%22%20stop-color%3D%22%235e48ff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23170b35%22%2F%3E%3C%2FradialGradient%3E%0A%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%2210%22%20result%3D%22b%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22b%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%0A%3C%2Fdefs%3E%0A%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%22488%22%20height%3D%22488%22%20rx%3D%22112%22%20fill%3D%22url(%23bg)%22%20stroke%3D%22url(%23wing)%22%20stroke-width%3D%2210%22%2F%3E%0A%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22205%22%20fill%3D%22none%22%20stroke%3D%22%238a63ff%22%20stroke-opacity%3D%22.22%22%20stroke-width%3D%223%22%2F%3E%0A%3Cg%20filter%3D%22url(%23glow)%22%20fill%3D%22url(%23wing)%22%20stroke%3D%22%23a6dfff%22%20stroke-opacity%3D%22.45%22%20stroke-width%3D%223%22%3E%0A%20%3Cpath%20d%3D%22M230%20248C174%20191%20119%20145%2053%20127c32%2050%2057%2085%2099%20117-45-22-83-31-124-30%2049%2038%2091%2063%20145%2075-37-4-70%201-103%2013%2061%2023%20111%2031%20166%2015z%22%2F%3E%0A%20%3Cpath%20d%3D%22M282%20248c56-57%20111-103%20177-121-32%2050-57%2085-99%20117%2045-22%2083-31%20124-30-49%2038-91%2063-145%2075%2037-4%2070%201%20103%2013-61%2023-111%2031-166%2015z%22%2F%3E%0A%20%3Cpath%20d%3D%22M221%20267c-56%201-111%2018-164%2053%2050%205%2088%203%20132-7-37%2021-63%2045-85%2075%2064-18%20112-41%20155-82z%22%2F%3E%0A%20%3Cpath%20d%3D%22M291%20267c56%201%20111%2018%20164%2053-50%205-88%203-132-7%2037%2021%2063%2045%2085%2075-64-18-112-41-155-82z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20filter%3D%22url(%23glow)%22%3E%0A%20%3Cpath%20d%3D%22M180%20153l25-59%2051%2044%2051-44%2025%2059-25%2022H205z%22%20fill%3D%22url(%23metal)%22%20stroke%3D%22%239feaff%22%20stroke-width%3D%225%22%2F%3E%0A%20%3Ccircle%20cx%3D%22205%22%20cy%3D%22105%22%20r%3D%2210%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22137%22%20r%3D%2212%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22307%22%20cy%3D%22105%22%20r%3D%2210%22%20fill%3D%22%23fff%22%2F%3E%0A%20%3Cpath%20d%3D%22M256%20165l89%2082-29%20125-60%2050-60-50-29-125z%22%20fill%3D%22url(%23core)%22%20stroke%3D%22url(%23metal)%22%20stroke-width%3D%229%22%2F%3E%0A%20%3Cpath%20d%3D%22M256%20202l-24%2062%2031-8-12%2070%2042-82-32%208%2018-50z%22%20fill%3D%22%23fff%22%20filter%3D%22url(%23glow)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cpath%20d%3D%22M256%2034v34M239%2051h34M62%20256h34M416%20256h34M256%20416v34%22%20stroke%3D%22%23b7eaff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.7%22%2F%3E%0A%3C%2Fsvg%3E"
+    landing_changes = {
+        "<title>POMP NET</title>": "<title>🚀 PompNet | MoeinVenom</title>",
+        '<div class="card">': '<div class="card pompnet-entry-card">',
+        '<div class="logo">P</div>': '<div class="logo pompnet-entry-logo"><img src="' + landing_logo + '" alt="PompNet | MoeinVenom"></div>',
+        '<div class="brand-name">\nPOMP NET\n</div>': '<div class="brand-name">POMP NET MOHAMMAD</div><div class="pompnet-joint-credit">PompNet | MoeinVenom · هویت و همکاری مشترک</div>',
+        '<div class="version">\n14.3.0\n</div>': '<div class="version">PompNet | MoeinVenom · SECURE ACCESS</div>',
+        '<div class="status">\n● سیستم آنلاین و فعال است\n</div>': '<div class="status">● درگاه رسمی ورود به پنل</div>',
+        '<h1>\nبرای ورود به پنل\n<br>\nابتدا وارد شوید\n</h1>': '<h1>به دنیای POMP NET MOHAMMAD خوش آمدید</h1><div class="pompnet-joint-credit">PompNet | MoeinVenom · هویت و همکاری مشترک</div>',
+        'این صفحه، درگاه عمومی POMP NET است.\nبرای دسترسی به داشبورد مدیریت از مسیر ورود استفاده کنید.': 'مرکز اختصاصی مدیریت کاربران، ساخت کانفیگ و اشتراک‌های POMP NET MOHAMMAD؛ برای ورود امن به داشبورد، ادامه دهید.',
+        '<div class="path">\n/login\n</div>': '<div class="path">POMP NET MOHAMMAD · PompNet | MoeinVenom</div>',
+        'ورود به پنل': 'ورود امن به پنل',
+        '<span>\\nPOMP NET\\n</span>': '<span>🚀 PompNet | MoeinVenom</span>',
+    }
+    data = replace_inside_html(data, "LANDING_HTML", landing_changes)
 
     # جایگزینی برند قدیمی فقط در HTML صفحات شناخته‌شده
     for page in pages:

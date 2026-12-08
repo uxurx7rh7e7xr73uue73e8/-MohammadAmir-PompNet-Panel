@@ -1,598 +1,332 @@
-# MohammadAmir-PompNet
+<div align="center">
 
-# 🚀 POMP NET
+# ⚡ POMP NET MOHAMMAD
+### PompNet | MoeinVenom // NEXUS CONTROL DECK
 
-## MR: Mohammad Pomp NetPanel
+**فراتر از یک پوسته؛ یک تجربهٔ مدیریتی با امضای اختصاصی POMP NET.**
 
-### Mohammad & Amir
+`DARK CORE`　·　`NEON IDENTITY`　·　`REAL SUBSCRIPTION`　·　`PERSIAN FIRST`
 
-پنل اختصاصی POMP NET با حفظ هسته و قابلیت‌های اصلی پنل.
+قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
 
-هدف پروژه:
+<p>
+  <img src="https://img.shields.io/badge/PROJECT-SUPER%20JINX-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="PompNet | MoeinVenom">
+  <img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-168CFF?style=for-the-badge" alt="Persian RTL">
+  <img src="https://img.shields.io/badge/DEPLOY-RAILWAY-7B2CF5?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
+  <img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+</p>
 
-- حفظ قابلیت‌های اصلی پنل
-- تغییر کامل برند و مشخصات به POMP NET
-- حفظ Subscription
-- حفظ VLESS
-- حفظ مدیریت کاربران
-- حفظ ترافیک و تاریخ انقضا
-- آماده‌سازی برای Deploy روی Railway
-- بدون ساخت پنل فیک
+[![Build](https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=flat-square&label=build)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
+[![Last Commit](https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=flat-square)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main)
+> وضعیت مجوز: فایل `LICENSE` در شاخهٔ اصلی این مخزن موجود نیست؛ پیش از انتشار عمومی، مجوز پروژه باید به‌صورت رسمی مشخص و اضافه شود.
 
----
+[🌐 وب‌سایت](https://pomp-net.botpool.ai/) · [📢 کانال](https://t.me/pompnet) · [💬 گروه](https://t.me/PompNett) · [🛟 پشتیبانی](https://t.me/NovaTunneli)
 
-# 👑 BRAND
+<br>
 
-## POMP NET
+<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD PompNet | MoeinVenom — interface showcase">
 
-### MR: Mohammad Pomp NetPanel
+<sub>تصویر معرفی رابط کاربری است؛ اعداد و داده‌های داخل تصویر نمونهٔ بصری‌اند، نه وضعیت زندهٔ سرور.</sub>
 
-### Mohammad & Amir
+</div>
 
----
+> [!IMPORTANT]
+> **اصل توسعهٔ POMP NET:** ارتقای ظاهر و تجربهٔ کاربری بدون جایگزین‌کردن هسته، حذف کاربران، دست‌کاری UUIDها، پاک‌کردن inboundها یا آسیب‌زدن به دیتابیس. هر قابلیت عملیاتی باید به داده و منطق واقعی هسته متصل باشد.
 
-## 👤 AMIR
+## ◈ خوش آمدی به Control Deck
 
-Telegram:
+> پنل را مثل یک محصول مستقل ببین: هستهٔ عملیاتی در مرکز، تجربهٔ کاربری در لایهٔ اختصاصی، و دسترسی اشتراک در یک مسیر روشن. این README نقشهٔ فنی همین ساختار است؛ نه فهرستی از قابلیت‌های فرضی.
 
-@vpnstan2
+<div align="center">
 
-Channel:
+| `01 / CORE` | `02 / CONTROL` | `03 / CONNECT` | `04 / IDENTITY` |
+|:---:|:---:|:---:|:---:|
+| هسته و داده‌ها | داشبورد مدیر | Subscription | برند POMP NET |
+| حفظ منطق اصلی | مسیرهای واقعی پنل | UUID هر کاربر | فارسی و RTL |
 
-https://t.me/vpnstan1
+</div>
 
----
+## 🧭 راهنمای سریع
 
-## 🚀 POMP NET
+| بخش | دسترسی |
+|---|---|
+| معرفی و قابلیت‌ها | [دربارهٔ پروژه](#about-project) |
+| مسیرهای پنل و اشتراک | [مسیرهای مهم](#important-routes) |
+| لینک اشتراک کاربران | [اشتراک واقعی](#real-subscription) |
+| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#jinx-pass) |
+| معماری و پروژه‌های مرجع | [معماری](#architecture) |
+| نصب و استقرار | [Railway](#railway-deploy) |
+| امنیت و حفظ اطلاعات | [حفظ داده](#data-security) |
+| وضعیت تست | [چک‌لیست تست](#test-status) |
+| ارتباط | [پشتیبانی](#support-contact) |
 
-Channel:
+## ✦ نمای کلی محصول
 
-https://t.me/pompnet
+<div align="center">
 
-Group:
+| 🖤 CORE | 💜 IDENTITY | 🔵 ACCESS |
+|:---:|:---:|:---:|
+| حفظ هستهٔ اصلی | برند POMP NET | اشتراک کاربر |
+| مسیرهای اصلی پنل | رابط فارسی و RTL | لینک شخصی UUID |
+| داده‌های موجود | تم نئونی اختصاصی | QR و کپی کانفیگ |
 
-https://t.me/+UV34C7Ohs9hiZTc0
+</div>
 
----
-
-## 🛟 SUPPORT
-
-@NovaTunneli
-
-Support:
-
-https://t.me/NovaTunneli
-
----
-
-## 💻 GITHUB
-
-https://github.com/uxurx7rh7e7xr73uue73e8
-
----
-
-# 📦 PROJECT
-
-Repository:
-
-MohammadAmir-PompNet
-
-Base:
-
-POMP NET Core
 
 ---
 
-# ⚠️ معماری پروژه
+<a name="about-project"></a>
 
-این Repository شامل لایه اختصاصی POMP NET برای برندینگ، ظاهر و تنظیمات نمایشی پنل است.
+## ✦ دربارهٔ پروژه
 
-در زمان Build، هسته اصلی برنامه دریافت و سپس Branding اختصاصی POMP NET روی آن اعمال می‌شود.
+**🚀 PompNet | MoeinVenom** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
-مراحل:
+> **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
 
-1. دریافت هسته اصلی
-2. استفاده از نسخه مشخص
-3. اجرای فایل Branding
-4. اعمال برندینگ POMP NET
-5. حفظ منطق اصلی برنامه
-6. اجرای برنامه
+## ✨ قابلیت‌ها و وضعیت فعلی
 
-منطق اصلی پنل برای تغییر برند بازنویسی یا شبیه‌سازی نمی‌شود.
+> **راهنمای خواندن وضعیت:** «موجود» یعنی مسیر/وصله در سورس این مخزن تعریف شده است؛ «عملیاتی» فقط پس از استقرار و تست روی سرویس واقعی قابل تأیید است. هیچ Badge یا تصویر نمایشی به‌تنهایی وضعیت زندهٔ سرویس را اثبات نمی‌کند.
+
+| بخش | وضعیت / توضیح |
+|---|---|
+| هویت بصری POMP NET / PompNet | MoeinVenom | پوسته و وصله‌های برندینگ در زمان Build |
+| ورود مدیر | مسیر واقعی هسته: `/login` |
+| داشبورد مدیریت | داشبورد اصلی هسته: `/dashboard` |
+| پیش‌نمایش آماری | `/pompnet-preview`؛ فقط‌خواندنی، نه جایگزین پنل مدیریت |
+| اشتراک اصلی | `/sub/{uuid}` |
+| صفحهٔ POMPNET PASS | `/pass/{uid}` و مسیر اصلی سازگاری `/info/{uid}`؛ صفحهٔ اطلاعات و کانفیگ کاربر |
+| ربات تلگرام | وصلهٔ هویت نمایشی و نام پیش‌فرض؛ منطق دستورات هسته حفظ می‌شود |
+| وضعیت سرویس | `/health` |
+| وضعیت Xray | `/api/pompnet/xray` با توکن وضعیت |
+| ادغام کامل پروژه‌های مرجع | هنوز تأیید نشده؛ جزئیات در بخش معماری و مرز ادغام |
+
+**توجه:** نمایش یک گزینه یا نام پروتکل در رابط کاربری به‌تنهایی به معنی پشتیبانی فعال آن در inbound، هستهٔ Xray یا شبکهٔ Railway نیست. پروتکل و transport فقط وقتی قابل استفاده‌اند که در هسته و inbound واقعی پیکربندی و آزمایش شده باشند.
+
+<a name="important-routes"></a>
+
+## 🧭 مسیرهای مهم
+
+| مسیر | کاربرد |
+|---|---|
+| `/login` | صفحهٔ ورود |
+| `/dashboard` | داشبورد اصلی مدیریت |
+| `/pompnet-preview` | پیش‌نمایش آماری فقط‌خواندنی |
+| `/sub/{uuid}` | خروجی اشتراک اصلی |
+| `/pass/{uid}` | صفحهٔ اختصاصی POMPNET PASS |
+| `/info/{uid}` | مسیر سازگاری صفحهٔ اشتراک |
+| `/health` | بررسی سلامت برنامه |
+| `/api/pompnet/xray` | وضعیت Xray با توکن اختصاصی |
+
+<a name="real-subscription"></a>
+
+## 🔗 لینک اشتراک واقعی هر کاربر
+
+مسیر اشتراک در خود برنامه پیاده‌سازی شده و به‌صورت پویا برای هر کاربر از UUID همان حساب ساخته می‌شود:
+
+```text
+https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
+```
+
+- دامنه باید همان دامنهٔ HTTPS متصل به سرویس Deploy‌شده باشد.
+- مقدار UUID باید از حساب واقعی کاربر در پنل گرفته شود؛ این مقدار را نباید حدس زد یا با UUID نمونه جایگزین کرد.
+- مسیر بالا قالب مسیر واقعی است، نه یک لینک اشتراک عمومی یا توکن آماده.
+- برای دریافت لینک شخصی، وارد پنل شوید، حساب موردنظر را باز کنید و UUID/لینک اشتراک همان حساب را از خود پنل بردارید.
+- لینک اشتراک را محرمانه نگه دارید؛ هرکس آن را داشته باشد ممکن است بتواند از اشتراک استفاده کند.
+- این مخزن هیچ UUID، رمز یا لینک خصوصیِ ساختگی را به‌عنوان اشتراک فعال منتشر نمی‌کند.
+
+<a name="jinx-pass"></a>
+
+## 💎 صفحهٔ اشتراک POMPNET PASS
+
+صفحهٔ اختصاصی اشتراک، از همان رکورد کاربر و همان سازندهٔ کانفیگ هسته استفاده می‌کند؛ صفحهٔ جداگانهٔ نمایشی با اطلاعات ساختگی نیست.
+
+<div align="center">
+
+<img src="assets/pompnet-jinx-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک PompNet | MoeinVenom PASS">
+
+<sub>طرح معرفی POMPNET PASS؛ مقادیر نمونه در تصویر ثابت‌اند و صفحهٔ اجرایی از رکورد همان کاربر داده می‌خواند.</sub>
+
+</div>
+
+- نمایش وضعیت فعال/غیرفعال، حجم مصرف‌شده، حجم باقیمانده و زمان باقی‌مانده بر اساس اطلاعات همان کاربر
+- نمایش پروتکل، پورت، اثر انگشت و محدودیت‌های ثبت‌شده برای همان کانفیگ
+- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOEINVENOM`
+- کپی هر کانفیگ، کپی همهٔ کانفیگ‌ها و QR جداگانه برای هر کانفیگ
+- لینک اشتراک واقعی `/sub/{uuid}` برای افزودن به کلاینت؛ پورت عمومی HTTPS فقط در صورت تنظیم دامنه/TLS روی 443 است و پورت اختصاصی جدیدی برای مسیر ساب ایجاد نمی‌شود
+- مسیر `/pass/{uid}` به‌عنوان نام مستعار صفحهٔ POMPNET PASS، بدون حذف مسیر `/info/{uid}`
+
+> نکتهٔ فنی: این صفحه فقط قابلیت‌هایی را نمایش می‌دهد که در رکورد و هستهٔ فعلی وجود دارند. نمایش کشور، پینگ یا پروتکل ساختگی اضافه نمی‌شود. فعال‌شدن هر پروتکل جدید نیازمند inbound و generator سازگار و تست اتصال مستقل است.
+
+<a name="architecture"></a>
+
+## 🧩 معماری و مرز ادغام
+
+این مخزن، لایهٔ بسته‌بندی و برندینگ است و هستهٔ پنل را از یک نسخهٔ ثابت دریافت می‌کند. به همین دلیل، همهٔ قابلیت‌های پروژه‌های دیگر را نمی‌توان صرفاً با کپی‌کردن فایل‌های ظاهری به این هسته اضافه کرد.
+
+پروژه‌های مرجع موردنظر:
+
+- [Super JinX](https://github.com/x4gpanell/SuperJinX)
+- [MarzbanUpdate](https://github.com/x4gpanell/MarzbanUpdate)
+
+این پروژه‌ها می‌توانند مرجع طراحی تجربهٔ کاربری، صفحهٔ اشتراک و ایده‌های مدیریتی باشند؛ اما **ادغام کامل هسته‌ها و همهٔ قابلیت‌های آن‌ها در این مخزن هنوز انجام‌شده یا تأییدشده نیست**. پیش از هر ادغام باید APIها، مدل داده، وابستگی‌ها، نسخهٔ Xray، مسیرهای اشتراک و مجوز هر جزء جداگانه بررسی و تست رگرسیون اجرا شود.
+
+در این نسخه، الگوهای تجربهٔ کاربری مانند صفحهٔ اشتراک تصویری، فهرست کانفیگ، کپی گروهی و QR با پیاده‌سازی مستقل روی مدل دادهٔ هستهٔ موجود اعمال می‌شوند؛ سورس اختصاصی Super JinX یا هستهٔ MarzbanUpdate به این مخزن کپی/جایگزین نمی‌شود. مجوزها و اعلان‌های اصلی پروژه‌های مرجع باید در نسخه‌های منبع خود باقی بمانند؛ به‌ویژه فایل LICENSE پروژهٔ Super JinX محدودیت بازنشر و بازبرندسازی را اعلام می‌کند و MarzbanUpdate با AGPL-3.0 معرفی شده است.
+
+```mermaid
+flowchart TD
+    A[مدیر / کاربر] --> B[Railway HTTPS]
+    B --> C[برنامهٔ وب و پوستهٔ POMP NET]
+    C --> D[هستهٔ پنل]
+    D --> E[مدیریت کاربران و تنظیمات]
+    D --> F[ساخت کانفیگ و Subscription]
+    D --> G[Xray و inboundهای پیکربندی‌شده]
+    C --> H[POMPNET PASS]
+    H --> F
+```
+
+## 🧬 تجربهٔ محصول در یک نگاه
+
+| تجربه | مسیر | منبع داده |
+|---|---|---|
+| مدیریت | `/dashboard` | هستهٔ اصلی پنل |
+| اشتراک | `/sub/{uuid}` | UUID و generator هسته |
+| کارت اشتراک | `/pass/{uid}` | رکورد همان کاربر |
+| سلامت سرویس | `/health` | فرایند برنامه |
+| وضعیت Xray | `/api/pompnet/xray` | وضعیت هسته با توکن |
+
+**قانون طلایی:** هیچ مقدار نمایشی نباید جای دادهٔ واقعی کاربر را بگیرد؛ اگر داده‌ای در هسته وجود نداشته باشد، باید شفاف نمایش داده شود، نه اینکه ساختگی تولید شود.
+
+## 🎨 هویت و برند
+
+- نام محصول: **🚀 PompNet | MoeinVenom**
+- رنگ پایه: مشکی عمیق `#050509`
+- رنگ تأکیدی: بنفش نئونی `#8B35FF`
+- رنگ مکمل: آبی `#168CFF`
+- زبان رابط: فارسی و راست‌چین، با چیدمان واکنش‌گرا
+- شعار: **قدرت ساخت، آزادی انتخاب، کنترل در دستان تو**
+
+برند رابط کاربری و نام‌های نمایشی محصول متعلق به هویت POMP NET هستند. با این حال، فایل‌های LICENSE، NOTICE، اعلان‌های حق‌نشر و انتساب‌های الزامی اجزای بالادستی حذف یا مخفی نمی‌شوند؛ برند رابط کاربری جایگزین تعهدات مجوز نرم‌افزار نیست.
+
+<a name="railway-deploy"></a>
+
+## 🚀 استقرار روی Railway
+
+### ۱. اتصال مخزن
+مخزن را در Railway به‌عنوان سرویس Docker متصل کنید و شاخهٔ موردنظر را انتخاب کنید.
+
+### ۲. پورت برنامه
+- پورت داخلی پیش‌فرض برنامه: **8080**
+- پورت عمومی HTTPS: معمولاً **443** در لبهٔ Railway، پس از فعال‌سازی دامنه و TLS
+- مسیر اشتراک `/sub/{uuid}` از همان برنامه و دامنه استفاده می‌کند و پورت جداگانه‌ای در این مسیر تعریف نشده است.
+
+> پورت عمومی HTTPS برابر 443، به معنی پورت inbound یا پورت اختصاصی Xray نیست. پورت و transport هر کانفیگ باید از inbound واقعی خوانده شود.
+
+### ۳. Volume پایدار
+یک Volume پایدار به مسیر زیر متصل کنید:
+
+```text
+/data
+```
+
+قبل از هر تغییر، Volume و داده‌های موجود را بررسی کنید. حذف یا ساخت مجدد Volume ممکن است اطلاعات پنل را از بین ببرد.
+
+### ۴. متغیرهای محیطی
+
+| متغیر | توضیح |
+|---|---|
+| `PORT` | پورت داخلی برنامه؛ مقدار پیش‌فرض 8080 |
+| `DATA_DIR` | مسیر داده؛ مقدار پیشنهادی `/data` |
+| `ADMIN_USERNAME` | نام کاربری مدیر |
+| `ADMIN_PASSWORD` | رمز قوی و یکتای مدیر |
+| `POMPNET_STATUS_TOKEN` | توکن محرمانه برای API وضعیت Xray |
+
+**امنیت ورود:** مقدارهای پیش‌فرض موجود در Dockerfile برای استقرار عمومی امن نیستند. حتماً `ADMIN_USERNAME` و `ADMIN_PASSWORD` را در Railway Variables با مقدارهای قوی تنظیم کنید. رمز واقعی سرویس فعال را نمی‌توان از README یا سورس حدس زد.
+
+### ۵. بررسی پس از استقرار
+پس از Deploy این موارد را جداگانه بررسی کنید:
+
+1. Build و اجرای کانتینر
+2. پاسخ مسیر `/health`
+3. ورود مدیر و بازشدن `/dashboard`
+4. ساخت کاربر آزمایشی و انتخاب inbound واقعی
+5. دریافت `/sub/{uuid}` و بازشدن POMPNET PASS
+6. تست QR، کپی و افزودن اشتراک در کلاینت
+7. اتصال واقعی هر پروتکل از شبکهٔ موردنظر
+8. باقی‌ماندن داده‌ها پس از Restart
+
+<a name="data-security"></a>
+
+## 🔐 حفظ داده و امنیت
+
+- هسته و مسیرهای اصلی را با یک صفحهٔ نمایشی جایگزین نکنید.
+- Volume فعلی را بدون تهیهٔ نسخهٔ پشتیبان حذف نکنید.
+- رمز مدیر و توکن وضعیت را در کد یا README قرار ندهید.
+- لینک اشتراک هر کاربر محرمانه است؛ آن را عمومی منتشر نکنید.
+- فعال‌بودن یک پروتکل در منو، جایگزین تنظیم inbound و تست اتصال نیست.
+- موفقیت Docker Build به‌تنهایی سلامت ورود، اتصال Xray یا عملکرد تمام کانفیگ‌ها را ثابت نمی‌کند.
+
+<a name="test-status"></a>
+
+## 🧪 وضعیت تست
+
+وضعیت لحظه‌ای Build و بررسی‌های خودکار را از صفحهٔ زیر ببینید:
+
+[مشاهده GitHub Actions](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
+
+چک‌لیست انتشار:
+
+- [ ] Build ایمیج Docker موفق
+- [ ] اجرای کانتینر و پاسخ `/health`
+- [ ] ورود موفق به داشبورد اصلی
+- [ ] ساخت کاربر آزمایشی
+- [ ] دریافت اشتراک واقعی
+- [ ] تست QR و افزودن در کلاینت
+- [ ] تست اتصال واقعی هر inbound و پروتکل
+- [ ] تأیید ماندگاری داده پس از Restart
+
+## 🧰 نقشهٔ فایل‌های کلیدی
+
+| فایل | نقش |
+|---|---|
+| `Dockerfile` | ساخت ایمیج و اجرای برنامه |
+| `railway.json` | تنظیمات استقرار Railway |
+| `app_wrapper.py` | لایهٔ راه‌اندازی و مسیرهای کمکی |
+| `pompnet_brand.py` | وصله‌های برندینگ |
+| `pompnet_jinx_ui.py` | تغییرات رابط POMPNET PASS |
+| `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
+| `README.md` | راهنمای پروژه |
+
+## 🛰️ مسیرهای توسعهٔ بعدی
+
+این موارد به‌عنوان مسیر توسعه ثبت می‌شوند و تا زمان پیاده‌سازی و تست، قابلیت فعال محسوب نمی‌شوند:
+
+- [ ] تست خودکار رگرسیون مسیرهای ورود، داشبورد و اشتراک
+- [ ] تست قرارداد خروجی Subscription برای کلاینت‌های رایج
+- [ ] بررسی سازگاری صفحهٔ POMPNET PASS در نمایشگرهای کوچک
+- [ ] گزارش شفاف نسخهٔ هسته، نسخهٔ Xray و وضعیت Deploy
+- [ ] مستندسازی Backup و بازیابی امن Volume
+
+<a name="support-contact"></a>
+
+## 🤝 پشتیبانی و ارتباط
+
+<div align="center">
+
+**🚀 PompNet | MoeinVenom**
+
+[کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
+
+[وب‌سایت رسمی](https://pomp-net.botpool.ai/) · [سازمان GitHub](https://github.com/uxurx7rh7e7xr73uue73e8)
+
+</div>
 
 ---
 
-# 🧩 فایل‌های Repository
+<div align="center">
 
-فایل‌های اصلی این Repository:
+**🚀 PompNet | MoeinVenom**  
+`ENGINEERED WITH CARE · BUILT AROUND THE REAL CORE`
 
-- Dockerfile
-- railway.json
-- requirements.txt
-- pompnet_brand.py
-- README.md
-- pompnet.css
+ساخته‌شده برای تجربه‌ای حرفه‌ای‌تر؛ با حفظ هسته، داده‌ها و شفافیت فنی.
 
-فایل Branding وظیفه اعمال ظاهر و مشخصات اختصاصی POMP NET را دارد.
-
----
-
-# 🛡️ حفظ قابلیت‌های اصلی
-
-قابلیت‌های اصلی پنل نباید حذف یا خراب شوند.
-
-از جمله:
-
-- Dashboard
-- Users
-- VLESS
-- VMess
-- Trojan
-- Shadowsocks
-- XHTTP
-- Xray
-- Subscription
-- Traffic
-- Expiry
-- Speed Limit
-- Telegram
-- Admin
-- News
-
----
-
-# 🎨 BRANDING
-
-هویت پروژه:
-
-POMP NET
-
-عنوان:
-
-MR: Mohammad Pomp NetPanel
-
-تیم:
-
-Mohammad & Amir
-
-پشتیبانی:
-
-@NovaTunneli
-
-کانال:
-
-https://t.me/pompnet
-
----
-
-# 🔐 ADMIN LOGIN
-
-برای ورود اولیه:
-
-Username:
-
-admin
-
-Password:
-
-admin
-
-مقدار رمز از متغیر زیر دریافت می‌شود:
-
-ADMIN_PASSWORD
-
-برای تست اولیه Railway:
-
-ADMIN_PASSWORD=admin
-
-بعد از ورود اولیه بهتر است رمز تغییر داده شود.
-
----
-
-# 🚂 RAILWAY DEPLOYMENT
-
-## مرحله 1
-
-وارد Railway شوید.
-
-New Project
-
-سپس:
-
-Deploy from GitHub Repo
-
-را انتخاب کنید.
-
-Repository:
-
-MohammadAmir-PompNet
-
----
-
-# ⚙️ مرحله 2 — Variables
-
-در Railway وارد:
-
-Service
-
-↓
-
-Variables
-
-شوید.
-
-برای ورود اولیه:
-
-ADMIN_PASSWORD=admin
-
-قرار دهید.
-
----
-
-# 🔌 مرحله 3 — PORT
-
-برنامه باید روی Port اختصاص داده‌شده توسط Railway اجرا شود.
-
-Dockerfile پروژه از:
-
-0.0.0.0
-
-و:
-
-$PORT
-
-استفاده می‌کند.
-
-بنابراین نباید Port ثابت مثل:
-
-443
-
-تنظیم شود.
-
----
-
-# ▶️ مرحله 4 — DEPLOY
-
-بعد از اتصال GitHub:
-
-Deploy
-
-را انجام دهید.
-
-مراحل:
-
-BUILD
-
-↓
-
-DEPLOY
-
-↓
-
-RUNNING
-
----
-
-# 🩺 HEALTH CHECK
-
-پنل دارای Health Check است:
-
-/health
-
-در صورت موفق بودن:
-
-HTTP 200
-
-برمی‌گردد.
-
-Railway از این مسیر برای بررسی وضعیت سرویس استفاده می‌کند.
-
----
-
-# 🌐 مرحله 5 — DOMAIN
-
-بعد از Deploy موفق:
-
-Service
-
-↓
-
-Settings
-
-↓
-
-Networking
-
-↓
-
-Generate Domain
-
-را انتخاب کنید.
-
-Railway یک Domain HTTPS ایجاد می‌کند.
-
-مثلاً:
-
-https://xxxxx.up.railway.app
-
----
-
-# 🔐 مرحله 6 — LOGIN
-
-بعد از باز شدن پنل:
-
-Username:
-
-admin
-
-Password:
-
-admin
-
-اگر ADMIN_PASSWORD در Railway تغییر کرده باشد، همان رمز جدید استفاده می‌شود.
-
----
-
-# 🧪 بررسی پنل
-
-بعد از Deploy باید قابلیت‌های موجود بررسی شوند.
-
-## Dashboard
-
-- Dashboard
-- وضعیت سرویس
-- آمار
-
-## Users
-
-- ایجاد کاربر
-- ویرایش
-- حذف
-- حجم
-- تاریخ انقضا
-- وضعیت کاربر
-
-## Protocols
-
-- VLESS
-- VMess
-- Trojan
-- Shadowsocks
-- XHTTP
-- Xray
-
-## Subscription
-
-- Subscription
-- لینک اتصال
-- Copy
-- QR
-
-## Traffic
-
-- مصرف ترافیک
-- Volume
-- محدودیت حجم
-
-## Expiry
-
-- تاریخ انقضا
-- محدودیت زمانی
-
-## Speed
-
-- Speed Limit
-
-## Telegram
-
-- Telegram
-- Bot
-- امکانات موجود
-
-## Admin
-
-- Owner
-- Admin
-- مدیریت کاربران مدیریتی
-
-## News
-
-- News
-
----
-
-# 🟢 اصل مهم پروژه
-
-POMP NET یک پنل فیک نیست.
-
-هدف:
-
-حفظ قابلیت‌های واقعی پنل
-
-+
-
-POMP NET Branding
-
-است.
-
-منطق اصلی برنامه نباید برای تغییر برند بازنویسی شود.
-
----
-
-# 🔄 AUTO DEPLOY
-
-در صورت اتصال صحیح GitHub به Railway:
-
-GitHub
-
-↓
-
-Commit
-
-↓
-
-Railway
-
-↓
-
-Automatic Deploy
-
-بنابراین تغییرات جدید Repository می‌توانند به صورت خودکار Deploy شوند.
-
----
-
-# 💾 STORAGE
-
-در Deploy اولیه Railway Volume الزامی نیست.
-
-اما اطلاعاتی که برنامه فقط روی فایل‌های محلی Container ذخیره می‌کند ممکن است بعد از تعویض یا حذف Container باقی نماند.
-
-برای تست:
-
-Volume لازم نیست.
-
-برای استفاده دائمی:
-
-Persistent Storage
-
-باید در نظر گرفته شود.
-
----
-
-# 🛠️ اگر پنل باز نشد
-
-اول:
-
-Railway
-
-↓
-
-Service
-
-↓
-
-Deployments
-
-↓
-
-View Logs
-
-را بررسی کنید.
-
-اگر Build موفق شد ولی پنل باز نشد:
-
-Settings
-
-↓
-
-Networking
-
-↓
-
-Domain
-
-را بررسی کنید.
-
-همچنین:
-
-/health
-
-را بررسی کنید.
-
----
-
-# ❌ کارهایی که نباید انجام شوند
-
-❌ حذف هسته اصلی
-
-❌ ساخت main.py فیک
-
-❌ ساخت pages.py فیک
-
-❌ حذف requirements اصلی
-
-❌ تغییر منطق اصلی فقط برای Branding
-
-❌ تغییر Port به 443
-
-❌ حذف Dockerfile
-
-❌ حذف railway.json
-
----
-
-# 🎯 ساختار نهایی
-
-POMP NET Core
-
-↓
-
-Docker Build
-
-↓
-
-دریافت نسخه اصلی
-
-↓
-
-POMP NET Branding
-
-↓
-
-FastAPI / Uvicorn
-
-↓
-
-Railway
-
-↓
-
-HTTPS Domain
-
-↓
-
-POMP NET Panel
-
----
-
-# 👑 FINAL BRAND
-
-POMP NET
-
-MR: Mohammad Pomp NetPanel
-
-Mohammad & Amir
-
-Support:
-
-@NovaTunneli
-
-Telegram:
-
-https://t.me/pompnet
-
-GitHub:
-
-https://github.com/uxurx7rh7e7xr73uue73e8
-
----
-
-# 🔐 INITIAL LOGIN
-
-Username:
-
-admin
-
-Password:
-
-admin
-
----
-
-## هدف نهایی
-
-حفظ قابلیت‌های واقعی پنل همراه با برندینگ اختصاصی:
-
-# POMP NET
-
-### Mohammad & Amir
+</div>

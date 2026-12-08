@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-ARG AHB_CORE_COMMIT=f95c118169fd6c66e6e5b155a716cbdfc6e330c7
+ARG POMPNET_BASE_COMMIT=f95c118169fd6c66e6e5b155a716cbdfc6e330c7
 ARG XRAY_VERSION=26.7.28
 
 WORKDIR /app
@@ -13,21 +13,19 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     POMPNET_MAX_WS_CONNECTIONS=256 \
     POMPNET_WS_HANDSHAKE_LIMIT=60 \
     POMPNET_WS_HANDSHAKE_WINDOW=60 \
-    POMPNET_HSTS=1 \
-    ADMIN_USERNAME=admin \
-    ADMIN_PASSWORD=admin
+    POMPNET_HSTS=1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
        git ca-certificates curl unzip \
     && rm -rf /var/lib/apt/lists/*
 
-# دریافت هسته واقعی پنل در نسخه مشخص
+# دریافت نسخه ثابت هسته پایه پنل
 RUN git clone \
       https://github.com/uxurx7rh7e7xr73uue73e8/ahbpanel.git \
       /tmp/panel-core \
     && cd /tmp/panel-core \
-    && git checkout --detach "${AHB_CORE_COMMIT}" \
+    && git checkout --detach "${POMPNET_BASE_COMMIT}" \
     && cp -a . /app/ \
     && rm -rf /tmp/panel-core \
     && test -f /app/main.py
@@ -58,6 +56,10 @@ COPY pompnet_brand.py /tmp/pompnet_brand.py
 COPY pompnet_brand_fix.py /tmp/pompnet_brand_fix.py
 COPY pompnet_login_patch.py /tmp/pompnet_login_patch.py
 COPY pompnet_login_credit.py /tmp/pompnet_login_credit.py
+COPY pompnet_jinx_ui.py /tmp/pompnet_jinx_ui.py
+COPY pompnet_integrations_brand.py /tmp/pompnet_integrations_brand.py
+COPY pompnet_subscription_patch.py /tmp/pompnet_subscription_patch.py
+COPY pompnet_subscription_ui.py /tmp/pompnet_subscription_ui.py
 
 # ماژول‌های موجود پروژه
 COPY pompnet_security.py /app/pompnet_security.py
@@ -76,6 +78,10 @@ RUN test -f /app/main.py \
     && test -f /tmp/pompnet_brand_fix.py \
     && test -f /tmp/pompnet_login_patch.py \
     && test -f /tmp/pompnet_login_credit.py \
+    && test -f /tmp/pompnet_jinx_ui.py \
+    && test -f /tmp/pompnet_integrations_brand.py \
+    && test -f /tmp/pompnet_subscription_patch.py \
+    && test -f /tmp/pompnet_subscription_ui.py \
     && test -f /app/pompnet_security.py \
     && test -f /app/pompnet_xray.py \
     && test -f /app/xray_manager.py \
@@ -87,7 +93,11 @@ RUN test -f /app/main.py \
 RUN python /tmp/pompnet_brand.py \
     && python /tmp/pompnet_brand_fix.py \
     && python /tmp/pompnet_login_patch.py \
-    && python /tmp/pompnet_login_credit.py
+    && python /tmp/pompnet_login_credit.py \
+    && python /tmp/pompnet_jinx_ui.py \
+    && python /tmp/pompnet_integrations_brand.py \
+    && python /tmp/pompnet_subscription_patch.py \
+    && python /tmp/pompnet_subscription_ui.py
 
 # نصب وابستگی‌ها
 RUN python -m pip install --upgrade pip \
@@ -104,7 +114,11 @@ RUN python -m py_compile \
     /tmp/pompnet_brand.py \
     /tmp/pompnet_brand_fix.py \
     /tmp/pompnet_login_patch.py \
-    /tmp/pompnet_login_credit.py
+    /tmp/pompnet_login_credit.py \
+    /tmp/pompnet_jinx_ui.py \
+    /tmp/pompnet_integrations_brand.py \
+    /tmp/pompnet_subscription_patch.py \
+    /tmp/pompnet_subscription_ui.py
 
 RUN mkdir -p /data \
     && chmod 700 /data

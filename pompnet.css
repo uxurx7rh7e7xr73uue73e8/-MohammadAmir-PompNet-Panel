@@ -10,7 +10,7 @@
     --pn-glass-border: rgba(255, 255, 255, .12);
     --pn-purple: #8b35ff;
     --pn-blue: #168cff;
-    --pn-pink: #ff3dbb;
+    --pn-pink: #8b35ff;
     --pn-background: #050509;
 
     --pn-text: #f5f5ff;
@@ -492,4 +492,289 @@ button,
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
     }
+}
+
+
+/* =========================================================
+   🚀 PompNet | MoeinVenom PREMIUM DASHBOARD
+   Visual-only layer; preserves existing dashboard controls.
+   ========================================================= */
+:root {
+  --pn-purple: #8b35ff;
+  --pn-blue: #168cff;
+  --pn-background: #050509;
+  --pn-glass: rgba(17, 13, 29, .94);
+  --pn-glass-strong: rgba(12, 10, 20, .97);
+}
+body {
+  background:
+    radial-gradient(ellipse 58% 38% at 100% 0%, rgba(22,140,255,.13), transparent 72%),
+    radial-gradient(ellipse 48% 42% at 0% 100%, rgba(139,53,255,.17), transparent 70%),
+    #050509 !important;
+}
+.sidebar, .mob-bar {
+  background: rgba(8, 7, 14, .97) !important;
+  border-color: rgba(139,53,255,.22) !important;
+  box-shadow: 0 16px 46px rgba(0,0,0,.30), inset 0 1px rgba(255,255,255,.035);
+}
+.sb-logo-icon, .sb-logo-name, .mob-bar > div:first-child {
+  color: #f7f2ff !important;
+  text-shadow: 0 0 18px rgba(139,53,255,.42);
+}
+.sb-logo-icon {
+  background: linear-gradient(135deg,#8b35ff,#168cff) !important;
+  border: 1px solid rgba(255,255,255,.20);
+  box-shadow: 0 0 24px rgba(139,53,255,.28);
+}
+.card, .stat-card, .dashboard-card, .modal, .panel {
+  border-color: rgba(139,53,255,.20) !important;
+  box-shadow: 0 16px 42px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.035);
+}
+button, .btn, .btn-primary, input[type="submit"] {
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+button:hover, .btn:hover, .btn-primary:hover, input[type="submit"]:hover {
+  filter: brightness(1.08);
+}
+#pompnet-super-jinx-banner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: min(100% - 28px, 1500px);
+  margin: 18px auto 12px;
+  padding: 17px 19px;
+  border: 1px solid rgba(139,53,255,.30);
+  border-radius: 20px;
+  background:
+    radial-gradient(420px 160px at 100% 0%,rgba(22,140,255,.17),transparent 72%),
+    linear-gradient(120deg,rgba(24,14,43,.98),rgba(8,10,20,.98));
+  box-shadow: 0 18px 48px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.06);
+  overflow: hidden;
+}
+#pompnet-super-jinx-banner:after {
+  content: "PompNet | MoeinVenom";
+  position: absolute;
+  left: 18px;
+  bottom: -7px;
+  color: rgba(255,255,255,.035);
+  font: 900 32px/1 Orbitron,system-ui,sans-serif;
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+#pompnet-super-jinx-banner .pn-jinx-mark {
+  flex: 0 0 54px;
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  border-radius: 17px;
+  background: linear-gradient(140deg,#8b35ff,#168cff);
+  box-shadow: 0 0 27px rgba(139,53,255,.28);
+  font: 900 23px/1 Orbitron,system-ui,sans-serif;
+}
+#pompnet-super-jinx-banner .pn-jinx-mark b {
+  position: absolute;
+  font-size: 15px;
+  right: 9px;
+  bottom: 7px;
+  color: #fff;
+  text-shadow: 0 0 8px #050509;
+}
+#pompnet-super-jinx-banner .pn-jinx-copy { min-width:0; flex:1; }
+#pompnet-super-jinx-banner strong {
+  display:block;
+  color:#fff;
+  font-size:15px;
+  font-weight:950;
+  letter-spacing:.35px;
+}
+#pompnet-super-jinx-banner em {
+  color:#b98cff;
+  font-style:normal;
+  text-shadow:0 0 15px rgba(139,53,255,.5);
+}
+#pompnet-super-jinx-banner small {
+  display:block;
+  margin-top:5px;
+  color:#c7b2ff;
+  font-size:11px;
+  font-weight:800;
+}
+#pompnet-super-jinx-banner p {
+  margin:5px 0 0;
+  color:#aaa0bd;
+  font-size:11px;
+  line-height:1.9;
+}
+#pompnet-super-jinx-banner .pn-jinx-status {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  white-space:nowrap;
+  border:1px solid rgba(22,140,255,.24);
+  border-radius:999px;
+  padding:8px 11px;
+  color:#b9dcff;
+  background:rgba(22,140,255,.08);
+  font:700 9px/1 Orbitron,system-ui,sans-serif;
+}
+#pompnet-super-jinx-banner .pn-jinx-status i {
+  width:7px;height:7px;border-radius:50%;
+  background:#28e6a1;box-shadow:0 0 12px #28e6a1;
+}
+@media(max-width:700px) {
+  #pompnet-super-jinx-banner {
+    width:calc(100% - 20px);
+    margin:12px auto 10px;
+    padding:14px;
+    gap:11px;
+    border-radius:16px;
+  }
+  #pompnet-super-jinx-banner .pn-jinx-mark {flex-basis:44px;width:44px;height:44px;border-radius:14px;font-size:20px}
+  #pompnet-super-jinx-banner strong {font-size:12px;line-height:1.8}
+  #pompnet-super-jinx-banner p {font-size:10px}
+  #pompnet-super-jinx-banner .pn-jinx-status {display:none}
+}
+
+
+/* PompNet | MoeinVenom — MOBILE LAYOUT RECOVERY */
+/* Fix conflicting left/right sidebar overrides from the legacy theme. */
+html[dir="rtl"] body,
+body { padding:0 !important; }
+.sidebar {
+  right:0 !important;
+  left:auto !important;
+  border-left:1px solid rgba(139,53,255,.24) !important;
+  border-right:0 !important;
+}
+.main {
+  margin-right:var(--sb,252px) !important;
+  margin-left:0 !important;
+  min-width:0 !important;
+  width:auto !important;
+}
+.main.expanded {
+  margin-right:var(--sb-c,74px) !important;
+  margin-left:0 !important;
+}
+@media (max-width:900px) {
+  .sidebar {
+    right:0 !important;
+    left:auto !important;
+    width:min(84vw,310px) !important;
+    max-width:calc(100vw - 24px) !important;
+    transform:translateX(110%) !important;
+    z-index:1200 !important;
+  }
+  .sidebar.open { transform:translateX(0) !important; }
+  .main,.main.expanded {
+    width:100% !important;
+    max-width:100vw !important;
+    min-width:0 !important;
+    margin:0 !important;
+    padding:76px 12px 48px !important;
+  }
+  .mob-bar {
+    position:fixed !important;
+    top:0 !important;
+    left:0 !important;
+    right:0 !important;
+    z-index:1250 !important;
+  }
+  .overlay { z-index:1150 !important; }
+  .page,.page.on { min-width:0 !important; max-width:100% !important; }
+  .page-head,.metrics,.g2,.form-row { min-width:0 !important; max-width:100% !important; }
+  .metrics { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+  .g2,.form-row { grid-template-columns:minmax(0,1fr) !important; }
+  .table-wrap,.table-responsive { max-width:100% !important; overflow-x:auto !important; }
+}
+@media (max-width:480px) {
+  .main,.main.expanded { padding-left:10px !important; padding-right:10px !important; }
+  .metrics { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:9px !important; }
+  .metric,.card,.panel { min-width:0 !important; }
+}
+
+/* PompNet | MoeinVenom — public entry portal, separate from the authenticated dashboard */
+.pompnet-entry-card{position:relative;overflow:hidden;border:1px solid rgba(139,53,255,.34)!important;background:radial-gradient(ellipse at 95% 0%,rgba(22,140,255,.17),transparent 48%),linear-gradient(145deg,rgba(23,14,39,.98),rgba(7,8,17,.98))!important;box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 55px rgba(139,53,255,.12),inset 0 1px rgba(255,255,255,.06)!important}
+.pompnet-entry-card:before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,#168cff,#8b35ff,transparent);box-shadow:0 0 18px #8b35ff}
+.pompnet-entry-logo{width:76px!important;height:76px!important;padding:0!important;border-radius:23px!important;overflow:hidden;box-shadow:0 0 0 5px rgba(139,53,255,.08),0 12px 32px rgba(139,53,255,.28)!important;background:transparent!important}
+.pompnet-entry-logo img{width:100%;height:100%;display:block;object-fit:cover;border-radius:inherit}
+.pompnet-entry-card .brand-name{font-size:18px!important;letter-spacing:.2px}
+.pompnet-entry-card .version{font:800 10px/1.8 system-ui,sans-serif!important;letter-spacing:1.2px;color:#b98cff!important}
+.pompnet-entry-card .status{border-color:rgba(22,140,255,.28)!important;background:rgba(22,140,255,.08)!important;color:#b9dcff!important}
+.pompnet-entry-card h1{font-size:clamp(23px,5vw,32px)!important;line-height:1.65!important;text-shadow:0 0 24px rgba(139,53,255,.2)}
+.pompnet-entry-card .desc{color:#b7adc9!important;font-size:13px!important;line-height:2.15!important}
+.pompnet-entry-card .path{border-color:rgba(139,53,255,.2)!important;background:rgba(139,53,255,.07)!important;color:#cbb3ff!important;text-align:center!important;font:800 11px/1.8 system-ui,sans-serif!important;letter-spacing:.7px}
+.pompnet-entry-card .primary{background:linear-gradient(105deg,#168cff,#653cff,#8b35ff)!important;box-shadow:0 12px 30px rgba(102,55,255,.28)}
+.pompnet-entry-card .secondary{border-color:rgba(139,53,255,.22)!important;background:rgba(255,255,255,.035)!important}
+.pompnet-entry-card .footer{border-top-color:rgba(139,53,255,.18)!important;color:#8d82a4!important}
+@media(max-width:600px){.pompnet-entry-card{padding:24px 19px!important}.pompnet-entry-logo{width:68px!important;height:68px!important}.pompnet-entry-card h1{font-size:23px!important}}
+
+/* PompNet | MoeinVenom image mark and dashboard mobile layout recovery */
+#pompnet-super-jinx-banner .pn-jinx-mark{padding:0;overflow:hidden}
+#pompnet-super-jinx-banner .pn-jinx-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+@media(max-width:900px){
+  body{display:block!important;width:100%!important;max-width:100vw!important;overflow-x:hidden!important}
+  .main,.main.expanded{display:block!important;position:relative!important;right:auto!important;left:auto!important;width:100%!important;max-width:100vw!important;min-width:0!important;margin:0!important;padding:72px 12px 44px!important;overflow-x:hidden!important}
+  .sidebar{right:0!important;left:auto!important;transform:translateX(110%)!important}
+  .sidebar.open{transform:translateX(0)!important}
+  .mob-bar{display:flex!important}
+  #pompnet-super-jinx-banner{width:100%!important;margin:0 auto 14px!important}
+}
+
+
+/* PompNet | MoeinVenom HERO — shared winged artwork */
+#pompnet-super-jinx-banner{min-height:112px;padding:16px 20px;border-color:rgba(139,53,255,.42);background:radial-gradient(ellipse at 100% 0%,rgba(22,140,255,.2),transparent 42%),radial-gradient(ellipse at 0% 100%,rgba(139,53,255,.2),transparent 48%),linear-gradient(120deg,rgba(15,9,31,.99),rgba(5,8,19,.99));box-shadow:0 22px 62px rgba(0,0,0,.35),0 0 32px rgba(139,53,255,.11),inset 0 1px rgba(255,255,255,.07)}
+#pompnet-super-jinx-banner .pn-jinx-mark{flex:0 0 132px;width:132px;height:72px;border-radius:15px;padding:3px;background:rgba(4,5,15,.68);border:1px solid rgba(139,53,255,.28);box-shadow:0 0 28px rgba(139,53,255,.2)}
+#pompnet-super-jinx-banner .pn-jinx-mark img{width:100%;height:100%;object-fit:contain;border-radius:12px;filter:drop-shadow(0 0 9px rgba(139,53,255,.35))}
+#pompnet-super-jinx-banner .pn-jinx-copy{position:relative;z-index:1}
+#pompnet-super-jinx-banner strong{font-size:clamp(14px,1.5vw,19px);letter-spacing:.45px}
+#pompnet-super-jinx-banner small{font-size:12px}
+#pompnet-super-jinx-banner p{max-width:680px;font-size:12px}
+@media(max-width:700px){#pompnet-super-jinx-banner{min-height:0;padding:12px;gap:10px}#pompnet-super-jinx-banner .pn-jinx-mark{flex-basis:88px;width:88px;height:52px;border-radius:12px;padding:2px}#pompnet-super-jinx-banner .pn-jinx-mark img{border-radius:10px}#pompnet-super-jinx-banner strong{font-size:11px}#pompnet-super-jinx-banner small{font-size:10px}#pompnet-super-jinx-banner p{font-size:9px;line-height:1.7}}
+@media(max-width:390px){#pompnet-super-jinx-banner .pn-jinx-mark{flex-basis:68px;width:68px;height:44px}#pompnet-super-jinx-banner{gap:8px}}
+
+
+/* POMP NET MOHAMMAD × PompNet | MoeinVenom — MOBILE DRAWER RECOVERY */
+:root{--pn-background:#050509}
+body,.sidebar,.sidebar.open,.mob-bar{background-color:#050509!important}
+.sidebar{background:#050509!important;border-color:rgba(139,53,255,.22)!important}
+.sidebar .nav-item{color:#c8c2d8!important}
+.sidebar .nav-item:hover,.sidebar .nav-item.on{color:#fff!important;background:linear-gradient(100deg,rgba(139,53,255,.18),rgba(22,140,255,.10))!important}
+.sidebar .sb-logo{border-bottom:1px solid rgba(139,53,255,.2)!important}
+.sidebar .sb-foot{background:#050509!important;border-top:1px solid rgba(139,53,255,.2)!important}
+.sidebar .sb-foot button,.sidebar .sb-foot a.btn{background:#0b0a12!important;border-color:rgba(139,53,255,.22)!important;color:#d8d1e8!important}
+.pompnet-joint-credit{display:block;margin-top:5px;color:#b98cff!important;font-size:10px!important;font-weight:800!important;letter-spacing:.8px!important;text-align:inherit!important;text-shadow:0 0 14px rgba(139,53,255,.3)}
+@media(max-width:900px){
+  .sidebar,.sidebar.collapsed,.sidebar.open,.sidebar.collapsed.open{
+    width:min(86vw,340px)!important;
+    max-width:calc(100vw - 24px)!important;
+    background:#050509!important;
+    border-left:1px solid rgba(139,53,255,.3)!important;
+    box-shadow:-24px 0 70px rgba(0,0,0,.72),0 0 28px rgba(139,53,255,.12)!important;
+  }
+  .sidebar.open .sb-logo-text,.sidebar.open .nav-label,.sidebar.open .nav-sec,.sidebar.open .sb-foot span,
+  .sidebar.collapsed.open .sb-logo-text,.sidebar.collapsed.open .nav-label,.sidebar.collapsed.open .nav-sec,.sidebar.collapsed.open .sb-foot span{
+    display:block!important;
+    visibility:visible!important;
+    opacity:1!important;
+  }
+  .sidebar.open .sb-logo,.sidebar.collapsed.open .sb-logo{justify-content:flex-start!important;padding:18px 16px!important}
+  .sidebar.open .nav-item,.sidebar.collapsed.open .nav-item{
+    display:flex!important;justify-content:flex-start!important;align-items:center!important;
+    gap:12px!important;padding:12px 15px!important;margin:4px 10px!important;
+    width:calc(100% - 20px)!important;text-align:right!important;
+  }
+  .sidebar.open .nav-item svg,.sidebar.collapsed.open .nav-item svg{margin:0!important;flex:0 0 20px!important}
+  .sidebar.open .nav-sec,.sidebar.collapsed.open .nav-sec{padding:13px 18px 6px!important;color:#8f82a8!important}
+  .sidebar.open .sb-foot,.sidebar.collapsed.open .sb-foot{display:flex!important;padding:12px!important;background:#050509!important}
+  .sidebar.open .sb-foot button,.sidebar.open .sb-foot a.btn,
+  .sidebar.collapsed.open .sb-foot button,.sidebar.collapsed.open .sb-foot a.btn{
+    justify-content:center!important;gap:9px!important;padding:12px!important;
+  }
+  .sidebar.open .sb-foot span,.sidebar.collapsed.open .sb-foot span{display:inline!important}
+  .overlay{background:rgba(0,0,0,.62)!important;backdrop-filter:blur(2px)!important}
 }

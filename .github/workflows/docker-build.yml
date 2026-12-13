@@ -54,7 +54,8 @@ jobs:
           grep -q 'POMP NET MOHAMMAD' /tmp/login.html
           grep -q 'PN' /tmp/login.html
           if grep -Eiq 'MoeinVenom|Super[ ]+JinX|SUPER JINX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html; then
-            echo "Unexpected legacy branding found on login page"
+            echo "Unexpected legacy branding found on login page:"
+            grep -Ein 'MoeinVenom|Super[ ]+JinX|SUPER JINX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html | cut -c1-400 || true
             exit 1
           fi
           docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME = \"POMP NET MOHAMMAD\"' /app/telegram_bot.py"

@@ -6,15 +6,27 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&duration=2200&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=62&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;NEXUS+CONTROL+DECK;PANEL+%26+SUBSCRIPTION+EXPERIENCE" alt="Animated POMP NET MOHAMMAD title">
 
-<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2500&pause=700&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AE%D8%A7%D8%B5+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B4%D9%85%D8%A7;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%BE%D9%86%D9%84+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9" alt="Animated Persian POMP identity">
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=750&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D9%BE%D9%86%D9%84+%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9;_%D9%87%D9%88%DB%8C%D8%AA+%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C+POMP+NET;_%D8%B1%D8%A7%D8%A8%D8%B7+%D9%81%D8%A7%D8%B1%D8%B3%DB%8C+%D9%88+%D8%B1%D8%A7%D8%B3%D8%AA%E2%80%8C%DA%86%DB%8C%D9%86;_%D8%AA%D9%88%D8%B3%D8%B9%D9%87+%D8%A8%D8%B1+%D9%BE%D8%A7%DB%8C%D9%87+%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%88%D8%A7%D9%82%D8%B9%DB%8C" alt="Animated Persian POMP NET product messages">
 
 <p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>
 
 <p>
-<img src="https://img.shields.io/badge/IDENTITY-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP identity">
-<img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-20BFA9?style=for-the-badge&labelColor=10091C" alt="Persian RTL">
-<img src="https://img.shields.io/badge/CORE-REAL%20PANEL-7656FF?style=for-the-badge&labelColor=10091C" alt="Panel core">
-<img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&labelColor=10091C" alt="Docker">
+<img src="https://img.shields.io/badge/BRAND-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP NET brand">
+</p>
+
+<p><strong>LIVE GITHUB METRICS · آمار زندهٔ مخزن</strong></p>
+<p>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel"><img src="https://img.shields.io/github/stars/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=STARS&color=E6B94A" alt="Live GitHub stars"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/forks"><img src="https://img.shields.io/github/forks/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=FORKS&color=8B70D6" alt="Live GitHub forks"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/watchers"><img src="https://img.shields.io/github/watchers/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=WATCHERS&color=20BFA9" alt="Live GitHub watchers"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/issues"><img src="https://img.shields.io/github/issues/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=OPEN%20ISSUES&color=E58B45" alt="Live open issues"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/blob/main/LICENSE"><img src="https://img.shields.io/github/license/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&label=LICENSE" alt="Repository license"></a>
+</p>
+
+<p>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=DOCKER%20CI" alt="Live Docker CI status"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LAST%20COMMIT" alt="Live last commit"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/m/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&label=COMMITS%2FMONTH" alt="Live monthly commit activity"></a>
 </p>
 
 <p>

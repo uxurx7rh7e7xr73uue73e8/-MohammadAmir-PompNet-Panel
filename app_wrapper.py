@@ -28,7 +28,7 @@ async def health_check():
 
     return {
         "ok": True,
-        "service": "🚀 PompNet | MoeinVenom",
+        "service": "🚀 POMP NET MOHAMMAD",
         "status": "healthy",
     }
 
@@ -106,7 +106,7 @@ async def pompnet_dashboard_preview():
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050509">
 <meta name="robots" content="noindex,nofollow">
-<title>🚀 PompNet | MoeinVenom | Dashboard Preview</title>
+<title>🚀 POMP NET MOHAMMAD | Dashboard Preview</title>
 <style>
 :root{{--bg:#050509;--card:#11101a;--line:rgba(139,53,255,.24);--text:#f6f3ff;--muted:#a59ab9;--purple:#8b35ff;--blue:#168cff;}}
 *{{box-sizing:border-box}}
@@ -142,10 +142,30 @@ a.btn{{display:inline-flex;align-items:center;justify-content:center;text-decora
 a.btn.secondary{{background:rgba(255,255,255,.06);border:1px solid var(--line)}}
 .note{{margin-top:16px;padding:13px 15px;border-radius:14px;background:rgba(22,140,255,.07);border:1px solid rgba(22,140,255,.18);font-size:11px;line-height:2;color:#c7dfff}}
 footer{{text-align:center;color:#776c8c;font-size:10px;margin-top:22px}}
+
+/* POMP NET MOHAMMAD — Obsidian / Emerald / Champagne / Violet */
+:root{{--bg:#060907;--card:#101711;--line:rgba(220,194,122,.25);--text:#f6f2e7;--muted:#a9aa9f;--purple:#a78bfa;--blue:#36d6a0}}
+body{{background:radial-gradient(850px 460px at 88% -8%,rgba(220,194,122,.14),transparent 62%),radial-gradient(720px 440px at 4% 24%,rgba(54,214,160,.13),transparent 64%),radial-gradient(640px 420px at 52% 110%,rgba(167,139,250,.13),transparent 65%),#060907!important;color:#f6f2e7!important}}
+header{{border-color:rgba(220,194,122,.22);background:rgba(10,15,11,.84);box-shadow:0 18px 48px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.05)}}
+.logo{{background:linear-gradient(135deg,#36d6a0,#d8b66a 58%,#a78bfa)!important;color:#07110b!important;box-shadow:0 0 30px rgba(54,214,160,.22)}}
+.hero,.section,.card{{border-color:rgba(220,194,122,.22)!important;background:linear-gradient(145deg,rgba(18,28,20,.96),rgba(8,12,10,.97))!important;box-shadow:0 18px 52px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.04)}}
+.hero{{background:radial-gradient(ellipse at 92% 0%,rgba(220,194,122,.15),transparent 48%),linear-gradient(135deg,rgba(18,31,22,.98),rgba(8,12,10,.98))!important}}
+h1,h2,h3,.value{{color:#f6f2e7!important;text-shadow:0 0 18px rgba(220,194,122,.10)}}
+.badge,.pill{{border-color:rgba(54,214,160,.28)!important;background:rgba(54,214,160,.08)!important;color:#b9f4d8!important}}
+.pill.port{{border-color:rgba(220,194,122,.28)!important;background:rgba(220,194,122,.08)!important;color:#f1dba4!important}}
+a.btn{{background:linear-gradient(110deg,#15996b,#d8b66a 58%,#9272dc)!important;color:#07110b!important;box-shadow:0 10px 28px rgba(54,214,160,.16)}}
+a.btn.secondary{{background:rgba(255,255,255,.045)!important;border-color:rgba(220,194,122,.25)!important;color:#f6f2e7!important}}
+.note{{background:rgba(54,214,160,.06)!important;border-color:rgba(54,214,160,.2)!important;color:#c5e9d5!important}}
+.pn-social-link{{border-color:rgba(220,194,122,.24)!important;background:linear-gradient(110deg,rgba(54,214,160,.09),rgba(220,194,122,.08),rgba(167,139,250,.08))!important}}
+.pn-social-link b{{color:#e6c77e!important}}
+.brand,.logo,.badge{{animation:pnPreviewGlow 5s ease-in-out infinite}}
+@keyframes pnPreviewGlow{{0%,100%{{filter:brightness(.96)}}50%{{filter:brightness(1.13)}}}}
+@media(prefers-reduced-motion:reduce){{.brand,.logo,.badge{{animation:none!important}}}}
+
 @media(max-width:700px){{.wrap{{padding-top:17px}}header{{align-items:flex-start;flex-direction:column}}.grid{{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}}.card{{padding:14px}}.hero{{padding:18px}}}}
 @media(max-width:390px){{.grid{{grid-template-columns:1fr 1fr}}.badge{{font-size:10px}}}}
 
-/* PompNet | MoeinVenom premium dashboard polish — presentation only */
+/* POMP NET MOHAMMAD premium dashboard polish — presentation only */
 :root{{color-scheme:dark}}
 body{{background-image:radial-gradient(900px 520px at 88% -8%,rgba(139,53,255,.25),transparent 62%),radial-gradient(680px 440px at 4% 24%,rgba(22,140,255,.16),transparent 66%),linear-gradient(180deg,#050509 0%,#090711 58%,#050509 100%)}}
 .wrap{{max-width:1180px;padding-top:34px}}
@@ -153,7 +173,7 @@ header{{padding:14px 17px;border:1px solid rgba(139,53,255,.22);border-radius:20
 .logo{{position:relative;border:1px solid rgba(255,255,255,.22);background:linear-gradient(145deg,#8b35ff 0%,#5120a8 55%,#168cff 100%);box-shadow:0 0 0 5px rgba(139,53,255,.07),0 12px 32px rgba(139,53,255,.28)}}
 .logo:after{{content:"";position:absolute;inset:-5px;border:1px solid rgba(139,53,255,.22);border-radius:19px}}
 .hero{{position:relative;overflow:hidden;padding:clamp(22px,4vw,34px);background:radial-gradient(440px 210px at 100% 0%,rgba(139,53,255,.22),transparent 70%),linear-gradient(125deg,rgba(23,14,40,.97),rgba(8,12,25,.97));border-color:rgba(166,112,255,.32);box-shadow:0 24px 72px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.05)}}
-.hero:after{{content:"PompNet | MoeinVenom";position:absolute;left:22px;bottom:8px;font:900 38px/1 system-ui;letter-spacing:5px;color:rgba(255,255,255,.025);pointer-events:none}}
+.hero:after{{content:"POMP NET MOHAMMAD";position:absolute;left:22px;bottom:8px;font:900 38px/1 system-ui;letter-spacing:5px;color:rgba(255,255,255,.025);pointer-events:none}}
 .hero h2{{font-size:clamp(21px,4vw,29px);letter-spacing:-.5px}}
 .grid{{gap:15px}}
 .card{{position:relative;overflow:hidden;border-color:rgba(139,53,255,.22);background:linear-gradient(145deg,rgba(24,17,39,.96),rgba(10,10,18,.98));box-shadow:0 15px 38px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.035);transition:transform .2s ease,border-color .2s ease}}
@@ -176,7 +196,7 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 <body>
 <main class="wrap">
 <header>
-  <div class="brand"><div class="logo">PM</div><div><h1>POMP NET MOHAMMAD</h1><div class="sub">💙━━━━━━━━━━━━━━━━━━💙<br>🚀 PompNet | MoeinVenom · پنل مدیریت و اشتراک</div></div></div>
+  <div class="brand"><div class="logo">PM</div><div><h1>POMP NET MOHAMMAD</h1><div class="sub">💙━━━━━━━━━━━━━━━━━━💙<br>🚀 POMP NET MOHAMMAD · پنل مدیریت و اشتراک</div></div></div>
   <div class="badge">نمایش اطلاعات · READ ONLY</div>
 </header>
 <section class="hero">
@@ -190,9 +210,9 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 <a class="pn-social-link" href="https://t.me/pompnet" target="_blank" rel="noopener noreferrer"><span>📢 کانال اخبار و اطلاعیه‌ها</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/PompNett" target="_blank" rel="noopener noreferrer"><span>👥 گروه تلگرام</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/Myporoxy18" target="_blank" rel="noopener noreferrer"><span>🛰️ کانال پروکسی</span><b>↗</b></a>
-<a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
-<a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net/" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
-<a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
+<a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
+<a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
+<a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/NovaTunneli" target="_blank" rel="noopener noreferrer"><span>🛟 پشتیبانی تلگرام</span><b>↗</b></a>
   </div>
   <div class="muted" style="margin-top:12px">برای خبرها و اطلاعیه‌های رسمی، کانال تلگرام را دنبال کنید.</div>
@@ -208,7 +228,7 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 <section class="section"><h3>پروتکل‌های ثبت‌شده</h3><div class="pills">{protocol_html}</div></section>
 <section class="section"><h3>پورت‌های موجود در کانفیگ‌ها</h3><div class="pills">{port_html}</div></section>
 <div class="note">نکته: این آمار از داده‌های موجود در حافظه‌ی پردازش خوانده می‌شود؛ این صفحه دیتابیس را تغییر نمی‌دهد و هیچ شناسه یا لینک خصوصی اشتراک را نمایش نمی‌دهد.</div>
-<footer>🚀 PompNet | MoeinVenom · قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</footer>
+<footer>🚀 POMP NET MOHAMMAD · قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</footer>
 </main>
 </body>
 </html>"""

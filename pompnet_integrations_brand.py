@@ -417,9 +417,9 @@ def patch_landing_social():
     <a class="pn-social-link" href="https://t.me/pompnet" target="_blank" rel="noopener noreferrer"><span>📢 کانال اخبار و اطلاعیه‌ها</span><b>↗</b></a>
     <a class="pn-social-link" href="https://t.me/PompNett" target="_blank" rel="noopener noreferrer"><span>👥 گروه تلگرام</span><b>↗</b></a>
     <a class="pn-social-link" href="https://t.me/Myporoxy18" target="_blank" rel="noopener noreferrer"><span>🛰️ کانال پروکسی</span><b>↗</b></a>
-    <a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
-    <a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net/" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
-    <a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI?si=M0M4RXEhIkfuOTfI" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
     <a class="pn-social-link" href="https://t.me/NovaTunneli" target="_blank" rel="noopener noreferrer"><span>🛟 پشتیبانی تلگرام</span><b>↗</b></a>
   </div>
   <div class="pn-social-note">اخبار و اطلاعیه‌های رسمی فقط از کانال اخبار POMP NET منتشر می‌شوند.</div>
@@ -441,9 +441,9 @@ def patch_landing_social():
         "https://t.me/pompnet",
         "https://t.me/PompNett",
         "https://t.me/Myporoxy18",
-        "https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn",
-        "https://www.instagram.com/mohammad_panel_pomp_net/",
-        "https://youtube.com/@pompnetmohammad_m",
+        "https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2?s=cl&p=a&iam=2",
+        "https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==",
+        "https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI?si=M0M4RXEhIkfuOTfI",
         "https://t.me/NovaTunneli",
     )
     if any(item not in saved for item in required):

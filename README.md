@@ -35,6 +35,33 @@
 > [!IMPORTANT]
 > **اصل توسعهٔ POMP NET:** ارتقای ظاهر و تجربهٔ کاربری بدون جایگزین‌کردن هسته، حذف کاربران، دست‌کاری UUIDها، پاک‌کردن inboundها یا آسیب‌زدن به دیتابیس. هر قابلیت عملیاتی باید به داده و منطق واقعی هسته متصل باشد.
 
+## ❤️ امضای زندهٔ POMP NET
+
+<div align="center">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 760 150" role="img" aria-label="POMP NET MOHAMMAD animated red heartbeat">
+  <defs>
+    <linearGradient id="pnRed" x1="0" x2="1"><stop stop-color="#ff9aa8"/><stop offset=".45" stop-color="#ff244d"/><stop offset="1" stop-color="#ff7187"/></linearGradient>
+    <filter id="pnGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="756" height="146" rx="22" fill="#090b13" stroke="#ff3655" stroke-opacity=".35"/>
+  <text x="380" y="36" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">POMP NET MOHAMMAD</text>
+  <circle cx="92" cy="82" r="7" fill="#ff3655" filter="url(#pnGlow)">
+    <animate attributeName="r" values="5;9;5" dur="1.15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".55;1;.55" dur="1.15s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M25 92 H230 L250 92 L270 70 L291 119 L315 48 L339 92 H420 L440 92 L458 81 L475 105 L493 92 H735" fill="none" stroke="url(#pnRed)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#pnGlow)" stroke-dasharray="820" stroke-dashoffset="820">
+    <animate attributeName="stroke-dashoffset" values="820;0;0" keyTimes="0;.62;1" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <text x="380" y="132" text-anchor="middle" fill="#ff8294" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">A SIGNATURE THAT FEELS ALIVE</text>
+</svg>
+
+**یک امضای بصری؛ نه آمار ساختگی اتصال.**
+
+</div>
+
+در README، صفحهٔ ورود، داشبورد و صفحهٔ اشتراک از هویت قرمزِ ضربان‌دار استفاده می‌شود. انیمیشن صرفاً جلوهٔ گرافیکی است و وضعیت آنلاین، سلامت سرور یا اتصال VPN را جعل نمی‌کند.
+
 ## ◈ خوش آمدی به Control Deck
 
 > پنل را مثل یک محصول مستقل ببین: هستهٔ عملیاتی در مرکز، تجربهٔ کاربری در لایهٔ اختصاصی، و دسترسی اشتراک در یک مسیر روشن. این README نقشهٔ فنی همین ساختار است؛ نه فهرستی از قابلیت‌های فرضی.
@@ -56,7 +83,7 @@
 | مسیرهای پنل و اشتراک | [مسیرهای مهم](#important-routes) |
 | لینک اشتراک کاربران | [اشتراک واقعی](#real-subscription) |
 | صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#pompnet-pass) |
-| معماری و پروژه‌های مرجع | [معماری](#architecture) |
+| معماری POMP NET | [معماری](#معماری-pomp-net) |
 | نصب و استقرار | [Railway](#railway-deploy) |
 | امنیت و حفظ اطلاعات | [حفظ داده](#data-security) |
 | وضعیت تست | [چک‌لیست تست](#test-status) |
@@ -171,30 +198,11 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="architecture"></a>
 
-## 🧩 معماری و مرز ادغام
+## 🧬 معماری POMP NET
 
-این مخزن، لایهٔ بسته‌بندی و برندینگ است و هستهٔ پنل را از یک نسخهٔ ثابت دریافت می‌کند. به همین دلیل، همهٔ قابلیت‌های پروژه‌های دیگر را نمی‌توان صرفاً با کپی‌کردن فایل‌های ظاهری به این هسته اضافه کرد.
+POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملیاتی و مسیرهای واقعی برنامه حفظ می‌شوند و لایهٔ برند، ورود، داشبورد و صفحهٔ اشتراک در همین مخزن توسعه پیدا می‌کند. تغییرات ظاهری نباید UUID، کاربران، دیتابیس، inboundها یا منطق احراز هویت را بازنویسی کنند.
 
-پروژه‌های مرجع موردنظر:
-
-- [مرجع طراحی رابط کاربری](https://github.com/x4gpanell/مرجع طراحی رابط کاربری)
-- [MarzbanUpdate](https://github.com/x4gpanell/MarzbanUpdate)
-
-این پروژه‌ها می‌توانند مرجع طراحی تجربهٔ کاربری، صفحهٔ اشتراک و ایده‌های مدیریتی باشند؛ اما **ادغام کامل هسته‌ها و همهٔ قابلیت‌های آن‌ها در این مخزن هنوز انجام‌شده یا تأییدشده نیست**. پیش از هر ادغام باید APIها، مدل داده، وابستگی‌ها، نسخهٔ Xray، مسیرهای اشتراک و مجوز هر جزء جداگانه بررسی و تست رگرسیون اجرا شود.
-
-در این نسخه، الگوهای تجربهٔ کاربری مانند صفحهٔ اشتراک تصویری، فهرست کانفیگ، کپی گروهی و QR با پیاده‌سازی مستقل روی مدل دادهٔ هستهٔ موجود اعمال می‌شوند؛ سورس اختصاصی مرجع طراحی رابط کاربری یا هستهٔ MarzbanUpdate به این مخزن کپی/جایگزین نمی‌شود. مجوزها و اعلان‌های اصلی پروژه‌های مرجع باید در نسخه‌های منبع خود باقی بمانند؛ به‌ویژه فایل LICENSE پروژهٔ مرجع طراحی رابط کاربری محدودیت بازنشر و بازبرندسازی را اعلام می‌کند و MarzbanUpdate با AGPL-3.0 معرفی شده است.
-
-```mermaid
-flowchart TD
-    A[مدیر / کاربر] --> B[Railway HTTPS]
-    B --> C[برنامهٔ وب و پوستهٔ POMP NET]
-    C --> D[هستهٔ پنل]
-    D --> E[مدیریت کاربران و تنظیمات]
-    D --> F[ساخت کانفیگ و Subscription]
-    D --> G[Xray و inboundهای پیکربندی‌شده]
-    C --> H[POMPNET PASS]
-    H --> F
-```
+این پروژه به‌جای فهرست‌کردن نام پروژه‌های دیگر، روی قابلیت‌هایی تمرکز می‌کند که در همین مخزن قابل بررسی و آزمایش‌اند. هر توسعهٔ هسته‌ای فقط با بررسی سازگاری API، مدل داده، وابستگی‌ها و مجوزها و سپس اجرای تست رگرسیون پذیرفته می‌شود.
 
 ## 🧬 تجربهٔ محصول در یک نگاه
 

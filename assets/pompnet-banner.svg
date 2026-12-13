@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080611"/><stop offset=".55" stop-color="#17102b"/><stop offset="1" stop-color="#090d18"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#d8b8ff"/><stop offset=".38" stop-color="#8744d6"/><stop offset="1" stop-color="#281447"/></radialGradient>
+ <linearGradient id="line"><stop stop-color="#ff4d68"/><stop offset=".5" stop-color="#a56bff"/><stop offset="1" stop-color="#54d8e8"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<g fill="none" stroke="#9e70d8" opacity=".18"><circle cx="930" cy="170" r="118"/><circle cx="930" cy="170" r="150"/><circle cx="930" cy="170" r="184"/></g>
+<g transform="translate(930 170) rotate(-23)" fill="none" stroke="url(#line)" filter="url(#glow)"><ellipse rx="190" ry="62" stroke-width="3"/><ellipse rx="154" ry="45" stroke-width="1.5" opacity=".65"/></g>
+<circle cx="930" cy="170" r="78" fill="url(#planet)" filter="url(#glow)"/>
+<path d="M860 163 Q930 115 1000 163 M867 192 Q930 222 993 192" fill="none" stroke="#e9d8ff" opacity=".3" stroke-width="4"/>
+<g fill="#fff" opacity=".8"><circle cx="110" cy="70" r="2"/><circle cx="230" cy="260" r="2"/><circle cx="500" cy="90" r="1.5"/><circle cx="700" cy="300" r="2"/><circle cx="1090" cy="70" r="2"/><circle cx="780" cy="60" r="1.5"/></g>
+<text x="72" y="115" fill="#caa5ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">THE PRIVATE NETWORK SIGNATURE</text>
+<text x="68" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="2">POMP NET</text>
+<text x="70" y="245" fill="#d9c4f6" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="5">MOHAMMAD</text>
+<path d="M72 278 H540" stroke="url(#line)" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+<text x="72" y="316" fill="#b9a7ce" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">CONTROL  ·  CONNECT  ·  CREATE</text>
+<circle cx="1090" cy="285" r="5" fill="#ff536d"><animate attributeName="r" values="4;8;4" dur="1.2s" repeatCount="indefinite"/></circle>
+</svg>

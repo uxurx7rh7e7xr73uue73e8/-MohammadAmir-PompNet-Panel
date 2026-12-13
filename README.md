@@ -1,37 +1,73 @@
 <div align="center">
 
-# ⚡ POMP NET MOHAMMAD
-### PompNet | MoeinVenom // NEXUS CONTROL DECK
+<img src="assets/pompnet-mohammad-logo.svg" width="220" alt="POMP NET MOHAMMAD — نشان اختصاصی">
 
-**فراتر از یک پوسته؛ یک تجربهٔ مدیریتی با امضای اختصاصی POMP NET.**
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=27&duration=2300&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=64&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;NEXUS+CONTROL+DECK;PANEL+%26+SUBSCRIPTION+EXPERIENCE" alt="POMP NET MOHAMMAD animated headline">
 
-`DARK CORE`　·　`NEON IDENTITY`　·　`REAL SUBSCRIPTION`　·　`PERSIAN FIRST`
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2500&pause=700&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AE%D8%A7%D8%B5+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B4%D9%85%D8%A7;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%BE%D9%86%D9%84+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9;_%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C+POMP" alt="امضای فارسی متحرک POMP NET MOHAMMAD">
 
-قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
+<p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-SUPER%20JINX-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="PompNet | MoeinVenom">
-  <img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-168CFF?style=for-the-badge" alt="Persian RTL">
-  <img src="https://img.shields.io/badge/DEPLOY-RAILWAY-7B2CF5?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
-  <img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/IDENTITY-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP NET MOHAMMAD">
+  <img src="https://img.shields.io/badge/EXPERIENCE-PERSIAN%20RTL-20BFA9?style=for-the-badge&labelColor=10091C" alt="Persian RTL">
+  <img src="https://img.shields.io/badge/CORE-REAL%20PANEL-7656FF?style=for-the-badge&labelColor=10091C" alt="Real panel core">
+  <img src="https://img.shields.io/badge/DEPLOY-DOCKER%20%2F%20RAILWAY-2496ED?style=for-the-badge&labelColor=10091C" alt="Docker and Railway">
 </p>
 
-[![Build](https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=flat-square&label=build)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
-[![Last Commit](https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=flat-square)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main)
-> وضعیت مجوز: فایل `LICENSE` در شاخهٔ اصلی این مخزن موجود نیست؛ پیش از انتشار عمومی، مجوز پروژه باید به‌صورت رسمی مشخص و اضافه شود.
+<p>
+  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=BUILD" alt="GitHub Actions build status"></a>
+  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LATEST%20UPDATE" alt="Latest commit"></a>
+</p>
 
-[🌐 وب‌سایت](https://pomp-net.botpool.ai/) · [📢 کانال](https://t.me/pompnet) · [💬 گروه](https://t.me/PompNett) · [🛟 پشتیبانی](https://t.me/NovaTunneli)
+<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_SUPPORT-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official Telegram support"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel"><img src="https://img.shields.io/badge/OPEN_SOURCE-POMP_REPOSITORY-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP repository"></a>
+
+<img src="assets/pompnet-mohammad-showcase.svg" width="100%" alt="POMP NET MOHAMMAD — visual showcase">
+
+<sub>پیش‌نمایش گرافیکی هویت محصول؛ داده‌های داخل تصویر نمونهٔ طراحی‌اند و وضعیت زندهٔ سرور را نشان نمی‌دهند.</sub>
 
 <br>
 
-<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD PompNet | MoeinVenom — interface showcase">
+</div>
 
-<sub>تصویر معرفی رابط کاربری است؛ اعداد و داده‌های داخل تصویر نمونهٔ بصری‌اند، نه وضعیت زندهٔ سرور.</sub>
+<div dir="rtl">
+
+## 💜 به دنیای POMP NET MOHAMMAD خوش آمدی
+
+**POMP NET MOHAMMAD** یک تجربهٔ مدیریتی با هویت اختصاصی، رابط فارسی و طراحی فضایی است؛ جایی که ظاهر حرفه‌ای در کنار حفظ هسته و مسیرهای واقعی پنل قرار می‌گیرد.
 
 </div>
 
 > [!IMPORTANT]
 > **اصل توسعهٔ POMP NET:** ارتقای ظاهر و تجربهٔ کاربری بدون جایگزین‌کردن هسته، حذف کاربران، دست‌کاری UUIDها، پاک‌کردن inboundها یا آسیب‌زدن به دیتابیس. هر قابلیت عملیاتی باید به داده و منطق واقعی هسته متصل باشد.
+
+## ❤️ امضای زندهٔ POMP NET
+
+<div align="center">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 760 150" role="img" aria-label="POMP NET MOHAMMAD animated red heartbeat">
+  <defs>
+    <linearGradient id="pnRed" x1="0" x2="1"><stop stop-color="#ff9aa8"/><stop offset=".45" stop-color="#ff244d"/><stop offset="1" stop-color="#ff7187"/></linearGradient>
+    <filter id="pnGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="756" height="146" rx="22" fill="#090b13" stroke="#ff3655" stroke-opacity=".35"/>
+  <text x="380" y="36" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">POMP NET MOHAMMAD</text>
+  <circle cx="92" cy="82" r="7" fill="#ff3655" filter="url(#pnGlow)">
+    <animate attributeName="r" values="5;9;5" dur="1.15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".55;1;.55" dur="1.15s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M25 92 H230 L250 92 L270 70 L291 119 L315 48 L339 92 H420 L440 92 L458 81 L475 105 L493 92 H735" fill="none" stroke="url(#pnRed)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#pnGlow)" stroke-dasharray="820" stroke-dashoffset="820">
+    <animate attributeName="stroke-dashoffset" values="820;0;0" keyTimes="0;.62;1" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+  <text x="380" y="132" text-anchor="middle" fill="#ff8294" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">A SIGNATURE THAT FEELS ALIVE</text>
+</svg>
+
+**یک امضای بصری؛ نه آمار ساختگی اتصال.**
+
+</div>
+
+در README، صفحهٔ ورود، داشبورد و صفحهٔ اشتراک از هویت قرمزِ ضربان‌دار استفاده می‌شود. انیمیشن صرفاً جلوهٔ گرافیکی است و وضعیت آنلاین، سلامت سرور یا اتصال VPN را جعل نمی‌کند.
 
 ## ◈ خوش آمدی به Control Deck
 
@@ -53,8 +89,8 @@
 | معرفی و قابلیت‌ها | [دربارهٔ پروژه](#about-project) |
 | مسیرهای پنل و اشتراک | [مسیرهای مهم](#important-routes) |
 | لینک اشتراک کاربران | [اشتراک واقعی](#real-subscription) |
-| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#jinx-pass) |
-| معماری و پروژه‌های مرجع | [معماری](#architecture) |
+| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#pompnet-pass) |
+| معماری POMP NET | [معماری](#معماری-pomp-net) |
 | نصب و استقرار | [Railway](#railway-deploy) |
 | امنیت و حفظ اطلاعات | [حفظ داده](#data-security) |
 | وضعیت تست | [چک‌لیست تست](#test-status) |
@@ -79,9 +115,19 @@
 
 ## ✦ دربارهٔ پروژه
 
-**🚀 PompNet | MoeinVenom** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
+**🚀 POMP NET MOHAMMAD** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
 > **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
+
+## ✨ تجربهٔ اختصاصی POMP NET
+
+- **ورود سینمایی:** نمایش کوتاه لوگوی PN و محو نرم به صفحهٔ اصلی؛ بدون تغییر مسیر احراز هویت.
+- **هویت فضایی:** مدارهای متحرک، سیارهٔ نورانی و پس‌زمینهٔ ستاره‌ای؛ افکت‌ها صرفاً بصری‌اند و آمار اتصال جعلی تولید نمی‌کنند.
+- **اشتراک اختصاصی:** حفظ مسیر اصلی `/sub/{uuid}` و استفاده از دادهٔ واقعی همان کاربر.
+- **دسترسی موبایل:** چیدمان واکنش‌گرا برای نمایشگرهای کوچک و کنترل‌های لمسی.
+- **شفافیت وضعیت:** اعداد، پینگ، زمان و مصرف فقط از هسته خوانده می‌شوند؛ در نبود داده، مقدار ساختگی نشان داده نمی‌شود.
+
+> این موارد در سورس طراحی شده‌اند؛ فعال‌شدن روی دامنهٔ عمومی منوط به Build موفق، استقرار Railway و تست مسیرهای واقعی است.
 
 ## ✨ قابلیت‌ها و وضعیت فعلی
 
@@ -89,7 +135,7 @@
 
 | بخش | وضعیت / توضیح |
 |---|---|
-| هویت بصری POMP NET / PompNet | MoeinVenom | پوسته و وصله‌های برندینگ در زمان Build |
+| هویت بصری POMP NET / POMP NET MOHAMMAD | پوسته و وصله‌های برندینگ در زمان Build |
 | ورود مدیر | مسیر واقعی هسته: `/login` |
 | داشبورد مدیریت | داشبورد اصلی هسته: `/dashboard` |
 | پیش‌نمایش آماری | `/pompnet-preview`؛ فقط‌خواندنی، نه جایگزین پنل مدیریت |
@@ -134,7 +180,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 - لینک اشتراک را محرمانه نگه دارید؛ هرکس آن را داشته باشد ممکن است بتواند از اشتراک استفاده کند.
 - این مخزن هیچ UUID، رمز یا لینک خصوصیِ ساختگی را به‌عنوان اشتراک فعال منتشر نمی‌کند.
 
-<a name="jinx-pass"></a>
+<a name="pompnet-pass"></a>
 
 ## 💎 صفحهٔ اشتراک POMPNET PASS
 
@@ -142,7 +188,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <div align="center">
 
-<img src="assets/pompnet-jinx-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک PompNet | MoeinVenom PASS">
+<img src="assets/pompnet-pompnet-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک POMP NET MOHAMMAD PASS">
 
 <sub>طرح معرفی POMPNET PASS؛ مقادیر نمونه در تصویر ثابت‌اند و صفحهٔ اجرایی از رکورد همان کاربر داده می‌خواند.</sub>
 
@@ -150,7 +196,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 - نمایش وضعیت فعال/غیرفعال، حجم مصرف‌شده، حجم باقیمانده و زمان باقی‌مانده بر اساس اطلاعات همان کاربر
 - نمایش پروتکل، پورت، اثر انگشت و محدودیت‌های ثبت‌شده برای همان کانفیگ
-- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOEINVENOM`
+- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOHAMMAD`
 - کپی هر کانفیگ، کپی همهٔ کانفیگ‌ها و QR جداگانه برای هر کانفیگ
 - لینک اشتراک واقعی `/sub/{uuid}` برای افزودن به کلاینت؛ پورت عمومی HTTPS فقط در صورت تنظیم دامنه/TLS روی 443 است و پورت اختصاصی جدیدی برای مسیر ساب ایجاد نمی‌شود
 - مسیر `/pass/{uid}` به‌عنوان نام مستعار صفحهٔ POMPNET PASS، بدون حذف مسیر `/info/{uid}`
@@ -159,30 +205,11 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="architecture"></a>
 
-## 🧩 معماری و مرز ادغام
+## 🧬 معماری POMP NET
 
-این مخزن، لایهٔ بسته‌بندی و برندینگ است و هستهٔ پنل را از یک نسخهٔ ثابت دریافت می‌کند. به همین دلیل، همهٔ قابلیت‌های پروژه‌های دیگر را نمی‌توان صرفاً با کپی‌کردن فایل‌های ظاهری به این هسته اضافه کرد.
+POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملیاتی و مسیرهای واقعی برنامه حفظ می‌شوند و لایهٔ برند، ورود، داشبورد و صفحهٔ اشتراک در همین مخزن توسعه پیدا می‌کند. تغییرات ظاهری نباید UUID، کاربران، دیتابیس، inboundها یا منطق احراز هویت را بازنویسی کنند.
 
-پروژه‌های مرجع موردنظر:
-
-- [Super JinX](https://github.com/x4gpanell/SuperJinX)
-- [MarzbanUpdate](https://github.com/x4gpanell/MarzbanUpdate)
-
-این پروژه‌ها می‌توانند مرجع طراحی تجربهٔ کاربری، صفحهٔ اشتراک و ایده‌های مدیریتی باشند؛ اما **ادغام کامل هسته‌ها و همهٔ قابلیت‌های آن‌ها در این مخزن هنوز انجام‌شده یا تأییدشده نیست**. پیش از هر ادغام باید APIها، مدل داده، وابستگی‌ها، نسخهٔ Xray، مسیرهای اشتراک و مجوز هر جزء جداگانه بررسی و تست رگرسیون اجرا شود.
-
-در این نسخه، الگوهای تجربهٔ کاربری مانند صفحهٔ اشتراک تصویری، فهرست کانفیگ، کپی گروهی و QR با پیاده‌سازی مستقل روی مدل دادهٔ هستهٔ موجود اعمال می‌شوند؛ سورس اختصاصی Super JinX یا هستهٔ MarzbanUpdate به این مخزن کپی/جایگزین نمی‌شود. مجوزها و اعلان‌های اصلی پروژه‌های مرجع باید در نسخه‌های منبع خود باقی بمانند؛ به‌ویژه فایل LICENSE پروژهٔ Super JinX محدودیت بازنشر و بازبرندسازی را اعلام می‌کند و MarzbanUpdate با AGPL-3.0 معرفی شده است.
-
-```mermaid
-flowchart TD
-    A[مدیر / کاربر] --> B[Railway HTTPS]
-    B --> C[برنامهٔ وب و پوستهٔ POMP NET]
-    C --> D[هستهٔ پنل]
-    D --> E[مدیریت کاربران و تنظیمات]
-    D --> F[ساخت کانفیگ و Subscription]
-    D --> G[Xray و inboundهای پیکربندی‌شده]
-    C --> H[POMPNET PASS]
-    H --> F
-```
+این پروژه به‌جای فهرست‌کردن نام پروژه‌های دیگر، روی قابلیت‌هایی تمرکز می‌کند که در همین مخزن قابل بررسی و آزمایش‌اند. هر توسعهٔ هسته‌ای فقط با بررسی سازگاری API، مدل داده، وابستگی‌ها و مجوزها و سپس اجرای تست رگرسیون پذیرفته می‌شود.
 
 ## 🧬 تجربهٔ محصول در یک نگاه
 
@@ -198,12 +225,12 @@ flowchart TD
 
 ## 🎨 هویت و برند
 
-- نام محصول: **🚀 PompNet | MoeinVenom**
-- رنگ پایه: مشکی عمیق `#050509`
-- رنگ تأکیدی: بنفش نئونی `#8B35FF`
-- رنگ مکمل: آبی `#168CFF`
+- نام رسمی و یگانهٔ محصول: **POMP NET MOHAMMAD**
+- نشان اختصاصی: مونوگرام **PN** با سیاره و مدارهای نورانی
 - زبان رابط: فارسی و راست‌چین، با چیدمان واکنش‌گرا
+- سبک بصری: Obsidian Glass، نور فیروزه‌ای، نقره‌ای و هالهٔ فضایی
 - شعار: **قدرت ساخت، آزادی انتخاب، کنترل در دستان تو**
+- قانون برند: نام محصول یا لوگوی برند دیگری در رابط کاربری، صفحهٔ ورود، داشبورد، اشتراک و پیام‌های معرفی نمایش داده نمی‌شود.
 
 برند رابط کاربری و نام‌های نمایشی محصول متعلق به هویت POMP NET هستند. با این حال، فایل‌های LICENSE، NOTICE، اعلان‌های حق‌نشر و انتساب‌های الزامی اجزای بالادستی حذف یا مخفی نمی‌شوند؛ برند رابط کاربری جایگزین تعهدات مجوز نرم‌افزار نیست.
 
@@ -292,7 +319,7 @@ flowchart TD
 | `railway.json` | تنظیمات استقرار Railway |
 | `app_wrapper.py` | لایهٔ راه‌اندازی و مسیرهای کمکی |
 | `pompnet_brand.py` | وصله‌های برندینگ |
-| `pompnet_jinx_ui.py` | تغییرات رابط POMPNET PASS |
+| `pompnet_subscription_ui.py` | تغییرات رابط POMPNET PASS |
 | `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
 | `README.md` | راهنمای پروژه |
 
@@ -312,7 +339,7 @@ flowchart TD
 
 <div align="center">
 
-**🚀 PompNet | MoeinVenom**
+**🚀 POMP NET MOHAMMAD**
 
 [کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
 
@@ -324,7 +351,7 @@ flowchart TD
 
 <div align="center">
 
-**🚀 PompNet | MoeinVenom**  
+**🚀 POMP NET MOHAMMAD**  
 `ENGINEERED WITH CARE · BUILT AROUND THE REAL CORE`
 
 ساخته‌شده برای تجربه‌ای حرفه‌ای‌تر؛ با حفظ هسته، داده‌ها و شفافیت فنی.

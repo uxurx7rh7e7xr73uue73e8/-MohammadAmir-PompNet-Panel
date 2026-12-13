@@ -496,7 +496,7 @@ button,
 
 
 /* =========================================================
-   🚀 PompNet | MoeinVenom PREMIUM DASHBOARD
+   🚀 POMP NET MOHAMMAD PREMIUM DASHBOARD
    Visual-only layer; preserves existing dashboard controls.
    ========================================================= */
 :root {
@@ -554,7 +554,7 @@ button:hover, .btn:hover, .btn-primary:hover, input[type="submit"]:hover {
   overflow: hidden;
 }
 #pompnet-super-jinx-banner:after {
-  content: "PompNet | MoeinVenom";
+  content: "POMP NET MOHAMMAD";
   position: absolute;
   left: 18px;
   bottom: -7px;
@@ -640,7 +640,7 @@ button:hover, .btn:hover, .btn-primary:hover, input[type="submit"]:hover {
 }
 
 
-/* PompNet | MoeinVenom — MOBILE LAYOUT RECOVERY */
+/* POMP NET MOHAMMAD — MOBILE LAYOUT RECOVERY */
 /* Fix conflicting left/right sidebar overrides from the legacy theme. */
 html[dir="rtl"] body,
 body { padding:0 !important; }
@@ -697,7 +697,7 @@ body { padding:0 !important; }
   .metric,.card,.panel { min-width:0 !important; }
 }
 
-/* PompNet | MoeinVenom — public entry portal, separate from the authenticated dashboard */
+/* POMP NET MOHAMMAD — public entry portal, separate from the authenticated dashboard */
 .pompnet-entry-card{position:relative;overflow:hidden;border:1px solid rgba(139,53,255,.34)!important;background:radial-gradient(ellipse at 95% 0%,rgba(22,140,255,.17),transparent 48%),linear-gradient(145deg,rgba(23,14,39,.98),rgba(7,8,17,.98))!important;box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 55px rgba(139,53,255,.12),inset 0 1px rgba(255,255,255,.06)!important}
 .pompnet-entry-card:before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,#168cff,#8b35ff,transparent);box-shadow:0 0 18px #8b35ff}
 .pompnet-entry-logo{width:76px!important;height:76px!important;padding:0!important;border-radius:23px!important;overflow:hidden;box-shadow:0 0 0 5px rgba(139,53,255,.08),0 12px 32px rgba(139,53,255,.28)!important;background:transparent!important}
@@ -713,7 +713,7 @@ body { padding:0 !important; }
 .pompnet-entry-card .footer{border-top-color:rgba(139,53,255,.18)!important;color:#8d82a4!important}
 @media(max-width:600px){.pompnet-entry-card{padding:24px 19px!important}.pompnet-entry-logo{width:68px!important;height:68px!important}.pompnet-entry-card h1{font-size:23px!important}}
 
-/* PompNet | MoeinVenom image mark and dashboard mobile layout recovery */
+/* POMP NET MOHAMMAD image mark and dashboard mobile layout recovery */
 #pompnet-super-jinx-banner .pn-jinx-mark{padding:0;overflow:hidden}
 #pompnet-super-jinx-banner .pn-jinx-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 @media(max-width:900px){
@@ -726,7 +726,7 @@ body { padding:0 !important; }
 }
 
 
-/* PompNet | MoeinVenom HERO — shared winged artwork */
+/* POMP NET MOHAMMAD HERO — shared winged artwork */
 #pompnet-super-jinx-banner{min-height:112px;padding:16px 20px;border-color:rgba(139,53,255,.42);background:radial-gradient(ellipse at 100% 0%,rgba(22,140,255,.2),transparent 42%),radial-gradient(ellipse at 0% 100%,rgba(139,53,255,.2),transparent 48%),linear-gradient(120deg,rgba(15,9,31,.99),rgba(5,8,19,.99));box-shadow:0 22px 62px rgba(0,0,0,.35),0 0 32px rgba(139,53,255,.11),inset 0 1px rgba(255,255,255,.07)}
 #pompnet-super-jinx-banner .pn-jinx-mark{flex:0 0 132px;width:132px;height:72px;border-radius:15px;padding:3px;background:rgba(4,5,15,.68);border:1px solid rgba(139,53,255,.28);box-shadow:0 0 28px rgba(139,53,255,.2)}
 #pompnet-super-jinx-banner .pn-jinx-mark img{width:100%;height:100%;object-fit:contain;border-radius:12px;filter:drop-shadow(0 0 9px rgba(139,53,255,.35))}
@@ -738,7 +738,7 @@ body { padding:0 !important; }
 @media(max-width:390px){#pompnet-super-jinx-banner .pn-jinx-mark{flex-basis:68px;width:68px;height:44px}#pompnet-super-jinx-banner{gap:8px}}
 
 
-/* POMP NET MOHAMMAD × PompNet | MoeinVenom — MOBILE DRAWER RECOVERY */
+/* POMP NET MOHAMMAD × POMP NET MOHAMMAD — MOBILE DRAWER RECOVERY */
 :root{--pn-background:#050509}
 body,.sidebar,.sidebar.open,.mob-bar{background-color:#050509!important}
 .sidebar{background:#050509!important;border-color:rgba(139,53,255,.22)!important}
@@ -777,4 +777,40 @@ body,.sidebar,.sidebar.open,.mob-bar{background-color:#050509!important}
   }
   .sidebar.open .sb-foot span,.sidebar.collapsed.open .sb-foot span{display:inline!important}
   .overlay{background:rgba(0,0,0,.62)!important;backdrop-filter:blur(2px)!important}
+}
+
+
+/* =========================================================
+   POMP NET MOHAMMAD — RED HEARTBEAT SIGNATURE
+   Decorative animation only; no API or connection-state changes.
+   ========================================================= */
+#pompnet-super-jinx-banner .pn-jinx-status {
+  display:inline-flex;align-items:center;gap:9px;
+  padding:8px 12px;border:1px solid rgba(255,54,85,.24);
+  border-radius:999px;background:rgba(38,8,18,.45);
+  color:#ff8495!important;font-size:10px;letter-spacing:1px;
+}
+#pompnet-super-jinx-banner .pn-jinx-status i {
+  display:block;width:7px;height:7px;border-radius:50%;
+  background:#ff3655;box-shadow:0 0 12px #ff3655;
+  animation:pnDashboardPulse 1.15s ease-in-out infinite;
+}
+#pompnet-super-jinx-banner .pn-jinx-status:after {
+  content:"";display:block;width:76px;height:19px;
+  background-repeat:no-repeat;background-size:100% 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 24'%3E%3Cpath d='M0 12H45L54 12 64 4 73 21 84 2 95 12H120L128 12 136 8 144 17 152 12H180' fill='none' stroke='%23ff3655' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='220' stroke-dashoffset='220'%3E%3Canimate attributeName='stroke-dashoffset' values='220;0;0' keyTimes='0;.55;1' dur='2s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E");
+  filter:drop-shadow(0 0 5px rgba(255,54,85,.75));
+}
+@keyframes pnDashboardPulse {
+  0%,100%{transform:scale(.78);opacity:.65}
+  18%{transform:scale(1.35);opacity:1}
+  32%{transform:scale(.9)}
+  48%{transform:scale(1.18);opacity:1}
+}
+@media(max-width:700px){
+  #pompnet-super-jinx-banner{flex-wrap:wrap}
+  #pompnet-super-jinx-banner .pn-jinx-status{margin-inline-start:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  #pompnet-super-jinx-banner .pn-jinx-status i{animation:none}
 }

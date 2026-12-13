@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">POMP NET MOHAMMAD PASS</title><desc id="d">Concept illustration of the subscription page identity, not live account statistics.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05090d"/><stop offset="1" stop-color="#11122a"/></linearGradient><linearGradient id="m"><stop stop-color="#eafffb"/><stop offset=".5" stop-color="#54e8d0"/><stop offset="1" stop-color="#9a9cff"/></linearGradient></defs>
+<rect width="1200" height="520" rx="32" fill="url(#b)"/>
+<rect x="36" y="36" width="1128" height="448" rx="28" fill="#0b111c" stroke="#55e8d0" stroke-opacity=".28"/>
+<circle cx="145" cy="130" r="52" fill="#0d3439" stroke="url(#m)" stroke-width="3"/><text x="145" y="148" text-anchor="middle" fill="#effffb" font-family="Arial" font-size="48" font-weight="bold">PN</text>
+<text x="225" y="125" fill="#f3fffc" font-family="Arial" font-size="32" font-weight="bold" letter-spacing="2">POMP NET MOHAMMAD</text>
+<text x="225" y="165" fill="#79dcca" font-family="Arial" font-size="18" letter-spacing="4">PRIVATE SUBSCRIPTION EXPERIENCE</text>
+<g fill="#101d29" stroke="#31565a"><rect x="75" y="225" width="320" height="160" rx="20"/><rect x="440" y="225" width="320" height="160" rx="20"/><rect x="805" y="225" width="320" height="160" rx="20"/></g>
+<g fill="#8da8ad" font-family="Arial" font-size="19"><text x="110" y="275">ACCOUNT STATUS</text><text x="475" y="275">SUBSCRIPTION LINK</text><text x="840" y="275">CONFIG ACCESS</text></g>
+<g fill="#eafffb" font-family="Arial" font-size="24" font-weight="bold"><text x="110" y="325">LIVE DATA</text><text x="475" y="325">PRIVATE URL</text><text x="840" y="325">QR · COPY · CLIENT</text></g>
+<text x="600" y="440" text-anchor="middle" fill="#80999e" font-family="Arial" font-size="16">ILLUSTRATIVE DESIGN ONLY · ACTUAL VALUES COME FROM THE USER RECORD</text>
+</svg>

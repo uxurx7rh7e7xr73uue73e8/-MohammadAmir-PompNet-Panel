@@ -1,4 +1,4 @@
-name: PompNet | MoeinVenom — Build and Runtime Verification
+name: POMP NET MOHAMMAD — Build and Runtime Verification
 
 on:
   pull_request:
@@ -25,10 +25,10 @@ jobs:
           context: .
           push: false
           load: true
-          tags: pompnet-moeinvenom:ci
+          tags: pompnet-mohammad:ci
 
       - name: Start the panel container
-        run: docker run -d --name pompnet-smoke -p 8080:8080 -e PORT=8080 -e ADMIN_USERNAME=admin -e ADMIN_PASSWORD=smoke-test pompnet-moeinvenom:ci
+        run: docker run -d --name pompnet-smoke -p 8080:8080 -e PORT=8080 -e ADMIN_USERNAME=admin -e ADMIN_PASSWORD=smoke-test pompnet-mohammad:ci
 
       - name: Verify health endpoint
         run: |
@@ -52,9 +52,10 @@ jobs:
         run: |
           curl --fail --silent http://127.0.0.1:8080/login > /tmp/login.html
           grep -q 'POMP NET MOHAMMAD' /tmp/login.html
-          grep -q 'PompNet | MoeinVenom' /tmp/login.html
-          if grep -Eiq 'MR\\. MOHAMMAD|آقا امیر|AHB PANEL|AHBPanel' /tmp/login.html; then
-            echo "Unexpected legacy branding found on login page"
+          grep -q 'PN' /tmp/login.html
+          if grep -Eiq 'MoeinVenom|Super[ ]+JinX|SUPER JINX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html; then
+            echo "Unexpected legacy branding found on login page:"
+            grep -Ein 'MoeinVenom|Super[ ]+JinX|SUPER JINX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html | cut -c1-400 || true
             exit 1
           fi
           docker exec pompnet-smoke sh -c "grep -q 'BOT_NAME = \"POMP NET MOHAMMAD\"' /app/telegram_bot.py"
@@ -64,7 +65,7 @@ jobs:
 
       - name: Verify preserved subscription routes
         run: |
-          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; assert 'pn-live-planet' in open('/app/main.py').read(); print('SUBSCRIPTION ROUTES AND LIVE PLANET: OK')"
+          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; main=open('/app/main.py').read(); css=open('/app/pompnet.css').read(); assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; assert 'pn-live-planet' in main; assert 'pn-heartbeat' in main; assert 'pn-intro-heart' in main; assert 'pnDashboardPulse' in css; print('SUBSCRIPTION ROUTES, ORBITAL PLANET AND RED HEARTBEAT: OK')"
 
       - name: Container logs on failure
         if: failure()

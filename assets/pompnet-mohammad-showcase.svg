@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
+<title id="t">POMP NET MOHAMMAD — orbital identity</title><desc id="d">Dark premium space artwork with an orbital PN emblem and the POMP NET MOHAMMAD wordmark.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03080c"/><stop offset=".55" stop-color="#0a1720"/><stop offset="1" stop-color="#11102b"/></linearGradient>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eafffb"/><stop offset=".45" stop-color="#55e8d0"/><stop offset="1" stop-color="#8f9cff"/></linearGradient>
+ <radialGradient id="p"><stop stop-color="#eafffb"/><stop offset=".24" stop-color="#5af0d2"/><stop offset=".7" stop-color="#126e7a"/><stop offset="1" stop-color="#07111d"/></radialGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="460" rx="34" fill="url(#bg)"/>
+<g fill="#e5fffb" opacity=".72"><circle cx="80" cy="70" r="2"/><circle cx="190" cy="320" r="2"/><circle cx="340" cy="110" r="1.5"/><circle cx="540" cy="60" r="2"/><circle cx="740" cy="350" r="2"/><circle cx="970" cy="90" r="2"/><circle cx="1110" cy="280" r="2"/><circle cx="1040" cy="390" r="1.5"/></g>
+<circle cx="255" cy="230" r="190" fill="none" stroke="#5cebd3" stroke-opacity=".12" stroke-width="2"/>
+<ellipse cx="255" cy="230" rx="208" ry="70" fill="none" stroke="url(#a)" stroke-width="5" transform="rotate(-24 255 230)" filter="url(#g)"/>
+<ellipse cx="255" cy="230" rx="208" ry="70" fill="none" stroke="#9ba6ff" stroke-opacity=".7" stroke-width="3" transform="rotate(54 255 230)"/>
+<circle cx="255" cy="230" r="112" fill="url(#p)" stroke="#e1fff8" stroke-width="4" filter="url(#g)"/>
+<text x="255" y="262" text-anchor="middle" fill="#f1fffb" font-family="Arial,sans-serif" font-size="108" font-weight="800" letter-spacing="-8">PN</text>
+<text x="525" y="205" fill="#f4fffc" font-family="Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="3">POMP NET</text>
+<text x="528" y="270" fill="url(#a)" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="5">MOHAMMAD</text>
+<path d="M530 305h470" stroke="url(#a)" stroke-width="3" opacity=".8"/>
+<text x="530" y="350" fill="#a6c4c4" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">YOUR PRIVATE NETWORK UNIVERSE</text>
+<text x="530" y="390" fill="#8ca1a8" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PERSIAN FIRST · REAL SUBSCRIPTIONS · BUILT WITH CARE</text>
+</svg>

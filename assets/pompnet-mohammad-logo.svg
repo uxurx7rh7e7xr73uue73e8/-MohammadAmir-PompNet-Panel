@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">POMP NET MOHAMMAD emblem</title><desc id="desc">A luminous orbital planet surrounding the PN monogram.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b10"/><stop offset=".55" stop-color="#0b1820"/><stop offset="1" stop-color="#10102a"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#effffb"/><stop offset=".38" stop-color="#65f3d0"/><stop offset=".72" stop-color="#8f9cff"/><stop offset="1" stop-color="#eafffb"/></linearGradient>
+ <radialGradient id="core" cx=".32" cy=".24" r=".8"><stop stop-color="#eafffb"/><stop offset=".22" stop-color="#65f3d0"/><stop offset=".58" stop-color="#167f86"/><stop offset="1" stop-color="#091322"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="12" y="12" width="488" height="488" rx="112" fill="url(#bg)" stroke="url(#metal)" stroke-width="5"/>
+<circle cx="256" cy="256" r="190" fill="none" stroke="#55e8d0" stroke-opacity=".16" stroke-width="2"/>
+<g fill="none" stroke="url(#metal)" filter="url(#glow)">
+ <ellipse cx="256" cy="256" rx="210" ry="76" stroke-width="8" transform="rotate(-28 256 256)"/>
+ <ellipse cx="256" cy="256" rx="210" ry="76" stroke-width="4" opacity=".65" transform="rotate(58 256 256)"/>
+</g>
+<circle cx="256" cy="256" r="116" fill="url(#core)" stroke="#d7fff5" stroke-width="5" filter="url(#glow)"/>
+<path d="M206 188h74c49 0 72 24 72 66 0 42-26 67-73 67h-31v51h-42zm42 38v58h27c22 0 34-10 34-29 0-19-12-29-34-29z" fill="#f3fffd" opacity=".96" transform="translate(-12 -5) scale(.92)"/>
+<circle cx="92" cy="179" r="9" fill="#eafffb" filter="url(#glow)"/><circle cx="416" cy="340" r="7" fill="#a9b5ff" filter="url(#glow)"/>
+</svg>

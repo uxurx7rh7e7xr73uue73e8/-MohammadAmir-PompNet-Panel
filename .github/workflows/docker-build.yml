@@ -65,7 +65,7 @@ jobs:
 
       - name: Verify preserved subscription routes
         run: |
-          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; assert 'pn-live-planet' in open('/app/main.py').read(); print('SUBSCRIPTION ROUTES AND LIVE PLANET: OK')"
+          docker exec pompnet-smoke python -c "from main import app; paths={getattr(r,'path','') for r in app.routes}; main=open('/app/main.py').read(); css=open('/app/pompnet.css').read(); assert '/sub/{uuid}' in paths; assert '/info/{uid}' in paths; assert '/pass/{uid}' in paths; assert 'pn-live-planet' in main; assert 'pn-heartbeat' in main; assert 'pn-intro-heart' in main; assert 'pnDashboardPulse' in css; print('SUBSCRIPTION ROUTES, ORBITAL PLANET AND RED HEARTBEAT: OK')"
 
       - name: Container logs on failure
         if: failure()

@@ -191,6 +191,23 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 @media(max-width:700px){{.wrap{{padding-top:14px}}.grid{{gap:10px}}header{{padding:12px;border-radius:16px}}.hero:after{{font-size:27px}}}}
 @media(prefers-reduced-motion:reduce){{*,*:before,*:after{{transition:none!important;scroll-behavior:auto!important}}}}
 
+
+/* POMP NET MOHAMMAD COLOR SYSTEM V3 — preview mirrors the production panel */
+:root{{--pn-bg:#060907;--pn-emerald:#36d6a0;--pn-gold:#d8b66a;--pn-violet:#a78bfa;--pn-red:#ff465c;--pn-text:#f6f2e7;--pn-muted:#aaa99e;--pn-line:rgba(216,182,106,.30)}}
+html,body{{background-color:#060907!important;color:#f6f2e7!important}}
+body{{background-image:radial-gradient(920px 520px at 88% -8%,rgba(216,182,106,.16),transparent 62%),radial-gradient(740px 470px at 4% 24%,rgba(54,214,160,.15),transparent 64%),radial-gradient(680px 430px at 55% 110%,rgba(167,139,250,.15),transparent 66%),linear-gradient(160deg,#060907,#090e0a 58%,#060907)!important}}
+h1,h2,h3,.hero h2,.section h3{{background:linear-gradient(105deg,#f3e2b4 0%,#36d6a0 34%,#a78bfa 70%,#f3e2b4 100%)!important;background-size:240% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:none!important;animation:pnPompHeadingFlow 8s linear infinite!important}}
+.hero,.section,.card{{border-color:rgba(216,182,106,.30)!important;background:linear-gradient(145deg,rgba(18,28,20,.96),rgba(8,12,10,.97))!important;box-shadow:0 18px 52px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.04)!important}}
+.logo{{background:linear-gradient(135deg,#36d6a0,#d8b66a 58%,#a78bfa)!important;color:#07110b!important;box-shadow:0 0 30px rgba(54,214,160,.22)!important}}
+.badge,.pill{{border-color:rgba(54,214,160,.34)!important;background:rgba(54,214,160,.09)!important;color:#baf3d9!important}}
+a.btn{{background:linear-gradient(110deg,#15996b,#d8b66a 58%,#9272dc)!important;color:#07110b!important;box-shadow:0 10px 28px rgba(54,214,160,.18)!important}}
+a.btn.secondary{{background:rgba(255,255,255,.045)!important;border-color:var(--pn-line)!important;color:#f6f2e7!important}}
+.pn-social-link{{border-color:rgba(216,182,106,.28)!important;background:linear-gradient(110deg,rgba(54,214,160,.09),rgba(216,182,106,.08),rgba(167,139,250,.08))!important;color:#f6f2e7!important}}
+.pn-social-link b{{color:#d8b66a!important}}
+.value{{color:#f6f2e7!important}}
+@keyframes pnPompHeadingFlow{{to{{background-position:240% 0}}}}
+@media(prefers-reduced-motion:reduce){{h1,h2,h3,.hero h2,.section h3{{animation:none!important;background-position:50% 0!important}}}}
+
 </style>
 </head>
 <body>

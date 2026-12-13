@@ -55,6 +55,16 @@ h1,.section-title h2 {{ font-family:'Vazirmatn',sans-serif !important; letter-sp
 .pn-planet-caption{{position:relative;z-index:1;display:grid;gap:5px;max-width:420px;margin:12px 0 0;padding:10px 13px;border:1px solid rgba(150,60,255,.24);border-radius:13px;background:rgba(12,8,25,.58);backdrop-filter:blur(8px)}}
 .pn-planet-caption strong{{font-size:11px;color:#d9c5ff}}
 .pn-planet-caption span{{font-size:10px;line-height:1.9;color:#b8accb}}
+/* Red heartbeat signature — visual-only, never represents real connectivity */
+.pn-heartbeat{{display:flex;align-items:center;gap:10px;position:relative;z-index:2;width:min(100%,360px);margin:14px 0 2px;padding:9px 12px;border:1px solid rgba(255,55,83,.25);border-radius:14px;background:linear-gradient(100deg,rgba(40,8,18,.62),rgba(12,9,20,.62));box-shadow:0 0 24px rgba(255,35,65,.07),inset 0 1px rgba(255,255,255,.035)}}
+.pn-heartbeat svg{{width:100%;height:25px;overflow:visible;filter:drop-shadow(0 0 5px rgba(255,55,83,.85))}}
+.pn-heartbeat path{{fill:none;stroke:#ff3655;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:pnHeartTrace 2.2s ease-in-out infinite}}
+.pn-heartbeat b{{flex:0 0 auto;color:#ff7185;font-size:9px;letter-spacing:1.4px;white-space:nowrap}}
+.pn-heartbeat-dot{{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#ff3655;box-shadow:0 0 12px #ff3655;animation:pnHeartBeat 1.15s ease-in-out infinite}}
+@keyframes pnHeartTrace{{0%{{stroke-dashoffset:420;opacity:.35}}55%{{stroke-dashoffset:0;opacity:1}}100%{{stroke-dashoffset:0;opacity:.75}}}}
+@keyframes pnHeartBeat{{0%,100%{{transform:scale(.78);opacity:.65}}18%{{transform:scale(1.35);opacity:1}}32%{{transform:scale(.9)}}48%{{transform:scale(1.18);opacity:1}}}}
+@media(max-width:620px){{.pn-heartbeat{{max-width:100%;gap:7px;padding:8px 9px}}.pn-heartbeat b{{font-size:8px}}}}
+@media(prefers-reduced-motion:reduce){{.pn-heartbeat path,.pn-heartbeat-dot{{animation:none!important;stroke-dashoffset:0}}}}
 @media(max-width:620px){{.pn-planet-caption{{max-width:calc(100% - 58px);margin-top:8px}}.pn-planet-caption span{{font-size:9px}}}}
 .pn-live-planet{{position:absolute;z-index:0;top:24px;right:26px;width:104px;height:104px;pointer-events:none;opacity:.92;filter:drop-shadow(0 0 24px rgba(139,53,255,.28))}}
 .pn-planet-core{{position:absolute;inset:23px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#e6d9ff 0 3%,#a879ff 12%,#6734bf 38%,#24134f 72%,#080510 100%);box-shadow:inset -12px -8px 18px rgba(0,0,0,.58),0 0 28px rgba(139,53,255,.42)}}
@@ -75,7 +85,8 @@ if planet_marker not in html:
     hero_anchor = '<section class="card hero">'
     if html.count(hero_anchor) != 1:
         raise SystemExit("POMP NET subscription UI: hero anchor not found exactly once")
-    planet_markup = '''<section class="card hero">\n    <div class="pn-live-planet" aria-hidden="true"><span class="pn-orbit pn-orbit-one"></span><span class="pn-orbit pn-orbit-two"></span><span class="pn-planet-core"></span><span class="pn-planet-moon"></span></div>\n    <div class="pn-planet-caption" role="note"><strong>🌌 سیاره اختصاصی POMP NET MOHAMMAD</strong><span>نمایش فضایی متحرک با مدارهای چرخان و قمر شناور؛ این جلوه صرفاً گرافیکی است و وضعیت اتصال یا ترافیک را نشان نمی‌دهد.</span></div>'''
+    planet_markup = '''<section class="card hero">\n    <div class="pn-live-planet" aria-hidden="true"><span class="pn-orbit pn-orbit-one"></span><span class="pn-orbit pn-orbit-two"></span><span class="pn-planet-core"></span><span class="pn-planet-moon"></span></div>\n    <div class="pn-planet-caption" role="note"><strong>🌌 POMP NET MOHAMMAD</strong><span>جهان اختصاصی شما؛ سیاره، مدارهای زنده و نورهای فضایی با طراحی مستقل.</span></div>
+    <div class="pn-heartbeat" aria-label="جلوه گرافیکی ضربان قلب"><span class="pn-heartbeat-dot"></span><b>LIVE SIGNATURE</b><svg viewBox="0 0 360 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 H76 L88 14 L98 5 L108 23 L120 2 L132 14 H165 L176 14 L184 10 L191 18 L200 14 H360"/></svg></div>'''
     html = html.replace(hero_anchor, planet_markup, 1)
 
 
@@ -97,13 +108,17 @@ if planet_marker not in html:
 .pn-cosmic-wordmark{{position:absolute;bottom:2%;text-align:center;display:grid;gap:9px;letter-spacing:.42em;color:#e8fdff;font:700 12px/1.5 system-ui,sans-serif;text-shadow:0 0 18px rgba(91,238,255,.38)}}
 .pn-cosmic-wordmark small{{font:500 10px/1.5 'Vazirmatn',sans-serif;letter-spacing:.12em;color:#9bb8c8}}
 .pn-cosmic-progress{{width:110px;height:2px;margin:5px auto 0;background:linear-gradient(90deg,transparent,#52f2f2,#8d85ff,transparent);transform-origin:center;animation:pnProgress 1.65s ease-in-out both}}
+.pn-intro-heart{{display:flex;align-items:center;gap:8px;width:190px;margin:4px auto 0;color:#ff526c}}
+.pn-intro-heart i{{width:6px;height:6px;border-radius:50%;background:#ff3655;box-shadow:0 0 12px #ff3655;animation:pnHeartBeat 1.15s ease-in-out infinite}}
+.pn-intro-heart svg{{width:100%;height:19px;filter:drop-shadow(0 0 5px rgba(255,54,85,.8))}}
+.pn-intro-heart path{{fill:none;stroke:#ff3655;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:300;stroke-dashoffset:300;animation:pnHeartTrace 2s ease-in-out infinite}}
 @keyframes pnStarDrift{{from{{transform:translateY(0)}}to{{transform:translateY(90px)}}}}
 @keyframes pnOrbitTravel{{from{{rotate:0deg}}to{{rotate:360deg}}}}
 @keyframes pnMoonPath{{0%,100%{{translate:0 0}}50%{{translate:17px -13px}}}}
 @keyframes pnPlanetPulse{{0%,100%{{scale:1;filter:saturate(1)}}50%{{scale:1.045;filter:saturate(1.25)}}}}
 @keyframes pnProgress{{0%{{scaleX(0);opacity:.2}}70%{{scaleX(1);opacity:1}}100%{{scaleX(1);opacity:0}}}}
 @media(max-width:620px){{.pn-cosmic-stage{{width:min(84vw,330px)}}.pn-cosmic-wordmark{{bottom:0;font-size:11px}}}}
-@media(prefers-reduced-motion:reduce){{.pn-cosmic-intro,.pn-cosmic-stars,.pn-cosmic-planet,.pn-cosmic-orbit,.pn-cosmic-moon,.pn-cosmic-flare,.pn-cosmic-progress{{animation:none!important;transition:none!important}}}}
+@media(prefers-reduced-motion:reduce){{.pn-cosmic-intro,.pn-cosmic-stars,.pn-cosmic-planet,.pn-cosmic-orbit,.pn-cosmic-moon,.pn-cosmic-flare,.pn-cosmic-progress,.pn-intro-heart i,.pn-intro-heart path{{animation:none!important;transition:none!important;stroke-dashoffset:0}}}}
 </style>"""
     if "pompnet-cosmic-experience" not in html:
         html = html.replace("</head>", cosmic_style + "\n</head>", 1)
@@ -113,7 +128,7 @@ if planet_marker not in html:
   <div class="pn-cosmic-stage" aria-hidden="true">
     <span class="pn-cosmic-orbit"></span><span class="pn-cosmic-orbit pn-two"></span><span class="pn-cosmic-orbit pn-three"></span>
     <span class="pn-cosmic-planet"></span><span class="pn-cosmic-moon"></span><span class="pn-cosmic-flare"></span>
-    <div class="pn-cosmic-wordmark">POMP NET MOHAMMAD<small>UNIVERSE • YOUR CONNECTION</small><span class="pn-cosmic-progress"></span></div>
+    <div class="pn-cosmic-wordmark">POMP NET MOHAMMAD<small>YOUR PRIVATE NETWORK UNIVERSE</small><span class="pn-cosmic-progress"></span><span class="pn-intro-heart"><i></i><svg viewBox="0 0 260 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 H70 L80 12 L90 4 L100 20 L110 2 L122 12 H150 L160 12 L168 8 L176 16 L185 12 H260"/></svg></span></div>
   </div>
 </div>
 <script id="pn-cosmic-intro-script">

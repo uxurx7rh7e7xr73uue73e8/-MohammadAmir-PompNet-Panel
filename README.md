@@ -1,34 +1,41 @@
 <div align="center">
 
-<p><img src="assets/pompnet-mohammad-logo.svg" width="136" alt="POMP NET MOHAMMAD logo"></p>
+<img src="assets/pompnet-mohammad-logo.svg" width="220" alt="POMP NET MOHAMMAD — نشان اختصاصی">
 
-# ⚡ POMP NET MOHAMMAD
-### POMP NET MOHAMMAD // NEXUS CONTROL DECK
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=27&duration=2300&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=64&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;NEXUS+CONTROL+DECK;PANEL+%26+SUBSCRIPTION+EXPERIENCE" alt="POMP NET MOHAMMAD animated headline">
 
-**فراتر از یک پوسته؛ یک تجربهٔ مدیریتی با امضای اختصاصی POMP NET.**
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2500&pause=700&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AE%D8%A7%D8%B5+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B4%D9%85%D8%A7;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%BE%D9%86%D9%84+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9;_%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C+POMP" alt="امضای فارسی متحرک POMP NET MOHAMMAD">
 
-`DARK CORE`　·　`NEON IDENTITY`　·　`REAL SUBSCRIPTION`　·　`PERSIAN FIRST`
-
-قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
+<p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-POMP%20NET%20MOHAMMAD-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP NET MOHAMMAD">
-  <img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-168CFF?style=for-the-badge" alt="Persian RTL">
-  <img src="https://img.shields.io/badge/DEPLOY-RAILWAY-7B2CF5?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
-  <img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/IDENTITY-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP NET MOHAMMAD">
+  <img src="https://img.shields.io/badge/EXPERIENCE-PERSIAN%20RTL-20BFA9?style=for-the-badge&labelColor=10091C" alt="Persian RTL">
+  <img src="https://img.shields.io/badge/CORE-REAL%20PANEL-7656FF?style=for-the-badge&labelColor=10091C" alt="Real panel core">
+  <img src="https://img.shields.io/badge/DEPLOY-DOCKER%20%2F%20RAILWAY-2496ED?style=for-the-badge&labelColor=10091C" alt="Docker and Railway">
 </p>
 
-[![Build](https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=flat-square&label=build)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
-[![Last Commit](https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=flat-square)](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main)
-> وضعیت مجوز: فایل `LICENSE` در شاخهٔ اصلی این مخزن موجود نیست؛ پیش از انتشار عمومی، مجوز پروژه باید به‌صورت رسمی مشخص و اضافه شود.
+<p>
+  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=BUILD" alt="GitHub Actions build status"></a>
+  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LATEST%20UPDATE" alt="Latest commit"></a>
+</p>
 
-[🌐 وب‌سایت](https://pomp-net.botpool.ai/) · [📢 کانال](https://t.me/pompnet) · [💬 گروه](https://t.me/PompNett) · [🛟 پشتیبانی](https://t.me/NovaTunneli)
+<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_SUPPORT-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official Telegram support"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel"><img src="https://img.shields.io/badge/OPEN_SOURCE-POMP_REPOSITORY-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP repository"></a>
+
+<img src="assets/pompnet-mohammad-showcase.svg" width="100%" alt="POMP NET MOHAMMAD — visual showcase">
+
+<sub>پیش‌نمایش گرافیکی هویت محصول؛ داده‌های داخل تصویر نمونهٔ طراحی‌اند و وضعیت زندهٔ سرور را نشان نمی‌دهند.</sub>
 
 <br>
 
-<img src="assets/pompnet-mohammad-showcase.svg" width="100%" alt="POMP NET MOHAMMAD POMP NET MOHAMMAD — interface showcase">
+</div>
 
-<sub>تصویر معرفی رابط کاربری است؛ اعداد و داده‌های داخل تصویر نمونهٔ بصری‌اند، نه وضعیت زندهٔ سرور.</sub>
+<div dir="rtl">
+
+## 💜 به دنیای POMP NET MOHAMMAD خوش آمدی
+
+**POMP NET MOHAMMAD** یک تجربهٔ مدیریتی با هویت اختصاصی، رابط فارسی و طراحی فضایی است؛ جایی که ظاهر حرفه‌ای در کنار حفظ هسته و مسیرهای واقعی پنل قرار می‌گیرد.
 
 </div>
 

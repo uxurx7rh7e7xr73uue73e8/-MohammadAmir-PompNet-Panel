@@ -542,3 +542,21 @@ body>.card>h1{display:none!important}
 .pompnet-login-perks span+span{border-right:1px solid rgba(139,53,255,.2)}
 .pompnet-login-perks b{color:#b779ff;font-size:13px;text-shadow:0 0 12px rgba(139,53,255,.5)}
 @media(max-width:420px){.pompnet-login-perks{gap:4px;padding:10px 3px}.pompnet-login-perks span{font-size:8px;gap:3px}.pompnet-login-perks b{font-size:11px}}
+
+
+/* POMP NET MOHAMMAD — red heartbeat login signature */
+.pompnet-login-heartbeat{
+  width:min(100%,360px);min-height:42px;margin:12px auto 4px;padding:8px 11px;
+  display:flex;align-items:center;gap:10px;direction:ltr;
+  border:1px solid rgba(255,54,85,.28);border-radius:14px;
+  background:linear-gradient(100deg,rgba(45,8,19,.68),rgba(12,9,20,.72));
+  box-shadow:0 0 26px rgba(255,36,77,.09),inset 0 1px rgba(255,255,255,.04);
+}
+.pompnet-login-heartbeat b{flex:0 0 auto;color:#ff8294;font:800 9px/1 Arial,sans-serif;letter-spacing:1.6px}
+.pompnet-login-heartbeat svg{width:100%;height:28px;overflow:visible;filter:drop-shadow(0 0 5px rgba(255,36,77,.8))}
+.pompnet-login-heartbeat path{fill:none;stroke:#ff3655;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:pompnetHeartTrace 2.25s ease-in-out infinite}
+.pompnet-heart-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#ff3655;box-shadow:0 0 13px #ff3655;animation:pompnetHeartBeat 1.15s ease-in-out infinite}
+@keyframes pompnetHeartTrace{0%{stroke-dashoffset:420;opacity:.35}58%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.72}}
+@keyframes pompnetHeartBeat{0%,100%{transform:scale(.78);opacity:.65}18%{transform:scale(1.35);opacity:1}32%{transform:scale(.9)}48%{transform:scale(1.18);opacity:1}}
+@media(max-width:480px){.pompnet-login-heartbeat{gap:7px;padding:7px 8px}.pompnet-login-heartbeat b{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.pompnet-login-heartbeat path,.pompnet-heart-dot{animation:none!important;stroke-dashoffset:0}}

@@ -78,6 +78,52 @@ if planet_marker not in html:
     planet_markup = '''<section class="card hero">\n    <div class="pn-live-planet" aria-hidden="true"><span class="pn-orbit pn-orbit-one"></span><span class="pn-orbit pn-orbit-two"></span><span class="pn-planet-core"></span><span class="pn-planet-moon"></span></div>\n    <div class="pn-planet-caption" role="note"><strong>🌌 سیاره اختصاصی POMP NET MOHAMMAD</strong><span>نمایش فضایی متحرک با مدارهای چرخان و قمر شناور؛ این جلوه صرفاً گرافیکی است و وضعیت اتصال یا ترافیک را نشان نمی‌دهد.</span></div>'''
     html = html.replace(hero_anchor, planet_markup, 1)
 
+
+    cosmic_style = """<style id="pompnet-cosmic-experience">
+/* POMP NET MOHAMMAD — cinematic subscription entrance; presentation only */
+.pn-cosmic-intro{{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,rgba(0,218,230,.12),transparent 34%),radial-gradient(ellipse at 50% 100%,rgba(78,55,180,.16),transparent 48%),#03060b;opacity:1;visibility:visible;transition:opacity .85s ease,visibility .85s ease}}
+.pn-cosmic-intro.pn-exit{{opacity:0;visibility:hidden;pointer-events:none}}
+.pn-cosmic-stars,.pn-cosmic-stars:before,.pn-cosmic-stars:after{{position:absolute;inset:-30%;content:"";pointer-events:none;background-image:radial-gradient(1px 1px at 12% 18%,rgba(170,255,255,.9) 50%,transparent 100%),radial-gradient(1px 1px at 78% 24%,rgba(150,180,255,.8) 50%,transparent 100%),radial-gradient(2px 2px at 44% 72%,rgba(255,255,255,.7) 50%,transparent 100%),radial-gradient(1px 1px at 88% 81%,rgba(70,235,255,.8) 50%,transparent 100%);background-size:230px 230px;animation:pnStarDrift 24s linear infinite}}
+.pn-cosmic-stars:before{{transform:translate(70px,35px) scale(1.3);opacity:.45;animation-duration:34s}}
+.pn-cosmic-stars:after{{transform:translate(-45px,-60px) scale(.8);opacity:.55;animation-duration:18s}}
+.pn-cosmic-stage{{position:relative;width:min(78vw,360px);aspect-ratio:1;display:grid;place-items:center;filter:drop-shadow(0 0 42px rgba(0,214,230,.17))}}
+.pn-cosmic-planet{{position:absolute;width:43%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 23%,#eaffff 0 2%,#9afcff 8%,#28c9d8 25%,#087b9e 48%,#102b58 73%,#050b19 100%);box-shadow:inset -22px -18px 34px rgba(0,0,0,.7),inset 8px 7px 18px rgba(255,255,255,.22),0 0 35px rgba(41,222,238,.36),0 0 95px rgba(58,118,255,.22);animation:pnPlanetPulse 4.8s ease-in-out infinite}}
+.pn-cosmic-planet:before{{content:"";position:absolute;inset:10% 3%;border-radius:50%;background:repeating-linear-gradient(165deg,transparent 0 13px,rgba(160,255,255,.10) 14px 16px,transparent 18px 28px);filter:blur(2px);transform:rotate(-18deg);opacity:.7}}
+.pn-cosmic-orbit{{position:absolute;width:92%;height:34%;border:1px solid rgba(104,246,255,.72);border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 14px rgba(72,229,255,.18),inset 0 0 12px rgba(72,229,255,.08);animation:pnOrbitTravel 8s linear infinite}}
+.pn-cosmic-orbit.pn-two{{width:108%;height:47%;border-color:rgba(132,150,255,.48);transform:rotate(53deg);animation-duration:13s;animation-direction:reverse}}
+.pn-cosmic-orbit.pn-three{{width:78%;height:25%;border-color:rgba(255,255,255,.25);transform:rotate(76deg);animation-duration:17s}}
+.pn-cosmic-moon{{position:absolute;width:13px;height:13px;left:10%;top:38%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#7df8ff 45%,#2383d9);box-shadow:0 0 18px #42eaff;animation:pnMoonPath 7s ease-in-out infinite}}
+.pn-cosmic-flare{{position:absolute;width:9px;height:9px;right:13%;top:24%;border-radius:50%;background:#c9b9ff;box-shadow:0 0 18px #9a8cff;animation:pnMoonPath 5s ease-in-out infinite reverse}}
+.pn-cosmic-wordmark{{position:absolute;bottom:2%;text-align:center;display:grid;gap:9px;letter-spacing:.42em;color:#e8fdff;font:700 12px/1.5 system-ui,sans-serif;text-shadow:0 0 18px rgba(91,238,255,.38)}}
+.pn-cosmic-wordmark small{{font:500 10px/1.5 'Vazirmatn',sans-serif;letter-spacing:.12em;color:#9bb8c8}}
+.pn-cosmic-progress{{width:110px;height:2px;margin:5px auto 0;background:linear-gradient(90deg,transparent,#52f2f2,#8d85ff,transparent);transform-origin:center;animation:pnProgress 1.65s ease-in-out both}}
+@keyframes pnStarDrift{{from{{transform:translateY(0)}}to{{transform:translateY(90px)}}}}
+@keyframes pnOrbitTravel{{from{{rotate:0deg}}to{{rotate:360deg}}}}
+@keyframes pnMoonPath{{0%,100%{{translate:0 0}}50%{{translate:17px -13px}}}}
+@keyframes pnPlanetPulse{{0%,100%{{scale:1;filter:saturate(1)}}50%{{scale:1.045;filter:saturate(1.25)}}}}
+@keyframes pnProgress{{0%{{scaleX(0);opacity:.2}}70%{{scaleX(1);opacity:1}}100%{{scaleX(1);opacity:0}}}}
+@media(max-width:620px){{.pn-cosmic-stage{{width:min(84vw,330px)}}.pn-cosmic-wordmark{{bottom:0;font-size:11px}}}}
+@media(prefers-reduced-motion:reduce){{.pn-cosmic-intro,.pn-cosmic-stars,.pn-cosmic-planet,.pn-cosmic-orbit,.pn-cosmic-moon,.pn-cosmic-flare,.pn-cosmic-progress{{animation:none!important;transition:none!important}}}}
+</style>"""
+    if "id=\\"pompnet-cosmic-experience\\"" not in html:
+        html = html.replace("</head>", cosmic_style + "\\n</head>", 1)
+
+    intro_markup = \'\'\'<div id="pn-cosmic-intro" class="pn-cosmic-intro" role="status" aria-label="POMP NET MOHAMMAD">
+  <div class="pn-cosmic-stars" aria-hidden="true"></div>
+  <div class="pn-cosmic-stage" aria-hidden="true">
+    <span class="pn-cosmic-orbit"></span><span class="pn-cosmic-orbit pn-two"></span><span class="pn-cosmic-orbit pn-three"></span>
+    <span class="pn-cosmic-planet"></span><span class="pn-cosmic-moon"></span><span class="pn-cosmic-flare"></span>
+    <div class="pn-cosmic-wordmark">POMP NET MOHAMMAD<small>UNIVERSE • YOUR CONNECTION</small><span class="pn-cosmic-progress"></span></div>
+  </div>
+</div>
+<script id="pn-cosmic-intro-script">
+(function(){{var intro=document.getElementById("pn-cosmic-intro");if(!intro)return;var delay=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?120:1900;window.setTimeout(function(){{intro.classList.add("pn-exit");window.setTimeout(function(){{if(intro&&intro.parentNode)intro.parentNode.removeChild(intro);}},900);}},delay);}})();
+</script>\'\'\'
+    if 'id="pn-cosmic-intro"' not in html:
+        if "<body>" not in html:
+            raise SystemExit("POMP NET subscription UI: body anchor missing; refusing cosmetic injection")
+        html = html.replace("<body>", "<body>\\n" + intro_markup, 1)
+
 updated = source[:start] + html + source[end:]
 if updated != source:
     with tempfile.TemporaryDirectory(prefix="pompnet-sub-ui-") as folder:

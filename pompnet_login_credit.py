@@ -62,5 +62,5 @@ if count != 1:
 updated = source.replace(OLD, NEW, 1)
 MAIN.write_text(updated, encoding="utf-8")
 
-print("POMP NET MOHAMMAD LOGIN BRAND LOGIN BRAND: OK")
+print("POMP NET MOHAMMAD LOGIN BRAND: OK")
 print("AMIR BRANDING: NOT INSERTED")

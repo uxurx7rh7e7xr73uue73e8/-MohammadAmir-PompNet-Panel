@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ POMP NET MOHAMMAD
-### PompNet | MoeinVenom // NEXUS CONTROL DECK
+### POMP NET MOHAMMAD // NEXUS CONTROL DECK
 
 **فراتر از یک پوسته؛ یک تجربهٔ مدیریتی با امضای اختصاصی POMP NET.**
 
@@ -10,7 +10,7 @@
 قدرت ساخت، آزادی انتخاب، کنترل در دستان تو
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-SUPER%20JINX-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="PompNet | MoeinVenom">
+  <img src="https://img.shields.io/badge/PROJECT-POMP%20NET%20MOHAMMAD-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP NET MOHAMMAD">
   <img src="https://img.shields.io/badge/INTERFACE-PERSIAN%20RTL-168CFF?style=for-the-badge" alt="Persian RTL">
   <img src="https://img.shields.io/badge/DEPLOY-RAILWAY-7B2CF5?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
   <img src="https://img.shields.io/badge/CONTAINER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
@@ -24,7 +24,7 @@
 
 <br>
 
-<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD PompNet | MoeinVenom — interface showcase">
+<img src="assets/pompnet-super-jinx-showcase.svg" width="100%" alt="POMP NET MOHAMMAD POMP NET MOHAMMAD — interface showcase">
 
 <sub>تصویر معرفی رابط کاربری است؛ اعداد و داده‌های داخل تصویر نمونهٔ بصری‌اند، نه وضعیت زندهٔ سرور.</sub>
 
@@ -53,7 +53,7 @@
 | معرفی و قابلیت‌ها | [دربارهٔ پروژه](#about-project) |
 | مسیرهای پنل و اشتراک | [مسیرهای مهم](#important-routes) |
 | لینک اشتراک کاربران | [اشتراک واقعی](#real-subscription) |
-| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#jinx-pass) |
+| صفحهٔ اختصاصی POMPNET PASS | [POMPNET PASS](#pompnet-pass) |
 | معماری و پروژه‌های مرجع | [معماری](#architecture) |
 | نصب و استقرار | [Railway](#railway-deploy) |
 | امنیت و حفظ اطلاعات | [حفظ داده](#data-security) |
@@ -79,7 +79,7 @@
 
 ## ✦ دربارهٔ پروژه
 
-**🚀 PompNet | MoeinVenom** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
+**🚀 POMP NET MOHAMMAD** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
 > **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
 
@@ -89,7 +89,7 @@
 
 | بخش | وضعیت / توضیح |
 |---|---|
-| هویت بصری POMP NET / PompNet | MoeinVenom | پوسته و وصله‌های برندینگ در زمان Build |
+| هویت بصری POMP NET / POMP NET MOHAMMAD | پوسته و وصله‌های برندینگ در زمان Build |
 | ورود مدیر | مسیر واقعی هسته: `/login` |
 | داشبورد مدیریت | داشبورد اصلی هسته: `/dashboard` |
 | پیش‌نمایش آماری | `/pompnet-preview`؛ فقط‌خواندنی، نه جایگزین پنل مدیریت |
@@ -134,7 +134,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 - لینک اشتراک را محرمانه نگه دارید؛ هرکس آن را داشته باشد ممکن است بتواند از اشتراک استفاده کند.
 - این مخزن هیچ UUID، رمز یا لینک خصوصیِ ساختگی را به‌عنوان اشتراک فعال منتشر نمی‌کند.
 
-<a name="jinx-pass"></a>
+<a name="pompnet-pass"></a>
 
 ## 💎 صفحهٔ اشتراک POMPNET PASS
 
@@ -142,7 +142,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <div align="center">
 
-<img src="assets/pompnet-jinx-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک PompNet | MoeinVenom PASS">
+<img src="assets/pompnet-pompnet-pass-showcase.svg" width="100%" alt="پیش‌نمایش گرافیکی صفحه اشتراک POMP NET MOHAMMAD PASS">
 
 <sub>طرح معرفی POMPNET PASS؛ مقادیر نمونه در تصویر ثابت‌اند و صفحهٔ اجرایی از رکورد همان کاربر داده می‌خواند.</sub>
 
@@ -150,7 +150,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 - نمایش وضعیت فعال/غیرفعال، حجم مصرف‌شده، حجم باقیمانده و زمان باقی‌مانده بر اساس اطلاعات همان کاربر
 - نمایش پروتکل، پورت، اثر انگشت و محدودیت‌های ثبت‌شده برای همان کانفیگ
-- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOEINVENOM`
+- ساخت فهرست کانفیگ‌ها با تابع واقعی تولید کانفیگ هسته و نام‌گذاری `POMPNET-MOHAMMAD`
 - کپی هر کانفیگ، کپی همهٔ کانفیگ‌ها و QR جداگانه برای هر کانفیگ
 - لینک اشتراک واقعی `/sub/{uuid}` برای افزودن به کلاینت؛ پورت عمومی HTTPS فقط در صورت تنظیم دامنه/TLS روی 443 است و پورت اختصاصی جدیدی برای مسیر ساب ایجاد نمی‌شود
 - مسیر `/pass/{uid}` به‌عنوان نام مستعار صفحهٔ POMPNET PASS، بدون حذف مسیر `/info/{uid}`
@@ -165,12 +165,12 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 پروژه‌های مرجع موردنظر:
 
-- [Super JinX](https://github.com/x4gpanell/SuperJinX)
+- [reference UI source](https://github.com/x4gpanell/SuperJinX)
 - [MarzbanUpdate](https://github.com/x4gpanell/MarzbanUpdate)
 
 این پروژه‌ها می‌توانند مرجع طراحی تجربهٔ کاربری، صفحهٔ اشتراک و ایده‌های مدیریتی باشند؛ اما **ادغام کامل هسته‌ها و همهٔ قابلیت‌های آن‌ها در این مخزن هنوز انجام‌شده یا تأییدشده نیست**. پیش از هر ادغام باید APIها، مدل داده، وابستگی‌ها، نسخهٔ Xray، مسیرهای اشتراک و مجوز هر جزء جداگانه بررسی و تست رگرسیون اجرا شود.
 
-در این نسخه، الگوهای تجربهٔ کاربری مانند صفحهٔ اشتراک تصویری، فهرست کانفیگ، کپی گروهی و QR با پیاده‌سازی مستقل روی مدل دادهٔ هستهٔ موجود اعمال می‌شوند؛ سورس اختصاصی Super JinX یا هستهٔ MarzbanUpdate به این مخزن کپی/جایگزین نمی‌شود. مجوزها و اعلان‌های اصلی پروژه‌های مرجع باید در نسخه‌های منبع خود باقی بمانند؛ به‌ویژه فایل LICENSE پروژهٔ Super JinX محدودیت بازنشر و بازبرندسازی را اعلام می‌کند و MarzbanUpdate با AGPL-3.0 معرفی شده است.
+در این نسخه، الگوهای تجربهٔ کاربری مانند صفحهٔ اشتراک تصویری، فهرست کانفیگ، کپی گروهی و QR با پیاده‌سازی مستقل روی مدل دادهٔ هستهٔ موجود اعمال می‌شوند؛ سورس اختصاصی reference UI source یا هستهٔ MarzbanUpdate به این مخزن کپی/جایگزین نمی‌شود. مجوزها و اعلان‌های اصلی پروژه‌های مرجع باید در نسخه‌های منبع خود باقی بمانند؛ به‌ویژه فایل LICENSE پروژهٔ reference UI source محدودیت بازنشر و بازبرندسازی را اعلام می‌کند و MarzbanUpdate با AGPL-3.0 معرفی شده است.
 
 ```mermaid
 flowchart TD
@@ -198,7 +198,7 @@ flowchart TD
 
 ## 🎨 هویت و برند
 
-- نام محصول: **🚀 PompNet | MoeinVenom**
+- نام محصول: **🚀 POMP NET MOHAMMAD**
 - رنگ پایه: مشکی عمیق `#050509`
 - رنگ تأکیدی: بنفش نئونی `#8B35FF`
 - رنگ مکمل: آبی `#168CFF`
@@ -312,7 +312,7 @@ flowchart TD
 
 <div align="center">
 
-**🚀 PompNet | MoeinVenom**
+**🚀 POMP NET MOHAMMAD**
 
 [کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
 
@@ -324,7 +324,7 @@ flowchart TD
 
 <div align="center">
 
-**🚀 PompNet | MoeinVenom**  
+**🚀 POMP NET MOHAMMAD**  
 `ENGINEERED WITH CARE · BUILT AROUND THE REAL CORE`
 
 ساخته‌شده برای تجربه‌ای حرفه‌ای‌تر؛ با حفظ هسته، داده‌ها و شفافیت فنی.

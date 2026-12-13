@@ -4,12 +4,14 @@
 
 <img src="assets/pompnet-banner.svg" width="100%" alt="POMP NET MOHAMMAD cosmic animated banner">
 
-<a href="https://t.me/NovaTunneli">
-<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=850&color=FFD166&center=true&vCenter=true&width=1000&height=66&lines=%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%20%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85%20%D8%A8%D8%A7%20%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C%20POMP%20NET;_%D8%B3%D9%88%D8%A7%D9%84%20%DB%8C%D8%A7%20%D9%85%D8%B4%DA%A9%D9%84%20%D8%AF%D8%A7%D8%B1%DB%8C%D8%9F%20%D8%A8%D9%87%20%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D8%A8%D8%AF%D9%87;_%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C%20POMP%20NET%20MOHAMMAD" alt="پیام متحرک ارتباط با پشتیبانی POMP NET">
+<a href="https://t.me/pompnet">
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=850&color=FFD166&center=true&vCenter=true&width=1000&height=66&lines=%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%20%D8%AE%D8%A8%D8%B1%D9%87%D8%A7%20%D9%88%20%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C%20POMP%20NET;_%D8%B9%D8%B6%D9%88%DB%8C%D8%AA%20%D8%AF%D8%B1%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D9%88%20%DA%AF%D8%B1%D9%88%D9%87%20%D8%B1%D8%B3%D9%85%DB%8C%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85;_%D8%A2%D8%AE%D8%B1%DB%8C%D9%86%20%D8%A2%D9%85%D9%88%D8%B2%D8%B4%E2%80%8C%D9%87%D8%A7%D8%8C%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D9%88%20%D8%A8%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C%E2%80%8C%D9%87%D8%A7" alt="پیام متحرک اخبار و اطلاعیه‌های POMP NET">
 </a>
 
 <p>
-<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_CONTACT_SUPPORT-@NovaTunneli-FFB000?style=for-the-badge&logo=telegram&logoColor=101010" alt="Contact POMP NET support on Telegram"></a>
+<a href="https://t.me/pompnet"><img src="https://img.shields.io/badge/✦_NEWS_CHANNEL-اخبار_و_اطلاعیه‌ها-FFB000?style=for-the-badge&logo=telegram&logoColor=101010" alt="POMP NET news and announcements channel"></a>
+<a href="https://t.me/PompNett"><img src="https://img.shields.io/badge/✦_TELEGRAM_GROUP-گروه_گفتگو-20BFA9?style=for-the-badge&logo=telegram&logoColor=101010" alt="POMP NET Telegram discussion group"></a>
+<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_SUPPORT-پشتیبانی-8B70D6?style=for-the-badge&logo=telegram&logoColor=white" alt="POMP NET support"></a>
 </p>
 
 <p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>

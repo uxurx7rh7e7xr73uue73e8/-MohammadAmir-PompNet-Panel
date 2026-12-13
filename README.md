@@ -602,7 +602,21 @@ curl -i http://127.0.0.1:8080/health
 
 **🚀 POMP NET MOHAMMAD**
 
-[کانال اخبار و اطلاعیه‌ها](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
+### 📣 اطلاعیه‌ها و شبکه‌های رسمی POMP NET
+
+<div align="center">
+
+<a href="https://t.me/pompnet">📢 کانال اخبار و اطلاعیه‌ها</a> ·
+<a href="https://t.me/PompNett">👥 گروه تلگرام</a> ·
+<a href="https://t.me/Myporoxy18">🛰️ کانال پروکسی</a>
+
+<a href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn">🟢 گروه واتساپ</a> ·
+<a href="https://www.instagram.com/mohammad_panel_pomp_net/">📸 اینستاگرام</a> ·
+<a href="https://youtube.com/@pompnetmohammad_m">▶️ یوتیوب</a>
+
+<a href="https://t.me/NovaTunneli">🛟 پشتیبانی تلگرام @NovaTunneli</a>
+
+</div>
 
 [وب‌سایت رسمی](https://pomp-net.botpool.ai/) · [سازمان GitHub](https://github.com/uxurx7rh7e7xr73uue73e8)
 

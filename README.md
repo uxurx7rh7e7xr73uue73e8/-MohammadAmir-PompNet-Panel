@@ -380,7 +380,7 @@ UUID یا شناسه باید از همان کاربر واقعی در پنل گ
 
 ~~~bash
 git clone https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel.git
-cd -MohammadAmir-PompNet-Panel
+cd -- -MohammadAmir-PompNet-Panel
 ~~~
 
 ### مرحلهٔ ۲ — ساخت ایمیج

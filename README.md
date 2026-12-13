@@ -584,6 +584,7 @@ curl -i http://127.0.0.1:8080/health
 | `pompnet_brand.py` | وصله‌های برندینگ |
 | `pompnet_subscription_ui.py` | تغییرات رابط POMPNET PASS |
 | `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
+| `pompnet_premium_finish.py` | اعمال نهایی تم رنگی و لینک‌های رسمی روی چهار صفحهٔ اصلی در زمان Build |
 | `README.md` | راهنمای پروژه |
 
 <h2><img src="https://raw.githubusercontent.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main/assets/readme-headings/heading-47.svg" alt="🛰️ مسیرهای توسعهٔ بعدی"></h2>

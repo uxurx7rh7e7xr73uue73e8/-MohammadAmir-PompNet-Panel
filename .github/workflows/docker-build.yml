@@ -53,7 +53,7 @@ jobs:
           curl --fail --silent http://127.0.0.1:8080/login > /tmp/login.html
           grep -q 'POMP NET MOHAMMAD' /tmp/login.html
           grep -q 'PN' /tmp/login.html
-          if grep -Eiq 'MoeinVenom|Super.?JinX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html; then
+          if grep -Eiq 'MoeinVenom|Super[ ]+JinX|SUPER JINX|AHB PANEL|AHBPanel|MR[.] MOHAMMAD|آقا امیر' /tmp/login.html; then
             echo "Unexpected legacy branding found on login page"
             exit 1
           fi

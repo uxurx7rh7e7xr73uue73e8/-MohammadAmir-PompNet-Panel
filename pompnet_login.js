@@ -1,4 +1,4 @@
-/* 🚀 PompNet | MoeinVenom
+/* 🚀 POMP NET MOHAMMAD
    Premium login artwork. Authentication and setup requests remain untouched.
 */
 (function () {
@@ -6,7 +6,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
     <defs>
       <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050713"/><stop offset=".52" stop-color="#100829"/><stop offset="1" stop-color="#020b19"/></linearGradient>
-      <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b64dff"/><stop offset=".48" stop-color="#6935ff"/><stop offset="1" stop-color="#168cff"/></linearGradient>
+      <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#52e7c7"/><stop offset=".48" stop-color="#278f9b"/><stop offset="1" stop-color="#8d9cff"/></linearGradient>
       <linearGradient id="silver" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#c7c8f8"/><stop offset=".7" stop-color="#7654d9"/><stop offset="1" stop-color="#f3eaff"/></linearGradient>
       <radialGradient id="halo"><stop stop-color="#5631ff" stop-opacity=".5"/><stop offset="1" stop-color="#09051b" stop-opacity="0"/></radialGradient>
       <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -39,7 +39,7 @@
       <circle cx="600" cy="245" r="158" fill="none" stroke="#b77bff" stroke-opacity=".65" stroke-width="3"/>
       <path d="M490 110 L515 48 550 98 600 20 650 98 685 48 710 110" fill="none" stroke="url(#silver)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M485 112 Q600 150 715 112 L700 145 Q600 175 500 145Z" fill="url(#violet)" stroke="#e6d7ff" stroke-width="3"/>
-      <text x="600" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="205" font-weight="900" font-style="italic" letter-spacing="-20" fill="url(#silver)" stroke="#24134d" stroke-width="5" paint-order="stroke">PJ</text>
+      <text x="600" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="178" font-weight="900" letter-spacing="-12" fill="url(#silver)" stroke="#123a42" stroke-width="5" paint-order="stroke">PN</text>
       <path d="M510 355 Q600 400 690 355" fill="none" stroke="#a77aff" stroke-width="7" stroke-linecap="round"/>
       <path d="M600 365 l18 24 -18 24 -18 -24Z" fill="#168cff" stroke="#fff" stroke-width="2"/>
     </g>
@@ -56,14 +56,14 @@
     if (!anchor || !anchor.parentNode) return;
     const brand = document.createElement("section");
     brand.id = "pompnet-login-brand";
-    brand.setAttribute("aria-label", "POMP NET MOHAMMAD PompNet | MoeinVenom");
+    brand.setAttribute("aria-label", "POMP NET MOHAMMAD POMP NET MOHAMMAD");
     brand.innerHTML = `
       <div class="pompnet-logo-circle">
-        <img src="${logoImage}" alt="نشان تصویری اختصاصی PompNet | MoeinVenom">
+        <img src="${logoImage}" alt="نشان تصویری اختصاصی POMP NET MOHAMMAD">
       </div>
       <div class="pompnet-login-title">
         <span class="pompnet-title-main">POMP NET MOHAMMAD</span>
-        <span class="pompnet-title-brand">🚀 PompNet | MoeinVenom</span>
+        <span class="pompnet-title-brand">🚀 POMP NET MOHAMMAD</span>
       </div>
       <div class="pompnet-login-credit">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</div>
       <div class="pompnet-login-caption">درگاه امن مدیریت کاربران، کانفیگ‌ها و اشتراک‌ها</div>

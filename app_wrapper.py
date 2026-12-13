@@ -132,6 +132,12 @@ h1{{font-size:clamp(18px,4vw,25px);margin:0;font-weight:950}}
 .pill.port{{border-color:rgba(22,140,255,.28);background:rgba(22,140,255,.1)}}
 .muted{{color:var(--muted);font-size:12px}}
 .actions{{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}}
+.social-grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.pn-social-link{{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:13px 15px;border:1px solid rgba(98,245,208,.2);border-radius:14px;background:linear-gradient(115deg,rgba(98,245,208,.08),rgba(183,140,255,.07));color:#f6f3ff;text-decoration:none;font-size:12px;font-weight:800;transition:transform .18s ease,border-color .18s ease}}
+.pn-social-link:hover{{transform:translateY(-2px);border-color:rgba(215,255,95,.5)}}
+.pn-social-link b{{color:#D7FF5F;font-size:17px}}
+@media(max-width:480px){{.social-grid{{grid-template-columns:1fr}}}}
+
 a.btn{{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:12px 17px;border-radius:13px;background:linear-gradient(100deg,#8b35ff,#168cff);color:white;font-size:12px;font-weight:900}}
 a.btn.secondary{{background:rgba(255,255,255,.06);border:1px solid var(--line)}}
 .note{{margin-top:16px;padding:13px 15px;border-radius:14px;background:rgba(22,140,255,.07);border:1px solid rgba(22,140,255,.18);font-size:11px;line-height:2;color:#c7dfff}}
@@ -177,6 +183,19 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
   <h2>داشبورد اختصاصی POMP NET MOHAMMAD</h2>
   <p>این صفحه فقط آمار تجمیعی پردازش فعلی پنل را نمایش می‌دهد. ساخت، حذف، ویرایش کاربر یا تغییر تنظیمات از این صفحه انجام نمی‌شود و داشبورد اصلی دست‌نخورده باقی می‌ماند.</p>
   <div class="actions"><a class="btn" href="/dashboard">ورود به داشبورد اصلی</a><a class="btn secondary" href="/health">بررسی سلامت سرویس</a></div>
+</section>
+<section class="section" aria-label="راه‌های ارتباطی POMP NET">
+  <h3>📣 اطلاعیه‌ها و شبکه‌های رسمی POMP NET</h3>
+  <div class="social-grid">
+<a class="pn-social-link" href="https://t.me/pompnet" target="_blank" rel="noopener noreferrer"><span>📢 کانال اخبار و اطلاعیه‌ها</span><b>↗</b></a>
+<a class="pn-social-link" href="https://t.me/PompNett" target="_blank" rel="noopener noreferrer"><span>👥 گروه تلگرام</span><b>↗</b></a>
+<a class="pn-social-link" href="https://t.me/Myporoxy18" target="_blank" rel="noopener noreferrer"><span>🛰️ کانال پروکسی</span><b>↗</b></a>
+<a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
+<a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net/" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
+<a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
+<a class="pn-social-link" href="https://t.me/NovaTunneli" target="_blank" rel="noopener noreferrer"><span>🛟 پشتیبانی تلگرام</span><b>↗</b></a>
+  </div>
+  <div class="muted" style="margin-top:12px">برای خبرها و اطلاعیه‌های رسمی، کانال تلگرام را دنبال کنید.</div>
 </section>
 <section class="grid">
   <div class="card"><div class="label">کل کانفیگ‌ها</div><div class="value">{total_count}</div></div>

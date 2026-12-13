@@ -45,7 +45,7 @@
 
 <div dir="rtl">
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%92%9C%20%D8%A8%D9%87%20%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20POMP%20NET%20MOHAMMAD%20%D8%AE%D9%88%D8%B4%20%D8%A2%D9%85%D8%AF%DB%8C&color=D7FF5F&style=for-the-badge" alt="💜 به دنیای POMP NET MOHAMMAD خوش آمدی"></h2>
+<h2><img src="assets/readme-headings/heading-01.svg" alt="💜 به دنیای POMP NET MOHAMMAD خوش آمدی"></h2>
 
 **POMP NET MOHAMMAD** تجربه‌ای اختصاصی برای مدیریت پنل و اشتراک است؛ با هویت فضایی، طراحی نئونی، رابط فارسی و تمرکز بر حفظ هسته و داده‌های واقعی.
 
@@ -54,7 +54,7 @@
 > [!IMPORTANT]
 > **اصل توسعهٔ POMP NET:** ارتقای ظاهر و تجربهٔ کاربری بدون جایگزین‌کردن هسته، حذف کاربران، دست‌کاری UUIDها، پاک‌کردن inboundها یا آسیب‌زدن به دیتابیس. هر قابلیت عملیاتی باید به داده و منطق واقعی هسته متصل باشد.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9D%A4%EF%B8%8F%20%D8%A7%D9%85%D8%B6%D8%A7%DB%8C%20%D8%B2%D9%86%D8%AF%D9%87%D9%94%20POMP%20NET&color=B78CFF&style=for-the-badge" alt="❤️ امضای زندهٔ POMP NET"></h2>
+<h2><img src="assets/readme-headings/heading-02.svg" alt="❤️ امضای زندهٔ POMP NET"></h2>
 
 <div align="center">
 
@@ -81,7 +81,7 @@
 
 در README، صفحهٔ ورود، داشبورد و صفحهٔ اشتراک از هویت قرمزِ ضربان‌دار استفاده می‌شود. انیمیشن صرفاً جلوهٔ گرافیکی است و وضعیت آنلاین، سلامت سرور یا اتصال VPN را جعل نمی‌کند.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%97%88%20%D8%AE%D9%88%D8%B4%20%D8%A2%D9%85%D8%AF%DB%8C%20%D8%A8%D9%87%20Control%20Deck&color=62F5D0&style=for-the-badge" alt="◈ خوش آمدی به Control Deck"></h2>
+<h2><img src="assets/readme-headings/heading-03.svg" alt="◈ خوش آمدی به Control Deck"></h2>
 
 > پنل را مثل یک محصول مستقل ببین: هستهٔ عملیاتی در مرکز، تجربهٔ کاربری در لایهٔ اختصاصی، و دسترسی اشتراک در یک مسیر روشن. این README نقشهٔ فنی همین ساختار است؛ نه فهرستی از قابلیت‌های فرضی.
 
@@ -94,7 +94,7 @@
 
 </div>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AD%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B3%D8%B1%DB%8C%D8%B9&color=FF8A4C&style=for-the-badge" alt="🧭 راهنمای سریع"></h2>
+<h2><img src="assets/readme-headings/heading-04.svg" alt="🧭 راهنمای سریع"></h2>
 
 | بخش | دسترسی |
 |---|---|
@@ -118,7 +118,7 @@
 
 </div>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9C%A6%20%D9%86%D9%85%D8%A7%DB%8C%20%DA%A9%D9%84%DB%8C%20%D9%85%D8%AD%D8%B5%D9%88%D9%84&color=C8D6E5&style=for-the-badge" alt="✦ نمای کلی محصول"></h2>
+<h2><img src="assets/readme-headings/heading-05.svg" alt="✦ نمای کلی محصول"></h2>
 
 <div align="center">
 
@@ -135,13 +135,13 @@
 
 <a name="about-project"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9C%A6%20%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87%D9%94%20%D9%BE%D8%B1%D9%88%DA%98%D9%87&color=FFC857&style=for-the-badge" alt="✦ دربارهٔ پروژه"></h2>
+<h2><img src="assets/readme-headings/heading-06.svg" alt="✦ دربارهٔ پروژه"></h2>
 
 **🚀 POMP NET MOHAMMAD** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
 > **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9C%A8%20%D8%AA%D8%AC%D8%B1%D8%A8%D9%87%D9%94%20%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C%20POMP%20NET&color=FF6F91&style=for-the-badge" alt="✨ تجربهٔ اختصاصی POMP NET"></h2>
+<h2><img src="assets/readme-headings/heading-07.svg" alt="✨ تجربهٔ اختصاصی POMP NET"></h2>
 
 - **ورود سینمایی:** نمایش کوتاه لوگوی PN و محو نرم به صفحهٔ اصلی؛ بدون تغییر مسیر احراز هویت.
 - **هویت فضایی:** مدارهای متحرک، سیارهٔ نورانی و پس‌زمینهٔ ستاره‌ای؛ افکت‌ها صرفاً بصری‌اند و آمار اتصال جعلی تولید نمی‌کنند.
@@ -151,7 +151,7 @@
 
 > این موارد در سورس طراحی شده‌اند؛ فعال‌شدن روی دامنهٔ عمومی منوط به Build موفق، استقرار Railway و تست مسیرهای واقعی است.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9C%A8%20%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%20%D9%88%20%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%20%D9%81%D8%B9%D9%84%DB%8C&color=70A7FF&style=for-the-badge" alt="✨ قابلیت‌ها و وضعیت فعلی"></h2>
+<h2><img src="assets/readme-headings/heading-08.svg" alt="✨ قابلیت‌ها و وضعیت فعلی"></h2>
 
 > **راهنمای خواندن وضعیت:** «موجود» یعنی مسیر/وصله در سورس این مخزن تعریف شده است؛ «عملیاتی» فقط پس از استقرار و تست روی سرویس واقعی قابل تأیید است. هیچ Badge یا تصویر نمایشی به‌تنهایی وضعیت زندهٔ سرویس را اثبات نمی‌کند.
 
@@ -172,7 +172,7 @@
 
 <a name="important-routes"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AD%20%D9%85%D8%B3%DB%8C%D8%B1%D9%87%D8%A7%DB%8C%20%D9%85%D9%87%D9%85&color=D7FF5F&style=for-the-badge" alt="🧭 مسیرهای مهم"></h2>
+<h2><img src="assets/readme-headings/heading-09.svg" alt="🧭 مسیرهای مهم"></h2>
 
 | مسیر | کاربرد |
 |---|---|
@@ -187,7 +187,7 @@
 
 <a name="real-subscription"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%94%97%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9%20%D9%88%D8%A7%D9%82%D8%B9%DB%8C%20%D9%87%D8%B1%20%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1&color=B78CFF&style=for-the-badge" alt="🔗 لینک اشتراک واقعی هر کاربر"></h2>
+<h2><img src="assets/readme-headings/heading-10.svg" alt="🔗 لینک اشتراک واقعی هر کاربر"></h2>
 
 مسیر اشتراک در خود برنامه پیاده‌سازی شده و به‌صورت پویا برای هر کاربر از UUID همان حساب ساخته می‌شود:
 
@@ -204,7 +204,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="pompnet-pass"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%92%8E%20%D8%B5%D9%81%D8%AD%D9%87%D9%94%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9%20POMPNET%20PASS&color=62F5D0&style=for-the-badge" alt="💎 صفحهٔ اشتراک POMPNET PASS"></h2>
+<h2><img src="assets/readme-headings/heading-11.svg" alt="💎 صفحهٔ اشتراک POMPNET PASS"></h2>
 
 صفحهٔ اختصاصی اشتراک، از همان رکورد کاربر و همان سازندهٔ کانفیگ هسته استفاده می‌کند؛ صفحهٔ جداگانهٔ نمایشی با اطلاعات ساختگی نیست.
 
@@ -227,13 +227,13 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="architecture"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AC%20%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C%20POMP%20NET&color=FF8A4C&style=for-the-badge" alt="🧬 معماری POMP NET"></h2>
+<h2><img src="assets/readme-headings/heading-12.svg" alt="🧬 معماری POMP NET"></h2>
 
 POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملیاتی و مسیرهای واقعی برنامه حفظ می‌شوند و لایهٔ برند، ورود، داشبورد و صفحهٔ اشتراک در همین مخزن توسعه پیدا می‌کند. تغییرات ظاهری نباید UUID، کاربران، دیتابیس، inboundها یا منطق احراز هویت را بازنویسی کنند.
 
 این پروژه به‌جای فهرست‌کردن نام پروژه‌های دیگر، روی قابلیت‌هایی تمرکز می‌کند که در همین مخزن قابل بررسی و آزمایش‌اند. هر توسعهٔ هسته‌ای فقط با بررسی سازگاری API، مدل داده، وابستگی‌ها و مجوزها و سپس اجرای تست رگرسیون پذیرفته می‌شود.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AC%20%D8%AA%D8%AC%D8%B1%D8%A8%D9%87%D9%94%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%20%D8%AF%D8%B1%20%DB%8C%DA%A9%20%D9%86%DA%AF%D8%A7%D9%87&color=C8D6E5&style=for-the-badge" alt="🧬 تجربهٔ محصول در یک نگاه"></h2>
+<h2><img src="assets/readme-headings/heading-13.svg" alt="🧬 تجربهٔ محصول در یک نگاه"></h2>
 
 | تجربه | مسیر | منبع داده |
 |---|---|---|
@@ -245,7 +245,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 **قانون طلایی:** هیچ مقدار نمایشی نباید جای دادهٔ واقعی کاربر را بگیرد؛ اگر داده‌ای در هسته وجود نداشته باشد، باید شفاف نمایش داده شود، نه اینکه ساختگی تولید شود.
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%8E%A8%20%D9%87%D9%88%DB%8C%D8%AA%20%D9%88%20%D8%A8%D8%B1%D9%86%D8%AF&color=FFC857&style=for-the-badge" alt="🎨 هویت و برند"></h2>
+<h2><img src="assets/readme-headings/heading-14.svg" alt="🎨 هویت و برند"></h2>
 
 - نام رسمی و یگانهٔ محصول: **POMP NET MOHAMMAD**
 - نشان اختصاصی: مونوگرام **PN** با سیاره و مدارهای نورانی
@@ -258,7 +258,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 <a name="railway-deploy"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%9A%80%20%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1%20%D8%B1%D9%88%DB%8C%20Railway&color=FF6F91&style=for-the-badge" alt="🚀 استقرار روی Railway"></h2>
+<h2><img src="assets/readme-headings/heading-15.svg" alt="🚀 استقرار روی Railway"></h2>
 
 <div align="center">
 
@@ -270,17 +270,17 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 </div>
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B1.%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%20%D9%85%D8%AE%D8%B2%D9%86&color=70A7FF&style=for-the-badge" alt="۱. اتصال مخزن"></h3>
+<h3><img src="assets/readme-headings/heading-16.svg" alt="۱. اتصال مخزن"></h3>
 مخزن را در Railway به‌عنوان سرویس Docker متصل کنید و شاخهٔ موردنظر را انتخاب کنید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B2.%20%D9%BE%D9%88%D8%B1%D8%AA%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87&color=D7FF5F&style=for-the-badge" alt="۲. پورت برنامه"></h3>
+<h3><img src="assets/readme-headings/heading-17.svg" alt="۲. پورت برنامه"></h3>
 - پورت داخلی پیش‌فرض برنامه: **8080**
 - پورت عمومی HTTPS: معمولاً **443** در لبهٔ Railway، پس از فعال‌سازی دامنه و TLS
 - مسیر اشتراک `/sub/{uuid}` از همان برنامه و دامنه استفاده می‌کند و پورت جداگانه‌ای در این مسیر تعریف نشده است.
 
 > پورت عمومی HTTPS برابر 443، به معنی پورت inbound یا پورت اختصاصی Xray نیست. پورت و transport هر کانفیگ باید از inbound واقعی خوانده شود.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B3.%20Volume%20%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1&color=B78CFF&style=for-the-badge" alt="۳. Volume پایدار"></h3>
+<h3><img src="assets/readme-headings/heading-18.svg" alt="۳. Volume پایدار"></h3>
 یک Volume پایدار به مسیر زیر متصل کنید:
 
 ```text
@@ -289,7 +289,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 قبل از هر تغییر، Volume و داده‌های موجود را بررسی کنید. حذف یا ساخت مجدد Volume ممکن است اطلاعات پنل را از بین ببرد.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B4.%20%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C%20%D9%85%D8%AD%DB%8C%D8%B7%DB%8C&color=62F5D0&style=for-the-badge" alt="۴. متغیرهای محیطی"></h3>
+<h3><img src="assets/readme-headings/heading-19.svg" alt="۴. متغیرهای محیطی"></h3>
 
 | متغیر | توضیح |
 |---|---|
@@ -301,7 +301,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 **امنیت ورود:** مقدارهای پیش‌فرض موجود در Dockerfile برای استقرار عمومی امن نیستند. حتماً `ADMIN_USERNAME` و `ADMIN_PASSWORD` را در Railway Variables با مقدارهای قوی تنظیم کنید. رمز واقعی سرویس فعال را نمی‌توان از README یا سورس حدس زد.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B5.%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D9%BE%D8%B3%20%D8%A7%D8%B2%20%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1&color=FF8A4C&style=for-the-badge" alt="۵. بررسی پس از استقرار"></h3>
+<h3><img src="assets/readme-headings/heading-20.svg" alt="۵. بررسی پس از استقرار"></h3>
 پس از Deploy این موارد را جداگانه بررسی کنید:
 
 1. Build و اجرای کانتینر
@@ -315,17 +315,17 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 <a name="pompnet-user-guide"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%8E%AE%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87%20%D8%A7%D8%B2%20%D9%BE%D9%86%D9%84%20%7C%20%D8%A7%D8%B2%20%D9%88%D8%B1%D9%88%D8%AF%20%D8%AA%D8%A7%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84&color=C8D6E5&style=for-the-badge" alt="🎮 راهنمای استفاده از پنل | از ورود تا اتصال"></h2>
+<h2><img src="assets/readme-headings/heading-21.svg" alt="🎮 راهنمای استفاده از پنل | از ورود تا اتصال"></h2>
 
 این بخش مسیر معمول کار مدیر را توضیح می‌دهد. نام دقیق بعضی دکمه‌ها ممکن است با نسخهٔ هسته تفاوت جزئی داشته باشد؛ عملیات واقعی باید از داشبورد اصلی انجام شود، نه از صفحهٔ پیش‌نمایش.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B1)%20%D9%88%D8%B1%D9%88%D8%AF%20%D9%85%D8%AF%DB%8C%D8%B1&color=FFC857&style=for-the-badge" alt="۱) ورود مدیر"></h3>
+<h3><img src="assets/readme-headings/heading-22.svg" alt="۱) ورود مدیر"></h3>
 1. پس از Deploy موفق، دامنهٔ سرویس را با مسیر **/login** باز کنید.
 2. نام کاربری و رمز مدیر را وارد کنید؛ این دو مقدار باید در Variables سرویس تنظیم شده باشند.
 3. بعد از ورود، به **/dashboard** بروید.
 4. اگر ورود انجام نشد، مقدارهای **ADMIN_USERNAME** و **ADMIN_PASSWORD** و سپس Logs سرویس را بررسی کنید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B2)%20%D8%B3%D8%A7%D8%AE%D8%AA%20%D9%88%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20Inbound&color=FF6F91&style=for-the-badge" alt="۲) ساخت و بررسی Inbound"></h3>
+<h3><img src="assets/readme-headings/heading-23.svg" alt="۲) ساخت و بررسی Inbound"></h3>
 1. در داشبورد اصلی به بخش Inbounds یا بخش متناظر در نسخهٔ هسته بروید.
 2. یک inbound مطابق پروتکل و transport پشتیبانی‌شدهٔ هسته بسازید.
 3. پورت، TLS/دامنه، مسیر و سایر پارامترها را با معماری شبکهٔ خود هماهنگ کنید.
@@ -334,28 +334,28 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 > پورت وب برنامه (پیش‌فرض 8080) با پورت inbound مربوط به Xray یکی نیست. دامنهٔ HTTPS پنل نیز به‌تنهایی یک پورت عمومی برای همهٔ پروتکل‌های VPN ایجاد نمی‌کند.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B3)%20%D8%B3%D8%A7%D8%AE%D8%AA%20%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%20%D9%88%20%D8%AA%D8%B9%DB%8C%DB%8C%D9%86%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7&color=70A7FF&style=for-the-badge" alt="۳) ساخت کاربر و تعیین محدودیت‌ها"></h3>
+<h3><img src="assets/readme-headings/heading-24.svg" alt="۳) ساخت کاربر و تعیین محدودیت‌ها"></h3>
 1. وارد بخش کاربران/Clients شوید.
 2. کاربر جدید بسازید و inbound موردنظر را به او اختصاص دهید.
 3. محدودیت حجم، تاریخ انقضا، تعداد اتصال یا سایر محدودیت‌های موجود در هسته را تنظیم کنید.
 4. تغییرات را ذخیره کنید و مطمئن شوید کاربر در فهرست پنل دیده می‌شود.
 5. برای آزمایش، ابتدا از یک حساب آزمایشی با حجم و زمان محدود استفاده کنید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B4)%20%D8%AA%D8%AD%D9%88%DB%8C%D9%84%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9%20%D8%A8%D9%87%20%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1&color=D7FF5F&style=for-the-badge" alt="۴) تحویل اشتراک به کاربر"></h3>
+<h3><img src="assets/readme-headings/heading-25.svg" alt="۴) تحویل اشتراک به کاربر"></h3>
 - مسیر اشتراک اصلی: **/sub/{uuid}**
 - صفحهٔ اختصاصی POMPNET PASS: **/pass/{uid}**
 - مسیر سازگاری اطلاعات: **/info/{uid}**
 
 UUID یا شناسه باید از همان کاربر واقعی در پنل گرفته شود. لینک اشتراک مانند رمز عبور محرمانه است؛ آن را در README، Issue عمومی یا گروه عمومی قرار ندهید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B5)%20%D8%A7%D9%81%D8%B2%D9%88%D8%AF%D9%86%20%D8%A8%D9%87%20V2RayNG%20%D9%88%20%DA%A9%D9%84%D8%A7%DB%8C%D9%86%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%B3%D8%A7%D8%B2%DA%AF%D8%A7%D8%B1&color=B78CFF&style=for-the-badge" alt="۵) افزودن به V2RayNG و کلاینت‌های سازگار"></h3>
+<h3><img src="assets/readme-headings/heading-26.svg" alt="۵) افزودن به V2RayNG و کلاینت‌های سازگار"></h3>
 1. از صفحهٔ اشتراک همان کاربر، لینک یا QR واقعی را دریافت کنید.
 2. در V2RayNG گزینهٔ افزودن از Clipboard یا اسکن QR را انتخاب کنید.
 3. پس از واردشدن کانفیگ، نام، آدرس سرور، پورت و نوع پروتکل را با inbound پنل مقایسه کنید.
 4. اتصال را با شبکهٔ دیگری نیز آزمایش کنید تا مشکل DNS، فایروال یا محدودیت اپراتور مشخص شود.
 5. اگر اشتراک باز می‌شود ولی اتصال برقرار نمی‌شود، وضعیت inbound، Xray، TLS، transport و دسترسی پورت را جداگانه بررسی کنید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DB%B6)%20%D8%AA%D9%81%D8%A7%D9%88%D8%AA%20%D8%B5%D9%81%D8%AD%D8%A7%D8%AA%20%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%DB%8C&color=62F5D0&style=for-the-badge" alt="۶) تفاوت صفحات مدیریتی"></h3>
+<h3><img src="assets/readme-headings/heading-27.svg" alt="۶) تفاوت صفحات مدیریتی"></h3>
 
 | مسیر | کاربرد | نکته |
 |---|---|---|
@@ -370,36 +370,36 @@ UUID یا شناسه باید از همان کاربر واقعی در پنل گ
 
 <a name="pompnet-vps-deploy"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%96%A5%EF%B8%8F%20Deploy%20%D8%B1%D9%88%DB%8C%20VPS%20%D8%B4%D8%AE%D8%B5%DB%8C%20%D8%A8%D8%A7%20Docker&color=FF8A4C&style=for-the-badge" alt="🖥️ Deploy روی VPS شخصی با Docker"></h2>
+<h2><img src="assets/readme-headings/heading-28.svg" alt="🖥️ Deploy روی VPS شخصی با Docker"></h2>
 
 این مسیر برای سروری است که Ubuntu/Debian و Docker روی آن نصب شده است. مخزن با Dockerfile ساخته می‌شود؛ نیازی به اجرای دستی فایل Python یا نصب تک‌تک وابستگی‌ها روی میزبان نیست.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%BE%DB%8C%D8%B4%E2%80%8C%D9%86%DB%8C%D8%A7%D8%B2%D9%87%D8%A7&color=C8D6E5&style=for-the-badge" alt="پیش‌نیازها"></h3>
+<h3><img src="assets/readme-headings/heading-29.svg" alt="پیش‌نیازها"></h3>
 - VPS با دسترسی SSH و فضای کافی برای ایمیج و داده‌ها
 - Docker Engine و Git
 - دامنه و TLS/HTTPS برای استفادهٔ عمومی و امن
 - پشتیبان از داده‌های قبلی، اگر از قبل پنل یا Volume دارید
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%85%D8%B1%D8%AD%D9%84%D9%87%D9%94%20%DB%B1%20%E2%80%94%20%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%20%D9%BE%D8%B1%D9%88%DA%98%D9%87&color=FFC857&style=for-the-badge" alt="مرحلهٔ ۱ — دریافت پروژه"></h3>
+<h3><img src="assets/readme-headings/heading-30.svg" alt="مرحلهٔ ۱ — دریافت پروژه"></h3>
 
 ~~~bash
 git clone https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel.git
 cd -- -MohammadAmir-PompNet-Panel
 ~~~
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%85%D8%B1%D8%AD%D9%84%D9%87%D9%94%20%DB%B2%20%E2%80%94%20%D8%B3%D8%A7%D8%AE%D8%AA%20%D8%A7%DB%8C%D9%85%DB%8C%D8%AC&color=FF6F91&style=for-the-badge" alt="مرحلهٔ ۲ — ساخت ایمیج"></h3>
+<h3><img src="assets/readme-headings/heading-31.svg" alt="مرحلهٔ ۲ — ساخت ایمیج"></h3>
 
 ~~~bash
 docker build -t pompnet-mohammad:latest .
 ~~~
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%85%D8%B1%D8%AD%D9%84%D9%87%D9%94%20%DB%B3%20%E2%80%94%20%D8%B3%D8%A7%D8%AE%D8%AA%20%D9%81%D8%B6%D8%A7%DB%8C%20%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1&color=70A7FF&style=for-the-badge" alt="مرحلهٔ ۳ — ساخت فضای پایدار"></h3>
+<h3><img src="assets/readme-headings/heading-32.svg" alt="مرحلهٔ ۳ — ساخت فضای پایدار"></h3>
 
 ~~~bash
 docker volume create pompnet-data
 ~~~
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%85%D8%B1%D8%AD%D9%84%D9%87%D9%94%20%DB%B4%20%E2%80%94%20%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%20%DA%A9%D8%A7%D9%86%D8%AA%DB%8C%D9%86%D8%B1&color=D7FF5F&style=for-the-badge" alt="مرحلهٔ ۴ — اجرای کانتینر"></h3>
+<h3><img src="assets/readme-headings/heading-33.svg" alt="مرحلهٔ ۴ — اجرای کانتینر"></h3>
 
 قبل از اجرا، مقدارهای نمونهٔ زیر را با نام کاربری و یک رمز قوی و یکتا عوض کنید. رمز واقعی خود را در README یا مخزن عمومی ننویسید.
 
@@ -430,11 +430,11 @@ curl -i http://127.0.0.1:8080/health
 
 پاسخ سالم باید HTTP موفق و وضعیت **healthy** داشته باشد. این فقط سلامت برنامهٔ وب را نشان می‌دهد، نه اتصال بیرونی VPN.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%85%D8%B1%D8%AD%D9%84%D9%87%D9%94%20%DB%B5%20%E2%80%94%20%D8%AF%D8%A7%D9%85%D9%86%D9%87%20%D9%88%20HTTPS&color=B78CFF&style=for-the-badge" alt="مرحلهٔ ۵ — دامنه و HTTPS"></h3>
+<h3><img src="assets/readme-headings/heading-34.svg" alt="مرحلهٔ ۵ — دامنه و HTTPS"></h3>
 
 پورت 8080 را مستقیماً به‌عنوان جایگزین HTTPS عمومی در نظر نگیرید. برای استفادهٔ عمومی، دامنه را به سرور متصل کنید و با Reverse Proxy مانند Caddy یا Nginx گواهی TLS معتبر بگیرید. سپس پنل را از طریق HTTPS باز کنید و WebSocket/Upgrade را در Reverse Proxy مسدود نکنید.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D9%81%D8%B1%D9%85%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%DB%8C&color=62F5D0&style=for-the-badge" alt="فرمان‌های نگهداری"></h3>
+<h3><img src="assets/readme-headings/heading-35.svg" alt="فرمان‌های نگهداری"></h3>
 
 | کار | فرمان |
 |---|---|
@@ -449,7 +449,7 @@ curl -i http://127.0.0.1:8080/health
 
 <a name="pompnet-env-reference"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%E2%9A%99%EF%B8%8F%20%D9%85%D8%B1%D8%AC%D8%B9%20%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C%20%D9%85%D8%AD%DB%8C%D8%B7%DB%8C&color=FF8A4C&style=for-the-badge" alt="⚙️ مرجع متغیرهای محیطی"></h2>
+<h2><img src="assets/readme-headings/heading-36.svg" alt="⚙️ مرجع متغیرهای محیطی"></h2>
 
 | متغیر | مقدار/کاربرد | وضعیت |
 |---|---|---|
@@ -474,9 +474,9 @@ curl -i http://127.0.0.1:8080/health
 
 <a name="pompnet-release-check"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AA%20%DA%86%DA%A9%E2%80%8C%D9%84%DB%8C%D8%B3%D8%AA%20%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%20%D9%88%20%D8%B9%DB%8C%D8%A8%E2%80%8C%DB%8C%D8%A7%D8%A8%DB%8C%20%D8%B3%D8%B1%DB%8C%D8%B9&color=C8D6E5&style=for-the-badge" alt="🧪 چک‌لیست انتشار و عیب‌یابی سریع"></h2>
+<h2><img src="assets/readme-headings/heading-37.svg" alt="🧪 چک‌لیست انتشار و عیب‌یابی سریع"></h2>
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D8%AA%D8%B1%D8%AA%DB%8C%D8%A8%20%D8%AA%D8%B3%D8%AA%20%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1&color=FFC857&style=for-the-badge" alt="ترتیب تست انتشار"></h3>
+<h3><img src="assets/readme-headings/heading-38.svg" alt="ترتیب تست انتشار"></h3>
 1. **Build:** ساخت Docker image بدون خطا.
 2. **Boot:** کانتینر بدون Crash بالا بیاید.
 3. **Health:** مسیر **/health** پاسخ سالم بدهد.
@@ -487,7 +487,7 @@ curl -i http://127.0.0.1:8080/health
 8. **Client:** کانفیگ در کلاینت وارد و اتصال واقعی برقرار شود.
 9. **Network:** DNS، TLS، WebSocket و فایروال از شبکهٔ بیرونی بررسی شوند.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%D8%AC%D8%AF%D9%88%D9%84%20%D8%B9%DB%8C%D8%A8%E2%80%8C%DB%8C%D8%A7%D8%A8%DB%8C&color=FF6F91&style=for-the-badge" alt="جدول عیب‌یابی"></h3>
+<h3><img src="assets/readme-headings/heading-39.svg" alt="جدول عیب‌یابی"></h3>
 
 | نشانه | علت‌های محتمل | بررسی |
 |---|---|---|
@@ -502,7 +502,7 @@ curl -i http://127.0.0.1:8080/health
 
 <a name="data-security"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%94%90%20%D8%AD%D9%81%D8%B8%20%D8%AF%D8%A7%D8%AF%D9%87%20%D9%88%20%D8%A7%D9%85%D9%86%DB%8C%D8%AA&color=70A7FF&style=for-the-badge" alt="🔐 حفظ داده و امنیت"></h2>
+<h2><img src="assets/readme-headings/heading-40.svg" alt="🔐 حفظ داده و امنیت"></h2>
 
 - هسته و مسیرهای اصلی را با یک صفحهٔ نمایشی جایگزین نکنید.
 - Volume فعلی را بدون تهیهٔ نسخهٔ پشتیبان حذف نکنید.
@@ -513,13 +513,13 @@ curl -i http://127.0.0.1:8080/health
 
 <a name="test-status"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%AA%20%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%20%D8%AA%D8%B3%D8%AA%20%D9%88%20%D8%A2%D8%AE%D8%B1%DB%8C%D9%86%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%20%D8%AB%D8%A8%D8%AA%E2%80%8C%D8%B4%D8%AF%D9%87&color=D7FF5F&style=for-the-badge" alt="🧪 وضعیت تست و آخرین بررسی ثبت‌شده"></h2>
+<h2><img src="assets/readme-headings/heading-41.svg" alt="🧪 وضعیت تست و آخرین بررسی ثبت‌شده"></h2>
 
 با هر Push به شاخهٔ **main** یا بازشدن Pull Request به **main**، Workflow تعریف‌شده در مخزن اجرا می‌شود. وضعیت لحظه‌ای Build و بررسی‌های خودکار را از صفحهٔ زیر ببینید:
 
 [مشاهده همهٔ اجراهای GitHub Actions](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%9F%A2%20%D8%A2%D8%AE%D8%B1%DB%8C%D9%86%20%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%20%D8%AA%D8%A3%DB%8C%DB%8C%D8%AF%D8%B4%D8%AF%D9%87%20%D8%AF%D8%B1%20%D8%A7%DB%8C%D9%86%20%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA&color=B78CFF&style=for-the-badge" alt="🟢 آخرین اجرای تأییدشده در این مستندات"></h3>
+<h3><img src="assets/readme-headings/heading-42.svg" alt="🟢 آخرین اجرای تأییدشده در این مستندات"></h3>
 
 در اجرای **#168** از Workflow با نام **POMP NET MOHAMMAD — Build and Runtime Verification**، نتیجهٔ Job با وضعیت `SUCCESS` ثبت شده است.
 
@@ -537,7 +537,7 @@ curl -i http://127.0.0.1:8080/health
 
 **مرز این تست را دقیق بدانید:** این Workflow فرم ورود را با اطلاعات مدیر Submit نمی‌کند؛ فقط صفحهٔ ورود و برندینگ آن را بررسی می‌کند. مسیرهای اشتراک را نیز از نظر ثبت‌شدن Route بررسی می‌کند، نه با UUID یک کاربر واقعی. این اجرا تست اتصال VPN، تست بیرونی Xray، تست ماندگاری Volume پس از Restart یا Deploy روی دامنهٔ عمومی نیست.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%9A%A7%20%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%20%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1%20%D8%B9%D9%85%D9%88%D9%85%DB%8C&color=62F5D0&style=for-the-badge" alt="🚧 وضعیت استقرار عمومی"></h3>
+<h3><img src="assets/readme-headings/heading-43.svg" alt="🚧 وضعیت استقرار عمومی"></h3>
 
 در آخرین تلاش ثبت‌شده برای ایجاد پروژهٔ Railway، سرویس Railway پیام زیر را برگرداند:
 
@@ -545,7 +545,7 @@ curl -i http://127.0.0.1:8080/health
 
 بنابراین ایجاد پروژه و Deploy عمومی از آن تلاش انجام نشد و در این مستندات هیچ URL عمومی فعال یا ورود موفق به پنل منتشرشده ادعا نمی‌شود. دکمهٔ Railway بالای README فقط میان‌بُر آغاز فرایند Deploy از مخزن است؛ نشان‌دهندهٔ Deploy موفق یا فعال‌بودن سرویس نیست. پس از فراهم‌شدن دسترسی Railway یا انتخاب میزبان دیگر، باید Build، دامنه، HTTPS، ورود، Volume و اشتراک‌ها روی سرویس منتشرشده جداگانه بررسی شوند.
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%9F%A1%20%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%20%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7&color=FF8A4C&style=for-the-badge" alt="🟡 وضعیت قابلیت‌ها"></h3>
+<h3><img src="assets/readme-headings/heading-44.svg" alt="🟡 وضعیت قابلیت‌ها"></h3>
 
 | بررسی | وضعیت فعلی |
 |---|---|
@@ -559,7 +559,7 @@ curl -i http://127.0.0.1:8080/health
 | اتصال واقعی VPN از کلاینت | 🔴 آزمایش و تأیید نشده |
 | ماندگاری Volume پس از Restart | 🟡 در این اجرای CI آزمایش نشده |
 
-<h3><img src="https://img.shields.io/static/v1?label=&message=%DA%86%DA%A9%E2%80%8C%D9%84%DB%8C%D8%B3%D8%AA%20%D8%A8%D8%A7%D9%82%DB%8C%E2%80%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1%20%D9%88%D8%A7%D9%82%D8%B9%DB%8C&color=C8D6E5&style=for-the-badge" alt="چک‌لیست باقی‌مانده برای انتشار واقعی"></h3>
+<h3><img src="assets/readme-headings/heading-45.svg" alt="چک‌لیست باقی‌مانده برای انتشار واقعی"></h3>
 
 - [ ] Deploy موفق روی میزبان و دریافت URL عمومی
 - [ ] اتصال دامنه و TLS/HTTPS معتبر
@@ -572,7 +572,7 @@ curl -i http://127.0.0.1:8080/health
 - [ ] بررسی بصری انیمیشن‌ها و دکمهٔ تلگرام در مرورگر موبایل و دسکتاپ
 
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A7%B0%20%D9%86%D9%82%D8%B4%D9%87%D9%94%20%D9%81%D8%A7%DB%8C%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%DA%A9%D9%84%DB%8C%D8%AF%DB%8C&color=FFC857&style=for-the-badge" alt="🧰 نقشهٔ فایل‌های کلیدی"></h2>
+<h2><img src="assets/readme-headings/heading-46.svg" alt="🧰 نقشهٔ فایل‌های کلیدی"></h2>
 
 | فایل | نقش |
 |---|---|
@@ -584,7 +584,7 @@ curl -i http://127.0.0.1:8080/health
 | `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
 | `README.md` | راهنمای پروژه |
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%9B%B0%EF%B8%8F%20%D9%85%D8%B3%DB%8C%D8%B1%D9%87%D8%A7%DB%8C%20%D8%AA%D9%88%D8%B3%D8%B9%D9%87%D9%94%20%D8%A8%D8%B9%D8%AF%DB%8C&color=FF6F91&style=for-the-badge" alt="🛰️ مسیرهای توسعهٔ بعدی"></h2>
+<h2><img src="assets/readme-headings/heading-47.svg" alt="🛰️ مسیرهای توسعهٔ بعدی"></h2>
 
 این موارد به‌عنوان مسیر توسعه ثبت می‌شوند و تا زمان پیاده‌سازی و تست، قابلیت فعال محسوب نمی‌شوند:
 
@@ -596,7 +596,7 @@ curl -i http://127.0.0.1:8080/health
 
 <a name="support-contact"></a>
 
-<h2><img src="https://img.shields.io/static/v1?label=&message=%F0%9F%A4%9D%20%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C%20%D9%88%20%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7&color=70A7FF&style=for-the-badge" alt="🤝 پشتیبانی و ارتباط"></h2>
+<h2><img src="assets/readme-headings/heading-48.svg" alt="🤝 پشتیبانی و ارتباط"></h2>
 
 <div align="center">
 

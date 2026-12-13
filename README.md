@@ -612,7 +612,7 @@ curl -i http://127.0.0.1:8080/health
 <a href="https://t.me/PompNett">👥 گروه تلگرام</a> ·
 <a href="https://t.me/Myporoxy18">🛰️ کانال پروکسی</a>
 
-<a href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2?s=cl&p=a&iam=2">🟢 گروه واتساپ</a> ·
+<a href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2">🟢 گروه واتساپ</a> ·
 <a href="https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==">📸 اینستاگرام</a> ·
 <a href="https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI">▶️ یوتیوب</a>
 

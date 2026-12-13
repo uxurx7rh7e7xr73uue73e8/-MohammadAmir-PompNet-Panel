@@ -56,14 +56,14 @@
     if (!anchor || !anchor.parentNode) return;
     const brand = document.createElement("section");
     brand.id = "pompnet-login-brand";
-    brand.setAttribute("aria-label", "POMP NET MOHAMMAD POMP NET MOHAMMAD");
+    brand.setAttribute("aria-label", "POMP NET MOHAMMAD");
     brand.innerHTML = `
       <div class="pompnet-logo-circle">
         <img src="${logoImage}" alt="نشان تصویری اختصاصی POMP NET MOHAMMAD">
       </div>
       <div class="pompnet-login-title">
         <span class="pompnet-title-main">POMP NET MOHAMMAD</span>
-        <span class="pompnet-title-brand">🚀 POMP NET MOHAMMAD</span>
+        <span class="pompnet-title-brand">YOUR PRIVATE NETWORK</span>
       </div>
       <div class="pompnet-login-credit">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</div>
       <div class="pompnet-login-caption">درگاه امن مدیریت کاربران، کانفیگ‌ها و اشتراک‌ها</div>

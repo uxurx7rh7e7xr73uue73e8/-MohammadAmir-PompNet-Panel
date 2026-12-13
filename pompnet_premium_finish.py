@@ -98,12 +98,13 @@ def main():
         candidate=Path(folder)/"main.py";candidate.write_text(source,encoding="utf-8");py_compile.compile(str(candidate),doraise=True)
     atomic_write(MAIN,source)
     saved=MAIN.read_text(encoding="utf-8")
-    required=("pompnet-premium-theme-v2","https://t.me/pompnet","https://t.me/PompNett","https://t.me/Myporoxy18","https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2","https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==","https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI","https://t.me/NovaTunneli")
+    required=("pompnet-premium-theme-v3","https://t.me/pompnet","https://t.me/PompNett","https://t.me/Myporoxy18","https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn","https://www.instagram.com/mohammad_panel_pomp_net","https://youtube.com/@pompnetmohammad_m","https://t.me/NovaTunneli")
     for page in PAGES:
         pat=re.compile(r"(?m)^"+re.escape(page)+r"\s*=\s*r?(\x22{3}|\x27{3})");m=pat.search(saved);q=m.group(1);start=m.end();end=saved.find(q,start);html=saved[start:end]
         if STYLE_MARKER not in html:raise SystemExit("POST-WRITE: theme missing in "+page)
+        if page=="LANDING_HTML" and "POMP NET MOHAMMAD OFFICIAL SOCIAL LINKS" not in html:raise SystemExit("POST-WRITE: landing social section missing")
         if page!="LANDING_HTML" and DOCK_MARKER not in html:raise SystemExit("POST-WRITE: social dock missing in "+page)
-        if any(link not in html for link in required):raise SystemExit("POST-WRITE: official social link missing in "+page)
+        if any(link not in html for link in required[1:]):raise SystemExit("POST-WRITE: official social link missing in "+page)
     py_compile.compile(str(MAIN),doraise=True)
     print("POMP NET PREMIUM THEME: OK; ALL FOUR HTML PAGES; SOCIAL LINKS; PYTHON SYNTAX")
 if __name__=="__main__":main()

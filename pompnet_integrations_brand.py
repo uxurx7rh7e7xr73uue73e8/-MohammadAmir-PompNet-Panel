@@ -384,7 +384,7 @@ def patch_landing_social():
     if not MAIN.is_file():
         raise SystemExit("SAFE STOP: main.py not found for social links")
     source = MAIN.read_text(encoding="utf-8")
-    pattern = re.compile(r'(?m)^LANDING_HTML\\s*=\\s*r?("""|\\'\\'\\')')
+    pattern = re.compile(r"(?m)^LANDING_HTML\s*=\s*r?([\"\']{3})")
     match = pattern.search(source)
     if not match:
         raise SystemExit("SAFE STOP: LANDING_HTML not found")
@@ -409,7 +409,7 @@ def patch_landing_social():
 """
         if "</style>" not in html:
             raise SystemExit("SAFE STOP: landing style closing tag not found")
-        html = html.replace("</style>", css + "\\n</style>", 1)
+        html = html.replace("</style>", css + "\n</style>", 1)
         social = """
 <section class="pn-social" aria-label="POMP NET official social links">
   <h2 class="pn-social-title">📣 اطلاعیه‌ها و شبکه‌های رسمی POMP NET</h2>
@@ -428,7 +428,7 @@ def patch_landing_social():
         anchor = '<div class="footer">'
         if html.count(anchor) != 1:
             raise SystemExit("SAFE STOP: landing footer insertion point is not unique")
-        html = html.replace(anchor, social + "\\n" + anchor, 1)
+        html = html.replace(anchor, social + "\n" + anchor, 1)
         source = source[:start] + html + source[end:]
         with tempfile.TemporaryDirectory(prefix="pompnet-social-check-") as folder:
             candidate = Path(folder) / "main.py"

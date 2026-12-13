@@ -45,11 +45,22 @@
 
 </div>
 
-<div dir="rtl">
+<div align="center" dir="rtl">
 
-## 💜 به دنیای POMP NET MOHAMMAD خوش آمدی
+## ✨ به دنیای زندهٔ POMP NET MOHAMMAD خوش آمدی
 
-**POMP NET MOHAMMAD** تجربه‌ای اختصاصی برای مدیریت پنل و اشتراک است؛ با هویت فضایی، طراحی نئونی، رابط فارسی و تمرکز بر حفظ هسته و داده‌های واقعی.
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=22&duration=2400&pause=700&color=FFD166&center=true&vCenter=true&width=950&height=55&lines=%D9%81%D8%B1%D8%A7%D8%AA%D8%B1+%D8%A7%D8%B2+%DB%8C%DA%A9+%D9%BE%D9%86%D9%84%D8%9B+%DB%8C%DA%A9+%D8%AA%D8%AC%D8%B1%D8%A8%D9%87%D9%94+%D8%B2%D9%86%D8%AF%D9%87;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%8C+%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%AE%D8%A7%D8%B5%D8%8C+%DA%A9%D9%86%D8%AA%D8%B1%D9%84+%D8%AF%D8%B1+%D8%AF%D8%B3%D8%AA%D8%A7%D9%86+%D8%AA%D9%88;_%D9%87%D8%B3%D8%AA%D9%87+%D9%88+%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7+%D8%AF%D8%B1+%D9%85%D8%B1%DA%A9%D8%B2%D8%8C+%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C+%D8%AF%D8%B1+%D9%87%D9%85%D9%87%E2%80%8C%D8%AC%D8%A7" alt="متن متحرک معرفی POMP NET MOHAMMAD">
+
+<p>
+<img src="https://img.shields.io/badge/01-CORE-FFB000?style=for-the-badge&labelColor=11101B" alt="Core">
+<img src="https://img.shields.io/badge/02-CONTROL-9B72FF?style=for-the-badge&labelColor=11101B" alt="Control">
+<img src="https://img.shields.io/badge/03-SUBSCRIPTION-25C9A5?style=for-the-badge&labelColor=11101B" alt="Subscription">
+<img src="https://img.shields.io/badge/04-MOBILE-FF5577?style=for-the-badge&labelColor=11101B" alt="Mobile">
+</p>
+
+**POMP NET MOHAMMAD** یک لایهٔ اختصاصی برای مدیریت پنل و اشتراک است؛ با هویت فضایی، رابط فارسی و موبایل‌پسند، و تمرکز بر نگهداری هسته و داده‌های واقعی.
+
+<sub>✦ ظاهر زنده و رنگی · ✦ مسیرهای واقعی پنل · ✦ بدون آمار و اتصال ساختگی</sub>
 
 </div>
 
@@ -83,18 +94,20 @@
 
 در README، صفحهٔ ورود، داشبورد و صفحهٔ اشتراک از هویت قرمزِ ضربان‌دار استفاده می‌شود. انیمیشن صرفاً جلوهٔ گرافیکی است و وضعیت آنلاین، سلامت سرور یا اتصال VPN را جعل نمی‌کند.
 
-## ◈ خوش آمدی به Control Deck
-
-> پنل را مثل یک محصول مستقل ببین: هستهٔ عملیاتی در مرکز، تجربهٔ کاربری در لایهٔ اختصاصی، و دسترسی اشتراک در یک مسیر روشن. این README نقشهٔ فنی همین ساختار است؛ نه فهرستی از قابلیت‌های فرضی.
+## ◈ Control Deck | چهار لایهٔ اصلی
 
 <div align="center">
 
-| `01 / CORE` | `02 / CONTROL` | `03 / CONNECT` | `04 / IDENTITY` |
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=18&duration=2200&pause=600&color=4DE3C1&center=true&vCenter=true&width=900&height=42&lines=%D9%87%D8%B3%D8%AA%D9%87+%D8%B1%D8%A7+%D8%AD%D9%81%D8%B8+%DA%A9%D9%86%D8%8C+%D8%AA%D8%AC%D8%B1%D8%A8%D9%87+%D8%B1%D8%A7+%D9%85%D8%AA%D8%AD%D9%88%D9%84+%DA%A9%D9%86;_%D9%87%D8%B1+%D8%A8%D8%AE%D8%B4%D8%8C+%DB%8C%DA%A9+%D9%85%D8%B3%DB%8C%D8%B1+%D9%88%D8%A7%D9%82%D8%B9%DB%8C" alt="متن متحرک Control Deck">
+
+| 🟠 **01 / CORE** | 🟣 **02 / CONTROL** | 🟢 **03 / CONNECT** | 🔴 **04 / IDENTITY** |
 |:---:|:---:|:---:|:---:|
-| هسته و داده‌ها | داشبورد مدیر | Subscription | برند POMP NET |
-| حفظ منطق اصلی | مسیرهای واقعی پنل | UUID هر کاربر | فارسی و RTL |
+| **هسته و داده‌ها** | **داشبورد مدیر** | **اشتراک کاربر** | **برند POMP NET** |
+| حفظ منطق اصلی و دیتابیس | مسیرهای واقعی مدیریت | UUID و مسیر اشتراک | فارسی، RTL و ظاهر اختصاصی |
 
 </div>
+
+> **نقشهٔ واقعی پروژه:** هسته و داده‌ها در مرکز می‌مانند؛ طراحی و انیمیشن فقط لایهٔ تجربهٔ کاربری را ارتقا می‌دهند. این توضیحات ادعای فعال‌بودن قابلیت منتشرنشده نیستند.
 
 ## 🧭 راهنمای سریع
 
@@ -120,15 +133,17 @@
 
 </div>
 
-## ✦ نمای کلی محصول
+## ✦ نمای کلی محصول | زنده، رنگی، شفاف
 
 <div align="center">
 
-| 🖤 CORE | 💜 IDENTITY | 🔵 ACCESS |
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=17&duration=2300&pause=650&color=FF8294&center=true&vCenter=true&width=900&height=40&lines=%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C+%D8%A8%D8%AF%D9%88%D9%86+%D8%AF%D8%B3%D8%AA%E2%80%8C%D8%B2%D8%AF%D9%86+%D8%A8%D9%87+%D9%87%D8%B3%D8%AA%D9%87;_%D9%87%D8%B1+%D8%B9%D8%AF%D8%AF%D8%8C+%D9%87%D8%B1+%D9%84%DB%8C%D9%86%DA%A9%D8%8C+%D9%87%D8%B1+%D9%88%D8%B6%D8%B9%DB%8C%D8%AA+%D8%A8%D8%A7+%D9%85%D9%86%D8%A8%D8%B9+%D9%88%D8%A7%D9%82%D8%B9%DB%8C" alt="توضیحات متحرک نمای کلی محصول">
+
+| 🟠 **CORE** | 🟣 **IDENTITY** | 🟢 **ACCESS** |
 |:---:|:---:|:---:|
-| حفظ هستهٔ اصلی | برند POMP NET | اشتراک کاربر |
-| مسیرهای اصلی پنل | رابط فارسی و RTL | لینک شخصی UUID |
-| داده‌های موجود | تم نئونی اختصاصی | QR و کپی کانفیگ |
+| **حفظ هستهٔ اصلی** | **برند POMP NET** | **اشتراک کاربر** |
+| مسیرهای اصلی و دیتابیس | رابط فارسی و RTL | UUID اختصاصی |
+| منطق واقعی پنل | تم فضایی و رنگی | QR و کپی کانفیگ |
 
 </div>
 

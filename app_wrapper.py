@@ -190,7 +190,7 @@ footer{{padding-top:16px;border-top:1px solid rgba(139,53,255,.13);letter-spacin
 <a class="pn-social-link" href="https://t.me/pompnet" target="_blank" rel="noopener noreferrer"><span>📢 کانال اخبار و اطلاعیه‌ها</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/PompNett" target="_blank" rel="noopener noreferrer"><span>👥 گروه تلگرام</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/Myporoxy18" target="_blank" rel="noopener noreferrer"><span>🛰️ کانال پروکسی</span><b>↗</b></a>
-<a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
+<a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
 <a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net/" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
 <a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
 <a class="pn-social-link" href="https://t.me/NovaTunneli" target="_blank" rel="noopener noreferrer"><span>🛟 پشتیبانی تلگرام</span><b>↗</b></a>

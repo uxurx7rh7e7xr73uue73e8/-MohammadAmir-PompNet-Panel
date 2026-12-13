@@ -9,7 +9,7 @@ ROOT = Path("/app")
 BOT = ROOT / "telegram_bot.py"
 NEWS = ROOT / "news.json"
 MAIN = ROOT / "main.py"
-MARKER = "# 🚀 PompNet | MoeinVenom TELEGRAM BRAND V2"
+MARKER = "# 🚀 POMP NET MOHAMMAD TELEGRAM BRAND V2"
 
 
 def atomic_write(path: Path, content: str):
@@ -107,7 +107,7 @@ def patch_bot():
         "مدیریت پنل اختصاصی محمد از تلگرام",
     )
     if any(item not in saved for item in required):
-        raise SystemExit("SAFE STOP: Telegram PompNet | MoeinVenom brand validation failed")
+        raise SystemExit("SAFE STOP: Telegram POMP NET MOHAMMAD brand validation failed")
 
     forbidden_product_branding = (
         "AHB BOT",
@@ -133,7 +133,7 @@ def patch_news():
     message = message.replace("@ahbpanel", "@NovaTunneli")
     for old_brand in (
         "AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX",
-        "PompNet | MoeinVenom", "POMP NET MOHAMMAD",
+        "POMP NET MOHAMMAD", "POMP NET MOHAMMAD",
     ):
         message = message.replace(old_brand, "سرویس")
 
@@ -146,7 +146,7 @@ def patch_news():
     saved = json.loads(NEWS.read_text(encoding="utf-8"))
     forbidden = (
         "AHBPanel", "AHB PANEL", "Super Jinx", "SUPER JINX",
-        "PompNet | MoeinVenom", "POMP NET MOHAMMAD",
+        "POMP NET MOHAMMAD", "POMP NET MOHAMMAD",
     )
     if (
         "@ahb_panel" in saved["message"]
@@ -160,13 +160,13 @@ def patch_core_config_names():
     if not MAIN.is_file():
         raise SystemExit("SAFE STOP: main.py not found for config-name branding")
     source = MAIN.read_text(encoding="utf-8")
-    marker = "# POMP NET MOHAMMAD PompNet | MoeinVenom DEFAULT CONFIG NAMES"
+    marker = "# POMP NET MOHAMMAD POMP NET MOHAMMAD DEFAULT CONFIG NAMES"
     if marker not in source:
         pattern = re.compile(
             r"def random_config_name\(existing=None\):\n.*?(?=\ndef sanitize_config_name\()",
             re.S,
         )
-        replacement = '''# POMP NET MOHAMMAD PompNet | MoeinVenom DEFAULT CONFIG NAMES
+        replacement = '''# POMP NET MOHAMMAD POMP NET MOHAMMAD DEFAULT CONFIG NAMES
 def random_config_name(existing=None):
     existing = existing or set()
     prefix = "👑💎 POMP NET MOHAMMAD — "
@@ -198,7 +198,7 @@ def patch_dashboard_protocol_picker():
     if not MAIN.is_file():
         raise SystemExit("SAFE STOP: main.py not found for protocol chooser")
     source = MAIN.read_text(encoding="utf-8")
-    marker = "PompNet | MoeinVenom LIVE PROTOCOL PICKER"
+    marker = "POMP NET MOHAMMAD LIVE PROTOCOL PICKER"
     if marker not in source:
         pattern = re.compile(
             r'(?m)^DASHBOARD_HTML\s*=\s*r?(?P<q>"""|\'\'\')'
@@ -220,10 +220,10 @@ def patch_dashboard_protocol_picker():
         if page_pos < 0 or grid_pos < 0:
             raise SystemExit("SAFE STOP: config creation page anchor missing")
 
-        toolbar = """<!-- PompNet | MoeinVenom LIVE PROTOCOL PICKER -->
+        toolbar = """<!-- POMP NET MOHAMMAD LIVE PROTOCOL PICKER -->
 <div class="pn-protocol-toolbar">
   <div class="pn-protocol-copy">
-    <b>مرکز پروتکل‌های PompNet | MoeinVenom</b>
+    <b>مرکز پروتکل‌های POMP NET MOHAMMAD</b>
     <small>فهرست زنده از هستهٔ پنل · انتخاب برای ساخت دستی و خودکار</small>
   </div>
   <button type="button" class="pn-protocol-open" onclick="openJinxProtocols()">⚡ انتخاب پروتکل</button>
@@ -232,7 +232,7 @@ def patch_dashboard_protocol_picker():
   <div class="pn-protocol-backdrop" onclick="closeJinxProtocols()"></div>
   <section class="pn-protocol-dialog" role="dialog" aria-modal="true" aria-labelledby="pnProtocolTitle">
     <button type="button" class="pn-protocol-close" onclick="closeJinxProtocols()" aria-label="بستن">×</button>
-    <span class="pn-protocol-kicker">POMP NET · PompNet | MoeinVenom</span>
+    <span class="pn-protocol-kicker">POMP NET · POMP NET MOHAMMAD</span>
     <h3 id="pnProtocolTitle">پروتکل اتصال را انتخاب کن</h3>
     <p>پروتکل‌های فعال از API پنل خوانده می‌شوند. با انتخاب چند مورد، برای هر پروتکل یک اشتراک مستقل و واقعی ساخته می‌شود.</p>
     <div class="pn-protocol-actions">
@@ -248,7 +248,7 @@ def patch_dashboard_protocol_picker():
         html = html[:grid_pos] + toolbar + html[grid_pos:]
 
         css = """
-/* PompNet | MoeinVenom LIVE PROTOCOL PICKER */
+/* POMP NET MOHAMMAD LIVE PROTOCOL PICKER */
 .pn-protocol-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 16px;padding:16px 18px;border:1px solid rgba(139,53,255,.28);border-radius:18px;background:linear-gradient(110deg,rgba(25,13,45,.98),rgba(7,13,28,.98));box-shadow:0 12px 32px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.05)}
 .pn-protocol-copy b{display:block;color:#fff;font-size:14px;font-weight:900}
 .pn-protocol-copy small{display:block;margin-top:5px;color:#a99cbd;font-size:11px}
@@ -383,7 +383,7 @@ def main():
     patch_news()
     patch_core_config_names()
     patch_dashboard_protocol_picker()
-    print("🚀 PompNet | MoeinVenom TELEGRAM BRAND: OK")
+    print("🚀 POMP NET MOHAMMAD TELEGRAM BRAND: OK")
     print("BOT IDENTITY, WELCOME, AUTO CONFIG LABELS AND NEWS: VERIFIED")
     print("DASHBOARD LIVE PROTOCOL PICKER: VERIFIED")
     print("DEFAULT CONFIG NAMES: POMP NET MOHAMMAD")

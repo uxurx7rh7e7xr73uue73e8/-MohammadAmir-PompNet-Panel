@@ -4,9 +4,13 @@
 
 <img src="assets/pompnet-banner.svg" width="100%" alt="POMP NET MOHAMMAD cosmic animated banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=28&duration=2200&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=62&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;NEXUS+CONTROL+DECK;PANEL+%26+SUBSCRIPTION+EXPERIENCE" alt="Animated POMP NET MOHAMMAD title">
+<a href="https://t.me/pompnet">
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=850&color=FFD166&center=true&vCenter=true&width=1000&height=66&lines=%D8%A8%D8%B1%D8%A7%DB%8C+%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA+%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1+%D9%88+%D8%A2%D8%AE%D8%B1%DB%8C%D9%86+%D8%A8%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C%E2%80%8C%D9%87%D8%A7;_%D8%A8%D9%87+%DA%A9%D8%A7%D9%86%D8%A7%D9%84+POMP+NET+%D8%A8%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C%D8%AF;_%D8%A2%D9%85%D9%88%D8%B2%D8%B4%E2%80%8C%D9%87%D8%A7+%D9%88+%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87%E2%80%8C%D9%87%D8%A7+%D8%B1%D8%A7+%D8%A7%D8%B2+%D8%AF%D8%B3%D8%AA+%D9%86%D8%AF%D9%87%DB%8C%D8%AF;_%D9%87%D9%85%D8%B1%D8%A7%D9%87+POMP+NET+%D8%A8%D9%85%D8%A7%D9%86%DB%8C%D8%AF" alt="پیام متحرک عضویت در کانال و دریافت اخبار POMP NET">
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=750&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D9%BE%D9%86%D9%84+%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9;_%D9%87%D9%88%DB%8C%D8%AA+%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C+POMP+NET;_%D8%B1%D8%A7%D8%A8%D8%B7+%D9%81%D8%A7%D8%B1%D8%B3%DB%8C+%D9%88+%D8%B1%D8%A7%D8%B3%D8%AA%E2%80%8C%DA%86%DB%8C%D9%86;_%D8%AA%D9%88%D8%B3%D8%B9%D9%87+%D8%A8%D8%B1+%D9%BE%D8%A7%DB%8C%D9%87+%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%88%D8%A7%D9%82%D8%B9%DB%8C" alt="Animated Persian POMP NET product messages">
+<p>
+<a href="https://t.me/pompnet"><img src="https://img.shields.io/badge/✦_JOIN_OUR_CHANNEL-POMP%20NET-FFB000?style=for-the-badge&logo=telegram&logoColor=101010" alt="Join POMP NET Telegram channel"></a>
+</p>
 
 <p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>
 
@@ -556,7 +560,7 @@ curl -i http://127.0.0.1:8080/health
 
 **🚀 POMP NET MOHAMMAD**
 
-[کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
+[کانال اخبار و اطلاعیه‌ها](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
 
 [وب‌سایت رسمی](https://pomp-net.botpool.ai/) · [سازمان GitHub](https://github.com/uxurx7rh7e7xr73uue73e8)
 

@@ -29,11 +29,6 @@
 <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/m/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&label=COMMITS%2FMONTH" alt="Live monthly commit activity"></a>
 </p>
 
-<p>
-<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=BUILD" alt="Build status"></a>
-<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LATEST%20UPDATE" alt="Latest update"></a>
-</p>
-
 <a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_SUPPORT-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official support"></a>
 
 <img src="assets/pompnet-heartbeat.svg" width="100%" alt="Animated POMP NET heartbeat">

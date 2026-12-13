@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82" role="img" aria-labelledby="t d">
+<title id="t">🎨 هویت و برند</title><desc id="d">POMP NET MOHAMMAD animated gradient heading</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FFC857"><animate attributeName="stop-color" values="#FFC857;#FF6F91;#FFC857" dur="6s" repeatCount="indefinite"/></stop>
+<stop offset=".52" stop-color="#FF6F91"><animate attributeName="stop-color" values="#FF6F91;#FFFFFF;#FF6F91" dur="5s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#FFC857"><animate attributeName="stop-color" values="#FFC857;#FF6F91;#FFC857" dur="6s" repeatCount="indefinite"/></stop>
+</linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="1160" y="52" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Vazirmatn,Noto Sans Arabic,Arial,sans-serif" font-size="32" font-weight="800" fill="url(#g)" filter="url(#glow)" textLength="1100" lengthAdjust="spacingAndGlyphs">🎨 هویت و برند</text>
+<path d="M24 72 H1176" stroke="url(#g)" stroke-width="2" opacity=".55" stroke-dasharray="80 24"><animate attributeName="stroke-dashoffset" values="104;0" dur="7s" repeatCount="indefinite"/></path>
+</svg>

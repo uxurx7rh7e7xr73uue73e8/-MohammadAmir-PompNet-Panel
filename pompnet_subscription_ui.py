@@ -105,10 +105,10 @@ if planet_marker not in html:
 @media(max-width:620px){{.pn-cosmic-stage{{width:min(84vw,330px)}}.pn-cosmic-wordmark{{bottom:0;font-size:11px}}}}
 @media(prefers-reduced-motion:reduce){{.pn-cosmic-intro,.pn-cosmic-stars,.pn-cosmic-planet,.pn-cosmic-orbit,.pn-cosmic-moon,.pn-cosmic-flare,.pn-cosmic-progress{{animation:none!important;transition:none!important}}}}
 </style>"""
-    if "id=\\"pompnet-cosmic-experience\\"" not in html:
+    if "pompnet-cosmic-experience" not in html:
         html = html.replace("</head>", cosmic_style + "\\n</head>", 1)
 
-    intro_markup = \'\'\'<div id="pn-cosmic-intro" class="pn-cosmic-intro" role="status" aria-label="POMP NET MOHAMMAD">
+    intro_markup = """<div id="pn-cosmic-intro" class="pn-cosmic-intro" role="status" aria-label="POMP NET MOHAMMAD">
   <div class="pn-cosmic-stars" aria-hidden="true"></div>
   <div class="pn-cosmic-stage" aria-hidden="true">
     <span class="pn-cosmic-orbit"></span><span class="pn-cosmic-orbit pn-two"></span><span class="pn-cosmic-orbit pn-three"></span>
@@ -118,7 +118,7 @@ if planet_marker not in html:
 </div>
 <script id="pn-cosmic-intro-script">
 (function(){{var intro=document.getElementById("pn-cosmic-intro");if(!intro)return;var delay=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?120:1900;window.setTimeout(function(){{intro.classList.add("pn-exit");window.setTimeout(function(){{if(intro&&intro.parentNode)intro.parentNode.removeChild(intro);}},900);}},delay);}})();
-</script>\'\'\'
+</script>"""
     if 'id="pn-cosmic-intro"' not in html:
         if "<body>" not in html:
             raise SystemExit("POMP NET subscription UI: body anchor missing; refusing cosmetic injection")

@@ -378,11 +378,84 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeJinxProtocols()
         raise SystemExit("SAFE STOP: live protocol picker validation failed")
     py_compile.compile(str(MAIN), doraise=True)
 
+
+# POMP NET MOHAMMAD SOCIAL LINKS V1
+def patch_landing_social():
+    if not MAIN.is_file():
+        raise SystemExit("SAFE STOP: main.py not found for social links")
+    source = MAIN.read_text(encoding="utf-8")
+    pattern = re.compile(r'(?m)^LANDING_HTML\\s*=\\s*r?("""|\\'\\'\\')')
+    match = pattern.search(source)
+    if not match:
+        raise SystemExit("SAFE STOP: LANDING_HTML not found")
+    quote = match.group(1)
+    start = match.end()
+    end = source.find(quote, start)
+    if end < 0:
+        raise SystemExit("SAFE STOP: LANDING_HTML closing quote not found")
+    html = source[start:end]
+    marker_html = "POMP NET MOHAMMAD OFFICIAL SOCIAL LINKS"
+    if marker_html not in html:
+        css = """
+/* POMP NET MOHAMMAD OFFICIAL SOCIAL LINKS */
+.pn-social{margin-top:18px;padding:16px;border:1px solid rgba(98,245,208,.2);border-radius:18px;background:linear-gradient(130deg,rgba(98,245,208,.07),rgba(183,140,255,.07))}
+.pn-social-title{margin:0 0 11px;color:#e8ddff;font-size:13px;font-weight:900}
+.pn-social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.pn-social-link{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;padding:11px 12px;border:1px solid rgba(255,255,255,.09);border-radius:12px;background:rgba(255,255,255,.035);color:#f7f2ff;text-decoration:none;font-size:11px;font-weight:800;transition:transform .18s ease,border-color .18s ease}
+.pn-social-link:hover{transform:translateY(-2px);border-color:rgba(215,255,95,.55)}
+.pn-social-link b{color:#D7FF5F;font-size:16px}
+.pn-social-note{margin-top:10px;color:rgba(255,255,255,.48);font-size:10px;line-height:1.9}
+@media(max-width:600px){.pn-social-grid{grid-template-columns:1fr}}
+"""
+        if "</style>" not in html:
+            raise SystemExit("SAFE STOP: landing style closing tag not found")
+        html = html.replace("</style>", css + "\\n</style>", 1)
+        social = """
+<section class="pn-social" aria-label="POMP NET official social links">
+  <h2 class="pn-social-title">📣 اطلاعیه‌ها و شبکه‌های رسمی POMP NET</h2>
+  <div class="pn-social-grid">
+    <a class="pn-social-link" href="https://t.me/pompnet" target="_blank" rel="noopener noreferrer"><span>📢 کانال اخبار و اطلاعیه‌ها</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://t.me/PompNett" target="_blank" rel="noopener noreferrer"><span>👥 گروه تلگرام</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://t.me/Myporoxy18" target="_blank" rel="noopener noreferrer"><span>🛰️ کانال پروکسی</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn" target="_blank" rel="noopener noreferrer"><span>🟢 گروه واتساپ</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://www.instagram.com/mohammad_panel_pomp_net/" target="_blank" rel="noopener noreferrer"><span>📸 اینستاگرام</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://youtube.com/@pompnetmohammad_m" target="_blank" rel="noopener noreferrer"><span>▶️ یوتیوب</span><b>↗</b></a>
+    <a class="pn-social-link" href="https://t.me/NovaTunneli" target="_blank" rel="noopener noreferrer"><span>🛟 پشتیبانی تلگرام</span><b>↗</b></a>
+  </div>
+  <div class="pn-social-note">اخبار و اطلاعیه‌های رسمی فقط از کانال اخبار POMP NET منتشر می‌شوند.</div>
+</section>
+"""
+        anchor = '<div class="footer">'
+        if html.count(anchor) != 1:
+            raise SystemExit("SAFE STOP: landing footer insertion point is not unique")
+        html = html.replace(anchor, social + "\\n" + anchor, 1)
+        source = source[:start] + html + source[end:]
+        with tempfile.TemporaryDirectory(prefix="pompnet-social-check-") as folder:
+            candidate = Path(folder) / "main.py"
+            candidate.write_text(source, encoding="utf-8")
+            py_compile.compile(str(candidate), doraise=True)
+        atomic_write(MAIN, source)
+    saved = MAIN.read_text(encoding="utf-8")
+    required = (
+        marker_html,
+        "https://t.me/pompnet",
+        "https://t.me/PompNett",
+        "https://t.me/Myporoxy18",
+        "https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn",
+        "https://www.instagram.com/mohammad_panel_pomp_net/",
+        "https://youtube.com/@pompnetmohammad_m",
+        "https://t.me/NovaTunneli",
+    )
+    if any(item not in saved for item in required):
+        raise SystemExit("SAFE STOP: official social link validation failed")
+    py_compile.compile(str(MAIN), doraise=True)
+
 def main():
     patch_bot()
     patch_news()
     patch_core_config_names()
     patch_dashboard_protocol_picker()
+    patch_landing_social()
     print("🚀 POMP NET MOHAMMAD TELEGRAM BRAND: OK")
     print("BOT IDENTITY, WELCOME, AUTO CONFIG LABELS AND NEWS: VERIFIED")
     print("DASHBOARD LIVE PROTOCOL PICKER: VERIFIED")

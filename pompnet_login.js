@@ -68,6 +68,13 @@
       <div class="pompnet-login-credit">قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</div>
       <div class="pompnet-login-caption">درگاه امن مدیریت کاربران، کانفیگ‌ها و اشتراک‌ها</div>
       <div class="pompnet-login-divider"><i></i><b>✦</b><i></i></div>
+      <div class="pompnet-login-heartbeat" role="img" aria-label="امضای گرافیکی ضربان قلب POMP NET">
+        <span class="pompnet-heart-dot"></span>
+        <b>LIVE SIGNATURE</b>
+        <svg viewBox="0 0 320 34" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 17 H76 L91 17 L104 5 L117 29 L132 3 L147 17 H190 L202 17 L213 11 L224 24 L236 17 H320"/>
+        </svg>
+      </div>
     `;
     anchor.parentNode.insertBefore(brand, anchor);
     function addPerks(box) {

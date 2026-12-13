@@ -3,9 +3,9 @@ from pathlib import Path
 import os, py_compile, re, tempfile
 MAIN=Path("/app/main.py")
 PAGES=("LANDING_HTML","LOGIN_HTML","DASHBOARD_HTML","PUBLIC_SUB_HTML")
-STYLE_MARKER="pompnet-premium-theme-v2"
+STYLE_MARKER="pompnet-premium-theme-v3"
 DOCK_MARKER='data-pn-social-dock="v1"'
-STYLE=r"""<style id="pompnet-premium-theme-v2">
+STYLE=r"""<style id="pompnet-premium-theme-v3">
 :root{color-scheme:dark;--pn-obsidian:#060907;--pn-emerald:#36d6a0;--pn-gold:#d8b66a;--pn-violet:#a78bfa;--pn-red:#ff465c;--pn-text:#f6f2e7;--pn-muted:#aaa99e;--pn-line:rgba(216,182,106,.24)}
 html,body{background-color:var(--pn-obsidian)!important;color:var(--pn-text)!important}
 body{background-image:radial-gradient(900px 520px at 88% -8%,rgba(216,182,106,.14),transparent 62%),radial-gradient(720px 460px at 4% 24%,rgba(54,214,160,.13),transparent 64%),radial-gradient(650px 420px at 55% 110%,rgba(167,139,250,.13),transparent 66%),linear-gradient(160deg,#060907,#090e0a 58%,#060907)!important;color:var(--pn-text)!important}
@@ -44,6 +44,24 @@ a:not(.btn):not(.pn-social-dock a):hover{color:#65e8b6}
 @media(max-width:900px){.pn-social-dock{right:12px;bottom:calc(76px + env(safe-area-inset-bottom))}}
 @media(max-width:420px){.pn-social-dock-panel{grid-template-columns:1fr 1fr}.pn-social-dock summary{padding:11px 13px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){.hero,#pompnet-super-jinx-banner,.brand-name,.brand-sub,.brand-title,.logo-text,.brand-name:after{animation:none!important;transition:none!important}}
+/* POMP NET MOHAMMAD — PALETTE V3: animated headings and stronger production selectors */
+:root{--pn-obsidian:#060907;--pn-emerald:#36d6a0;--pn-gold:#d8b66a;--pn-violet:#a78bfa;--pn-red:#ff465c;--pn-text:#f6f2e7;--pn-line:rgba(216,182,106,.30)}
+body{background-color:#060907!important;color:#f6f2e7!important}
+body .card,body .panel,body .section,body .stat,body .box,body .modal,body .table-wrap,body .top,body .hero,body .user-card,body .server-card,body .settings-card,body .form-card{border-color:rgba(216,182,106,.30)!important;background-color:rgba(13,19,14,.94)!important;box-shadow:0 18px 52px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.045)!important}
+h1,h2,h3,.title,.section-title,.page-title{background:linear-gradient(105deg,#f3e2b4 0%,#36d6a0 34%,#a78bfa 70%,#f3e2b4 100%)!important;background-size:240% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:none!important;animation:pnPompHeadingFlow 8s linear infinite!important}
+.brand-name,.brand-sub,.brand-title,.logo-text,.pompnet-title-brand{background:linear-gradient(100deg,#f3e2b4 0%,#36d6a0 38%,#a78bfa 72%,#f3e2b4 100%)!important;background-size:240% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;animation:pnPompHeadingFlow 8s linear infinite!important;text-shadow:none!important}
+body .btn:not(.danger):not(.btn-danger):not(.btn-d),body button.btn:not(.danger):not(.btn-danger):not(.btn-d),body a.btn:not(.danger):not(.btn-danger):not(.btn-d),body .btn.primary,body button.primary,body #loginBox button[type=submit],body #setupBox button{border:1px solid rgba(216,182,106,.52)!important;background:linear-gradient(108deg,#15996b 0%,#d8b66a 56%,#9272dc 100%)!important;color:#07110b!important;font-weight:900!important;box-shadow:0 10px 28px rgba(54,214,160,.18),0 0 18px rgba(216,182,106,.10)!important}
+body .btn.secondary,body button.secondary,body .btn.danger,body .btn.btn-danger,body .btn.btn-d{background:rgba(255,255,255,.045)!important;color:#f6f2e7!important;border:1px solid rgba(216,182,106,.25)!important}
+body input,body select,body textarea{background:rgba(4,8,5,.88)!important;color:#f6f2e7!important;border-color:rgba(54,214,160,.30)!important}
+body input:focus,body select:focus,body textarea:focus{border-color:rgba(216,182,106,.72)!important;box-shadow:0 0 0 3px rgba(216,182,106,.12),0 0 22px rgba(54,214,160,.10)!important}
+body .sidebar,body .mob-bar{background:rgba(6,9,7,.98)!important;border-color:rgba(216,182,106,.22)!important}
+body .sidebar .nav-item:hover,body .sidebar .nav-item.active,body .sidebar .nav-item.on{background:linear-gradient(100deg,rgba(54,214,160,.15),rgba(216,182,106,.11),rgba(167,139,250,.10))!important;color:#f3e2b4!important}
+body a:not(.btn):not(.pn-social-dock a){color:#e6c77e!important}
+body a:not(.btn):not(.pn-social-dock a):hover{color:#65e8b6!important}
+body th{color:#e8d39e!important;border-color:rgba(216,182,106,.25)!important}
+body td{border-color:rgba(216,182,106,.15)!important}
+@keyframes pnPompHeadingFlow{to{background-position:240% 0}}
+@media(prefers-reduced-motion:reduce){h1,h2,h3,.title,.section-title,.page-title,.brand-name,.brand-sub,.brand-title,.logo-text,.pompnet-title-brand{animation:none!important;background-position:50% 0!important}}
 </style>"""
 DOCK=r"""<details class="pn-social-dock" data-pn-social-dock="v1">
 <summary>✦ ارتباط و اطلاعیه‌های POMP NET</summary><div class="pn-social-dock-panel">

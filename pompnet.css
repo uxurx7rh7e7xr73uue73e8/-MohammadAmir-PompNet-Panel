@@ -778,3 +778,39 @@ body,.sidebar,.sidebar.open,.mob-bar{background-color:#050509!important}
   .sidebar.open .sb-foot span,.sidebar.collapsed.open .sb-foot span{display:inline!important}
   .overlay{background:rgba(0,0,0,.62)!important;backdrop-filter:blur(2px)!important}
 }
+
+
+/* =========================================================
+   POMP NET MOHAMMAD — RED HEARTBEAT SIGNATURE
+   Decorative animation only; no API or connection-state changes.
+   ========================================================= */
+#pompnet-super-jinx-banner .pn-jinx-status {
+  display:inline-flex;align-items:center;gap:9px;
+  padding:8px 12px;border:1px solid rgba(255,54,85,.24);
+  border-radius:999px;background:rgba(38,8,18,.45);
+  color:#ff8495!important;font-size:10px;letter-spacing:1px;
+}
+#pompnet-super-jinx-banner .pn-jinx-status i {
+  display:block;width:7px;height:7px;border-radius:50%;
+  background:#ff3655;box-shadow:0 0 12px #ff3655;
+  animation:pnDashboardPulse 1.15s ease-in-out infinite;
+}
+#pompnet-super-jinx-banner .pn-jinx-status:after {
+  content:"";display:block;width:76px;height:19px;
+  background-repeat:no-repeat;background-size:100% 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 24'%3E%3Cpath d='M0 12H45L54 12 64 4 73 21 84 2 95 12H120L128 12 136 8 144 17 152 12H180' fill='none' stroke='%23ff3655' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='220' stroke-dashoffset='220'%3E%3Canimate attributeName='stroke-dashoffset' values='220;0;0' keyTimes='0;.55;1' dur='2s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E");
+  filter:drop-shadow(0 0 5px rgba(255,54,85,.75));
+}
+@keyframes pnDashboardPulse {
+  0%,100%{transform:scale(.78);opacity:.65}
+  18%{transform:scale(1.35);opacity:1}
+  32%{transform:scale(.9)}
+  48%{transform:scale(1.18);opacity:1}
+}
+@media(max-width:700px){
+  #pompnet-super-jinx-banner{flex-wrap:wrap}
+  #pompnet-super-jinx-banner .pn-jinx-status{margin-inline-start:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  #pompnet-super-jinx-banner .pn-jinx-status i{animation:none}
+}

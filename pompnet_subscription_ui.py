@@ -106,7 +106,7 @@ if planet_marker not in html:
 @media(prefers-reduced-motion:reduce){{.pn-cosmic-intro,.pn-cosmic-stars,.pn-cosmic-planet,.pn-cosmic-orbit,.pn-cosmic-moon,.pn-cosmic-flare,.pn-cosmic-progress{{animation:none!important;transition:none!important}}}}
 </style>"""
     if "pompnet-cosmic-experience" not in html:
-        html = html.replace("</head>", cosmic_style + "\\n</head>", 1)
+        html = html.replace("</head>", cosmic_style + "\n</head>", 1)
 
     intro_markup = """<div id="pn-cosmic-intro" class="pn-cosmic-intro" role="status" aria-label="POMP NET MOHAMMAD">
   <div class="pn-cosmic-stars" aria-hidden="true"></div>
@@ -122,7 +122,7 @@ if planet_marker not in html:
     if 'id="pn-cosmic-intro"' not in html:
         if "<body>" not in html:
             raise SystemExit("POMP NET subscription UI: body anchor missing; refusing cosmetic injection")
-        html = html.replace("<body>", "<body>\\n" + intro_markup, 1)
+        html = html.replace("<body>", "<body>\n" + intro_markup, 1)
 
 updated = source[:start] + html + source[end:]
 if updated != source:

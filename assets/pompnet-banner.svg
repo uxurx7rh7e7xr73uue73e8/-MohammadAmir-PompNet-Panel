@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">POMP NET MOHAMMAD</title>
+<desc id="desc">Premium dark cosmic identity banner with luminous orbital emblem and vivid emerald, violet, amber and red accents.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080611"/><stop offset=".55" stop-color="#17102b"/><stop offset="1" stop-color="#090d18"/></linearGradient>
- <radialGradient id="planet"><stop stop-color="#d8b8ff"/><stop offset=".38" stop-color="#8744d6"/><stop offset="1" stop-color="#281447"/></radialGradient>
- <linearGradient id="line"><stop stop-color="#ff4d68"/><stop offset=".5" stop-color="#a56bff"/><stop offset="1" stop-color="#54d8e8"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05090D"/><stop offset=".48" stop-color="#11102A"/><stop offset="1" stop-color="#07151A"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7D77B"/><stop offset=".28" stop-color="#FF5C75"/><stop offset=".57" stop-color="#A879FF"/><stop offset=".82" stop-color="#4DE3C1"/><stop offset="1" stop-color="#F7D77B"/></linearGradient>
+ <radialGradient id="planet" cx=".28" cy=".2" r=".9"><stop stop-color="#E9FFF8"/><stop offset=".18" stop-color="#4DE3C1"/><stop offset=".52" stop-color="#3D3C91"/><stop offset="1" stop-color="#111323"/></radialGradient>
+ <linearGradient id="titleGlow"><stop stop-color="#FFF4C7"/><stop offset=".34" stop-color="#FF8291"/><stop offset=".68" stop-color="#C3A2FF"/><stop offset="1" stop-color="#70F3D2"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
-<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
-<g fill="none" stroke="#9e70d8" opacity=".18"><circle cx="930" cy="170" r="118"/><circle cx="930" cy="170" r="150"/><circle cx="930" cy="170" r="184"/></g>
-<g transform="translate(930 170) rotate(-23)" fill="none" stroke="url(#line)" filter="url(#glow)"><ellipse rx="190" ry="62" stroke-width="3"/><ellipse rx="154" ry="45" stroke-width="1.5" opacity=".65"/></g>
-<circle cx="930" cy="170" r="78" fill="url(#planet)" filter="url(#glow)"/>
-<path d="M860 163 Q930 115 1000 163 M867 192 Q930 222 993 192" fill="none" stroke="#e9d8ff" opacity=".3" stroke-width="4"/>
-<g fill="#fff" opacity=".8"><circle cx="110" cy="70" r="2"/><circle cx="230" cy="260" r="2"/><circle cx="500" cy="90" r="1.5"/><circle cx="700" cy="300" r="2"/><circle cx="1090" cy="70" r="2"/><circle cx="780" cy="60" r="1.5"/></g>
-<text x="72" y="115" fill="#caa5ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">THE PRIVATE NETWORK SIGNATURE</text>
-<text x="68" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="2">POMP NET</text>
-<text x="70" y="245" fill="#d9c4f6" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="5">MOHAMMAD</text>
-<path d="M72 278 H540" stroke="url(#line)" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
-<text x="72" y="316" fill="#b9a7ce" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">CONTROL  ·  CONNECT  ·  CREATE</text>
-<circle cx="1090" cy="285" r="5" fill="#ff536d"><animate attributeName="r" values="4;8;4" dur="1.2s" repeatCount="indefinite"/></circle>
+<rect width="1200" height="360" rx="30" fill="url(#bg)"/>
+<ellipse cx="930" cy="180" rx="245" ry="155" fill="#7955FF" opacity=".10" filter="url(#soft)"/>
+<ellipse cx="930" cy="180" rx="180" ry="120" fill="#36E6C0" opacity=".08" filter="url(#soft)"/>
+<g fill="none" stroke="#C7B4FF" opacity=".13"><circle cx="930" cy="180" r="118"/><circle cx="930" cy="180" r="154"/><circle cx="930" cy="180" r="192"/></g>
+<g transform="translate(930 180) rotate(-24)" fill="none" stroke="url(#metal)" filter="url(#glow)"><ellipse rx="204" ry="66" stroke-width="4"/><ellipse rx="170" ry="49" stroke-width="1.8" opacity=".7"/></g>
+<circle cx="930" cy="180" r="82" fill="url(#planet)" stroke="#DFFFF7" stroke-opacity=".65" stroke-width="2" filter="url(#glow)"/>
+<path d="M858 166 Q930 121 1002 166 M865 198 Q930 226 995 198" fill="none" stroke="#F3FFF9" opacity=".35" stroke-width="4"/>
+<g fill="#FFF"><circle cx="105" cy="68" r="2"/><circle cx="235" cy="268" r="2"/><circle cx="495" cy="78" r="1.7"/><circle cx="710" cy="300" r="2"/><circle cx="1095" cy="72" r="2"/><circle cx="780" cy="58" r="1.5"/><circle cx="620" cy="230" r="1.5"/></g>
+<text x="74" y="91" fill="#D6C7FF" font-family="Arial,sans-serif" font-size="17" letter-spacing="6">THE PRIVATE NETWORK SIGNATURE</text>
+<text x="68" y="174" fill="url(#titleGlow)" font-family="Arial,sans-serif" font-size="65" font-weight="900" letter-spacing="2">POMP NET</text>
+<text x="72" y="228" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="39" font-weight="800" letter-spacing="5">MOHAMMAD</text>
+<path d="M74 258 H565" stroke="url(#metal)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+<text x="74" y="298" fill="#B8C6D1" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">CONTROL  ·  CONNECT  ·  CREATE</text>
+<g transform="translate(1090 292)"><circle r="8" fill="#FF526D" filter="url(#glow)"/><circle r="15" fill="none" stroke="#FF526D" opacity=".7"><animate attributeName="r" values="10;22;10" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;0;.65" dur="2.2s" repeatCount="indefinite"/></circle></g>
 </svg>

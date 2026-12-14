@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<defs><linearGradient id="h" x1="0" x2="1"><stop stop-color="#ff4968"/><stop offset=".5" stop-color="#b66cff"/><stop offset="1" stop-color="#ff4968"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="120" rx="18" fill="#0b0913"/>
+<path d="M18 65 H330 L365 65 L392 35 L421 96 L454 18 L489 65 H620 L650 65 L676 49 L700 82 L724 65 H1182" fill="none" stroke="url(#h)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)" stroke-dasharray="1300" stroke-dashoffset="1300"><animate attributeName="stroke-dashoffset" values="1300;0;0" keyTimes="0;.65;1" dur="2.6s" repeatCount="indefinite"/></path>
+<text x="600" y="108" text-anchor="middle" fill="#bda4d7" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">POMP NET MOHAMMAD · LIVE VISUAL SIGNATURE</text>
+</svg>

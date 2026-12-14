@@ -1,48 +1,60 @@
 <div align="center">
 
-<img src="assets/pompnet-mohammad-logo.svg" width="220" alt="POMP NET MOHAMMAD — نشان اختصاصی">
+<img src="assets/pompnet-mohammad-logo.svg" width="150" alt="POMP NET MOHAMMAD emblem">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=27&duration=2300&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=64&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;NEXUS+CONTROL+DECK;PANEL+%26+SUBSCRIPTION+EXPERIENCE" alt="POMP NET MOHAMMAD animated headline">
+<img src="assets/pompnet-banner.svg" width="100%" alt="POMP NET MOHAMMAD cosmic animated banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2500&pause=700&color=E2C8FF&center=true&vCenter=true&width=1000&height=58&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF;_%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AE%D8%A7%D8%B5+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B4%D9%85%D8%A7;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%BE%D9%86%D9%84+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9;_%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C+POMP" alt="امضای فارسی متحرک POMP NET MOHAMMAD">
+<a href="https://t.me/pompnet">
+<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=23&duration=2600&pause=850&color=FFD166&center=true&vCenter=true&width=1000&height=66&lines=%D8%A8%D8%B1%D8%A7%DB%8C+%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA+%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1+%D9%88+%D8%A2%D8%AE%D8%B1%DB%8C%D9%86+%D8%A8%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C%E2%80%8C%D9%87%D8%A7;_%D8%A8%D9%87+%DA%A9%D8%A7%D9%86%D8%A7%D9%84+POMP+NET+%D8%A8%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C%D8%AF;_%D8%A2%D9%85%D9%88%D8%B2%D8%B4%E2%80%8C%D9%87%D8%A7+%D9%88+%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%DB%8C%D9%87%E2%80%8C%D9%87%D8%A7+%D8%B1%D8%A7+%D8%A7%D8%B2+%D8%AF%D8%B3%D8%AA+%D9%86%D8%AF%D9%87%DB%8C%D8%AF;_%D9%87%D9%85%D8%B1%D8%A7%D9%87+POMP+NET+%D8%A8%D9%85%D8%A7%D9%86%DB%8C%D8%AF" alt="پیام متحرک عضویت در کانال و دریافت اخبار POMP NET">
+</a>
+
+<p>
+<a href="https://t.me/pompnet"><img src="https://img.shields.io/badge/✦_JOIN_OUR_CHANNEL-POMP%20NET-FFB000?style=for-the-badge&logo=telegram&logoColor=101010" alt="Join POMP NET Telegram channel"></a>
+</p>
 
 <p><strong>قدرت ساخت، آزادی انتخاب، کنترل در دستان تو</strong></p>
 
 <p>
-  <img src="https://img.shields.io/badge/IDENTITY-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP NET MOHAMMAD">
-  <img src="https://img.shields.io/badge/EXPERIENCE-PERSIAN%20RTL-20BFA9?style=for-the-badge&labelColor=10091C" alt="Persian RTL">
-  <img src="https://img.shields.io/badge/CORE-REAL%20PANEL-7656FF?style=for-the-badge&labelColor=10091C" alt="Real panel core">
-  <img src="https://img.shields.io/badge/DEPLOY-DOCKER%20%2F%20RAILWAY-2496ED?style=for-the-badge&labelColor=10091C" alt="Docker and Railway">
+<img src="https://img.shields.io/badge/BRAND-POMP%20NET%20MOHAMMAD-9B5CFF?style=for-the-badge&labelColor=10091C" alt="POMP NET brand">
+</p>
+
+<p><strong>LIVE GITHUB METRICS · آمار زندهٔ مخزن</strong></p>
+<p>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel"><img src="https://img.shields.io/github/stars/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=STARS&color=E6B94A" alt="Live GitHub stars"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/forks"><img src="https://img.shields.io/github/forks/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=FORKS&color=8B70D6" alt="Live GitHub forks"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/watchers"><img src="https://img.shields.io/github/watchers/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=WATCHERS&color=20BFA9" alt="Live GitHub watchers"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/issues"><img src="https://img.shields.io/github/issues/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&logo=github&label=OPEN%20ISSUES&color=E58B45" alt="Live open issues"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/blob/main/LICENSE"><img src="https://img.shields.io/github/license/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&label=LICENSE" alt="Repository license"></a>
 </p>
 
 <p>
-  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=BUILD" alt="GitHub Actions build status"></a>
-  <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LATEST%20UPDATE" alt="Latest commit"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/docker-build.yml?branch=main&style=for-the-badge&label=DOCKER%20CI" alt="Live Docker CI status"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/commits/main"><img src="https://img.shields.io/github/last-commit/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/main?style=for-the-badge&label=LAST%20COMMIT" alt="Live last commit"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/m/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel?style=for-the-badge&label=COMMITS%2FMONTH" alt="Live monthly commit activity"></a>
 </p>
 
-<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_SUPPORT-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official Telegram support"></a>
-<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel"><img src="https://img.shields.io/badge/OPEN_SOURCE-POMP_REPOSITORY-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP repository"></a>
+<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_SUPPORT-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official support"></a>
 
-<img src="assets/pompnet-mohammad-showcase.svg" width="100%" alt="POMP NET MOHAMMAD — visual showcase">
+<img src="assets/pompnet-heartbeat.svg" width="100%" alt="Animated POMP NET heartbeat">
 
-<sub>پیش‌نمایش گرافیکی هویت محصول؛ داده‌های داخل تصویر نمونهٔ طراحی‌اند و وضعیت زندهٔ سرور را نشان نمی‌دهند.</sub>
+<sub>هویت متحرک و جلوهٔ بصری است؛ نشان‌دهندهٔ اتصال زنده یا سلامت واقعی سرور نیست.</sub>
 
-<br>
+<img src="assets/pompnet-divider.svg" width="100%" alt="Animated POMP divider">
 
 </div>
 
 <div dir="rtl">
 
-## 💜 به دنیای POMP NET MOHAMMAD خوش آمدی
+<h2><img src="assets/readme-headings/heading-01.svg" alt="💜 به دنیای POMP NET MOHAMMAD خوش آمدی"></h2>
 
-**POMP NET MOHAMMAD** یک تجربهٔ مدیریتی با هویت اختصاصی، رابط فارسی و طراحی فضایی است؛ جایی که ظاهر حرفه‌ای در کنار حفظ هسته و مسیرهای واقعی پنل قرار می‌گیرد.
+**POMP NET MOHAMMAD** تجربه‌ای اختصاصی برای مدیریت پنل و اشتراک است؛ با هویت فضایی، طراحی نئونی، رابط فارسی و تمرکز بر حفظ هسته و داده‌های واقعی.
 
 </div>
 
 > [!IMPORTANT]
 > **اصل توسعهٔ POMP NET:** ارتقای ظاهر و تجربهٔ کاربری بدون جایگزین‌کردن هسته، حذف کاربران، دست‌کاری UUIDها، پاک‌کردن inboundها یا آسیب‌زدن به دیتابیس. هر قابلیت عملیاتی باید به داده و منطق واقعی هسته متصل باشد.
 
-## ❤️ امضای زندهٔ POMP NET
+<h2><img src="assets/readme-headings/heading-02.svg" alt="❤️ امضای زندهٔ POMP NET"></h2>
 
 <div align="center">
 
@@ -69,7 +81,7 @@
 
 در README، صفحهٔ ورود، داشبورد و صفحهٔ اشتراک از هویت قرمزِ ضربان‌دار استفاده می‌شود. انیمیشن صرفاً جلوهٔ گرافیکی است و وضعیت آنلاین، سلامت سرور یا اتصال VPN را جعل نمی‌کند.
 
-## ◈ خوش آمدی به Control Deck
+<h2><img src="assets/readme-headings/heading-03.svg" alt="◈ خوش آمدی به Control Deck"></h2>
 
 > پنل را مثل یک محصول مستقل ببین: هستهٔ عملیاتی در مرکز، تجربهٔ کاربری در لایهٔ اختصاصی، و دسترسی اشتراک در یک مسیر روشن. این README نقشهٔ فنی همین ساختار است؛ نه فهرستی از قابلیت‌های فرضی.
 
@@ -82,7 +94,7 @@
 
 </div>
 
-## 🧭 راهنمای سریع
+<h2><img src="assets/readme-headings/heading-04.svg" alt="🧭 راهنمای سریع"></h2>
 
 | بخش | دسترسی |
 |---|---|
@@ -96,13 +108,23 @@
 | وضعیت تست | [چک‌لیست تست](#test-status) |
 | ارتباط | [پشتیبانی](#support-contact) |
 
-## ✦ نمای کلی محصول
+<div align="center">
+
+<img src="assets/pompnet-divider.svg" width="100%" alt="POMP NET animated divider">
+
+**انتخاب مسیر:**
+
+[📘 آموزش پنل](#pompnet-user-guide) · [🚀 Deploy با Railway](#railway-deploy) · [🖥️ Deploy روی VPS](#pompnet-vps-deploy) · [🛡️ امنیت و پایداری](#data-security)
+
+</div>
+
+<h2><img src="assets/readme-headings/heading-05.svg" alt="✦ نمای کلی محصول"></h2>
 
 <div align="center">
 
-| 🖤 CORE | 💜 IDENTITY | 🔵 ACCESS |
+| 🟩 CORE | 🟨 IDENTITY | 🟪 ACCESS |
 |:---:|:---:|:---:|
-| حفظ هستهٔ اصلی | برند POMP NET | اشتراک کاربر |
+| حفظ هستهٔ اصلی | زمردی و طلایی POMP NET | اشتراک کاربر |
 | مسیرهای اصلی پنل | رابط فارسی و RTL | لینک شخصی UUID |
 | داده‌های موجود | تم نئونی اختصاصی | QR و کپی کانفیگ |
 
@@ -113,13 +135,13 @@
 
 <a name="about-project"></a>
 
-## ✦ دربارهٔ پروژه
+<h2><img src="assets/readme-headings/heading-06.svg" alt="✦ دربارهٔ پروژه"></h2>
 
 **🚀 POMP NET MOHAMMAD** لایهٔ اجرایی و برندینگ اختصاصی روی نسخهٔ مشخصی از هستهٔ پنل است. هدف پروژه، ارائهٔ تجربه‌ای یکپارچه برای ورود مدیر، مدیریت پنل، مشاهدهٔ اشتراک و دسترسی به کانفیگ‌ها با ظاهر فارسی، واکنش‌گرا و هویت بصری POMP NET است.
 
 > **اصل مهم پروژه:** ظاهر و تجربهٔ کاربری ارتقا پیدا می‌کند؛ اما مسیرهای اصلی، داده‌های کاربران، منطق هسته و اشتراک‌ها نباید با یک تغییر ظاهری جایگزین یا پاک شوند.
 
-## ✨ تجربهٔ اختصاصی POMP NET
+<h2><img src="assets/readme-headings/heading-07.svg" alt="✨ تجربهٔ اختصاصی POMP NET"></h2>
 
 - **ورود سینمایی:** نمایش کوتاه لوگوی PN و محو نرم به صفحهٔ اصلی؛ بدون تغییر مسیر احراز هویت.
 - **هویت فضایی:** مدارهای متحرک، سیارهٔ نورانی و پس‌زمینهٔ ستاره‌ای؛ افکت‌ها صرفاً بصری‌اند و آمار اتصال جعلی تولید نمی‌کنند.
@@ -129,7 +151,7 @@
 
 > این موارد در سورس طراحی شده‌اند؛ فعال‌شدن روی دامنهٔ عمومی منوط به Build موفق، استقرار Railway و تست مسیرهای واقعی است.
 
-## ✨ قابلیت‌ها و وضعیت فعلی
+<h2><img src="assets/readme-headings/heading-08.svg" alt="✨ قابلیت‌ها و وضعیت فعلی"></h2>
 
 > **راهنمای خواندن وضعیت:** «موجود» یعنی مسیر/وصله در سورس این مخزن تعریف شده است؛ «عملیاتی» فقط پس از استقرار و تست روی سرویس واقعی قابل تأیید است. هیچ Badge یا تصویر نمایشی به‌تنهایی وضعیت زندهٔ سرویس را اثبات نمی‌کند.
 
@@ -150,7 +172,7 @@
 
 <a name="important-routes"></a>
 
-## 🧭 مسیرهای مهم
+<h2><img src="assets/readme-headings/heading-09.svg" alt="🧭 مسیرهای مهم"></h2>
 
 | مسیر | کاربرد |
 |---|---|
@@ -165,7 +187,7 @@
 
 <a name="real-subscription"></a>
 
-## 🔗 لینک اشتراک واقعی هر کاربر
+<h2><img src="assets/readme-headings/heading-10.svg" alt="🔗 لینک اشتراک واقعی هر کاربر"></h2>
 
 مسیر اشتراک در خود برنامه پیاده‌سازی شده و به‌صورت پویا برای هر کاربر از UUID همان حساب ساخته می‌شود:
 
@@ -182,7 +204,7 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="pompnet-pass"></a>
 
-## 💎 صفحهٔ اشتراک POMPNET PASS
+<h2><img src="assets/readme-headings/heading-11.svg" alt="💎 صفحهٔ اشتراک POMPNET PASS"></h2>
 
 صفحهٔ اختصاصی اشتراک، از همان رکورد کاربر و همان سازندهٔ کانفیگ هسته استفاده می‌کند؛ صفحهٔ جداگانهٔ نمایشی با اطلاعات ساختگی نیست.
 
@@ -205,13 +227,13 @@ https://<دامنه-فعال-پنل>/sub/<UUID-واقعی-کاربر>
 
 <a name="architecture"></a>
 
-## 🧬 معماری POMP NET
+<h2><img src="assets/readme-headings/heading-12.svg" alt="🧬 معماری POMP NET"></h2>
 
 POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملیاتی و مسیرهای واقعی برنامه حفظ می‌شوند و لایهٔ برند، ورود، داشبورد و صفحهٔ اشتراک در همین مخزن توسعه پیدا می‌کند. تغییرات ظاهری نباید UUID، کاربران، دیتابیس، inboundها یا منطق احراز هویت را بازنویسی کنند.
 
 این پروژه به‌جای فهرست‌کردن نام پروژه‌های دیگر، روی قابلیت‌هایی تمرکز می‌کند که در همین مخزن قابل بررسی و آزمایش‌اند. هر توسعهٔ هسته‌ای فقط با بررسی سازگاری API، مدل داده، وابستگی‌ها و مجوزها و سپس اجرای تست رگرسیون پذیرفته می‌شود.
 
-## 🧬 تجربهٔ محصول در یک نگاه
+<h2><img src="assets/readme-headings/heading-13.svg" alt="🧬 تجربهٔ محصول در یک نگاه"></h2>
 
 | تجربه | مسیر | منبع داده |
 |---|---|---|
@@ -223,32 +245,46 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 **قانون طلایی:** هیچ مقدار نمایشی نباید جای دادهٔ واقعی کاربر را بگیرد؛ اگر داده‌ای در هسته وجود نداشته باشد، باید شفاف نمایش داده شود، نه اینکه ساختگی تولید شود.
 
-## 🎨 هویت و برند
+<h2><img src="assets/readme-headings/heading-14.svg" alt="🎨 هویت و برند"></h2>
 
 - نام رسمی و یگانهٔ محصول: **POMP NET MOHAMMAD**
 - نشان اختصاصی: مونوگرام **PN** با سیاره و مدارهای نورانی
 - زبان رابط: فارسی و راست‌چین، با چیدمان واکنش‌گرا
-- سبک بصری: Obsidian Glass، نور فیروزه‌ای، نقره‌ای و هالهٔ فضایی
+- سبک بصری: Obsidian Glass با مشکی عمیق، زمردی، طلایی شامپاینی و بنفش سلطنتی؛ قرمز به‌عنوان تأکید محدود در گرادیان تیترها و امضای ضربان قلب
 - شعار: **قدرت ساخت، آزادی انتخاب، کنترل در دستان تو**
+- پالت رنگ زنده: Emerald `#36D6A0` · Champagne Gold `#D8B66A` · Royal Violet `#A78BFA` · Obsidian `#060907`.
+- تیترهای README با گرادیان متحرک طلایی، زمردی، بنفش و قرمز نمایش داده می‌شوند؛ همین هویت رنگی در صفحهٔ ورود، داشبورد و اشتراک پنل نیز در مرحلهٔ نهایی Build اعمال می‌شود.
+- حرکت‌های واقعی رابط: درخشش لوگو، شاین دکمه‌ها، هالهٔ کارت‌ها و مدار سیاره؛ با احترام به `prefers-reduced-motion`.
+- **اعمال در هستهٔ اجرایی:** وصلهٔ نهایی Build، پالت و تیترهای گرادیانی متحرک را در چهار قالب واقعی `LANDING_HTML`، `LOGIN_HTML`، `DASHBOARD_HTML` و `PUBLIC_SUB_HTML` داخل `main.py` تزریق می‌کند؛ CI نیز وجود تم نسخهٔ ۳ را در هر چهار صفحه بررسی می‌کند.
 - قانون برند: نام محصول یا لوگوی برند دیگری در رابط کاربری، صفحهٔ ورود، داشبورد، اشتراک و پیام‌های معرفی نمایش داده نمی‌شود.
 
 برند رابط کاربری و نام‌های نمایشی محصول متعلق به هویت POMP NET هستند. با این حال، فایل‌های LICENSE، NOTICE، اعلان‌های حق‌نشر و انتساب‌های الزامی اجزای بالادستی حذف یا مخفی نمی‌شوند؛ برند رابط کاربری جایگزین تعهدات مجوز نرم‌افزار نیست.
 
 <a name="railway-deploy"></a>
 
-## 🚀 استقرار روی Railway
+<h2><img src="assets/readme-headings/heading-15.svg" alt="🚀 استقرار روی Railway"></h2>
 
-### ۱. اتصال مخزن
+<div align="center">
+
+<a href="https://railway.com/deploy?repo=https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel">
+<img src="https://railway.com/button.svg" width="280" alt="Deploy POMP NET MOHAMMAD on Railway">
+</a>
+
+**Deploy مستقیم از GitHub · سپس تنظیم Variables و Volume**
+
+</div>
+
+<h3><img src="assets/readme-headings/heading-16.svg" alt="۱. اتصال مخزن"></h3>
 مخزن را در Railway به‌عنوان سرویس Docker متصل کنید و شاخهٔ موردنظر را انتخاب کنید.
 
-### ۲. پورت برنامه
+<h3><img src="assets/readme-headings/heading-17.svg" alt="۲. پورت برنامه"></h3>
 - پورت داخلی پیش‌فرض برنامه: **8080**
 - پورت عمومی HTTPS: معمولاً **443** در لبهٔ Railway، پس از فعال‌سازی دامنه و TLS
 - مسیر اشتراک `/sub/{uuid}` از همان برنامه و دامنه استفاده می‌کند و پورت جداگانه‌ای در این مسیر تعریف نشده است.
 
 > پورت عمومی HTTPS برابر 443، به معنی پورت inbound یا پورت اختصاصی Xray نیست. پورت و transport هر کانفیگ باید از inbound واقعی خوانده شود.
 
-### ۳. Volume پایدار
+<h3><img src="assets/readme-headings/heading-18.svg" alt="۳. Volume پایدار"></h3>
 یک Volume پایدار به مسیر زیر متصل کنید:
 
 ```text
@@ -257,7 +293,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 قبل از هر تغییر، Volume و داده‌های موجود را بررسی کنید. حذف یا ساخت مجدد Volume ممکن است اطلاعات پنل را از بین ببرد.
 
-### ۴. متغیرهای محیطی
+<h3><img src="assets/readme-headings/heading-19.svg" alt="۴. متغیرهای محیطی"></h3>
 
 | متغیر | توضیح |
 |---|---|
@@ -269,7 +305,7 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 **امنیت ورود:** مقدارهای پیش‌فرض موجود در Dockerfile برای استقرار عمومی امن نیستند. حتماً `ADMIN_USERNAME` و `ADMIN_PASSWORD` را در Railway Variables با مقدارهای قوی تنظیم کنید. رمز واقعی سرویس فعال را نمی‌توان از README یا سورس حدس زد.
 
-### ۵. بررسی پس از استقرار
+<h3><img src="assets/readme-headings/heading-20.svg" alt="۵. بررسی پس از استقرار"></h3>
 پس از Deploy این موارد را جداگانه بررسی کنید:
 
 1. Build و اجرای کانتینر
@@ -281,9 +317,196 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 7. اتصال واقعی هر پروتکل از شبکهٔ موردنظر
 8. باقی‌ماندن داده‌ها پس از Restart
 
+<a name="pompnet-user-guide"></a>
+
+<h2><img src="assets/readme-headings/heading-21.svg" alt="🎮 راهنمای استفاده از پنل | از ورود تا اتصال"></h2>
+
+این بخش مسیر معمول کار مدیر را توضیح می‌دهد. نام دقیق بعضی دکمه‌ها ممکن است با نسخهٔ هسته تفاوت جزئی داشته باشد؛ عملیات واقعی باید از داشبورد اصلی انجام شود، نه از صفحهٔ پیش‌نمایش.
+
+<h3><img src="assets/readme-headings/heading-22.svg" alt="۱) ورود مدیر"></h3>
+1. پس از Deploy موفق، دامنهٔ سرویس را با مسیر **/login** باز کنید.
+2. نام کاربری و رمز مدیر را وارد کنید؛ این دو مقدار باید در Variables سرویس تنظیم شده باشند.
+3. بعد از ورود، به **/dashboard** بروید.
+4. اگر ورود انجام نشد، مقدارهای **ADMIN_USERNAME** و **ADMIN_PASSWORD** و سپس Logs سرویس را بررسی کنید.
+
+<h3><img src="assets/readme-headings/heading-23.svg" alt="۲) ساخت و بررسی Inbound"></h3>
+1. در داشبورد اصلی به بخش Inbounds یا بخش متناظر در نسخهٔ هسته بروید.
+2. یک inbound مطابق پروتکل و transport پشتیبانی‌شدهٔ هسته بسازید.
+3. پورت، TLS/دامنه، مسیر و سایر پارامترها را با معماری شبکهٔ خود هماهنگ کنید.
+4. قبل از ساخت اشتراک برای کاربر، وضعیت inbound را ذخیره و از پنل بررسی کنید.
+5. پورت را در فایروال سرور و تنظیمات شبکه نیز بررسی کنید؛ ساخته‌شدن inbound به معنی دسترسی‌پذیری آن از اینترنت نیست.
+
+> پورت وب برنامه (پیش‌فرض 8080) با پورت inbound مربوط به Xray یکی نیست. دامنهٔ HTTPS پنل نیز به‌تنهایی یک پورت عمومی برای همهٔ پروتکل‌های VPN ایجاد نمی‌کند.
+
+<h3><img src="assets/readme-headings/heading-24.svg" alt="۳) ساخت کاربر و تعیین محدودیت‌ها"></h3>
+1. وارد بخش کاربران/Clients شوید.
+2. کاربر جدید بسازید و inbound موردنظر را به او اختصاص دهید.
+3. محدودیت حجم، تاریخ انقضا، تعداد اتصال یا سایر محدودیت‌های موجود در هسته را تنظیم کنید.
+4. تغییرات را ذخیره کنید و مطمئن شوید کاربر در فهرست پنل دیده می‌شود.
+5. برای آزمایش، ابتدا از یک حساب آزمایشی با حجم و زمان محدود استفاده کنید.
+
+<h3><img src="assets/readme-headings/heading-25.svg" alt="۴) تحویل اشتراک به کاربر"></h3>
+- مسیر اشتراک اصلی: **/sub/{uuid}**
+- صفحهٔ اختصاصی POMPNET PASS: **/pass/{uid}**
+- مسیر سازگاری اطلاعات: **/info/{uid}**
+
+UUID یا شناسه باید از همان کاربر واقعی در پنل گرفته شود. لینک اشتراک مانند رمز عبور محرمانه است؛ آن را در README، Issue عمومی یا گروه عمومی قرار ندهید.
+
+<h3><img src="assets/readme-headings/heading-26.svg" alt="۵) افزودن به V2RayNG و کلاینت‌های سازگار"></h3>
+1. از صفحهٔ اشتراک همان کاربر، لینک یا QR واقعی را دریافت کنید.
+2. در V2RayNG گزینهٔ افزودن از Clipboard یا اسکن QR را انتخاب کنید.
+3. پس از واردشدن کانفیگ، نام، آدرس سرور، پورت و نوع پروتکل را با inbound پنل مقایسه کنید.
+4. اتصال را با شبکهٔ دیگری نیز آزمایش کنید تا مشکل DNS، فایروال یا محدودیت اپراتور مشخص شود.
+5. اگر اشتراک باز می‌شود ولی اتصال برقرار نمی‌شود، وضعیت inbound، Xray، TLS، transport و دسترسی پورت را جداگانه بررسی کنید.
+
+<h3><img src="assets/readme-headings/heading-27.svg" alt="۶) تفاوت صفحات مدیریتی"></h3>
+
+| مسیر | کاربرد | نکته |
+|---|---|---|
+| **/login** | ورود مدیر | ورود واقعی هسته |
+| **/dashboard** | مدیریت اصلی | محل انجام عملیات |
+| **/pompnet-preview** | پیش‌نمایش فقط‌خواندنی | برای ساخت/حذف کاربر نیست |
+| **/sub/{uuid}** | اشتراک کاربر | UUID واقعی لازم دارد |
+| **/pass/{uid}** | کارت اختصاصی اشتراک | دادهٔ همان کاربر |
+| **/health** | سلامت فرایند وب | سلامت VPN را تضمین نمی‌کند |
+
+<img src="assets/pompnet-divider.svg" width="100%" alt="POMP NET animated divider">
+
+<a name="pompnet-vps-deploy"></a>
+
+<h2><img src="assets/readme-headings/heading-28.svg" alt="🖥️ Deploy روی VPS شخصی با Docker"></h2>
+
+این مسیر برای سروری است که Ubuntu/Debian و Docker روی آن نصب شده است. مخزن با Dockerfile ساخته می‌شود؛ نیازی به اجرای دستی فایل Python یا نصب تک‌تک وابستگی‌ها روی میزبان نیست.
+
+<h3><img src="assets/readme-headings/heading-29.svg" alt="پیش‌نیازها"></h3>
+- VPS با دسترسی SSH و فضای کافی برای ایمیج و داده‌ها
+- Docker Engine و Git
+- دامنه و TLS/HTTPS برای استفادهٔ عمومی و امن
+- پشتیبان از داده‌های قبلی، اگر از قبل پنل یا Volume دارید
+
+<h3><img src="assets/readme-headings/heading-30.svg" alt="مرحلهٔ ۱ — دریافت پروژه"></h3>
+
+~~~bash
+git clone https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel.git
+cd -- -MohammadAmir-PompNet-Panel
+~~~
+
+<h3><img src="assets/readme-headings/heading-31.svg" alt="مرحلهٔ ۲ — ساخت ایمیج"></h3>
+
+~~~bash
+docker build -t pompnet-mohammad:latest .
+~~~
+
+<h3><img src="assets/readme-headings/heading-32.svg" alt="مرحلهٔ ۳ — ساخت فضای پایدار"></h3>
+
+~~~bash
+docker volume create pompnet-data
+~~~
+
+<h3><img src="assets/readme-headings/heading-33.svg" alt="مرحلهٔ ۴ — اجرای کانتینر"></h3>
+
+قبل از اجرا، مقدارهای نمونهٔ زیر را با نام کاربری و یک رمز قوی و یکتا عوض کنید. رمز واقعی خود را در README یا مخزن عمومی ننویسید.
+
+~~~bash
+docker run -d \
+  --name pompnet-mohammad \
+  --restart unless-stopped \
+  -p 8080:8080 \
+  -e PORT=8080 \
+  -e DATA_DIR=/data \
+  -e ADMIN_USERNAME='CHANGE_ME_ADMIN' \
+  -e ADMIN_PASSWORD='CHANGE_ME_WITH_A_LONG_RANDOM_PASSWORD' \
+  -v pompnet-data:/data \
+  pompnet-mohammad:latest
+~~~
+
+سپس لاگ برنامه را ببینید:
+
+~~~bash
+docker logs --tail 100 pompnet-mohammad
+~~~
+
+و از روی خود سرور پاسخ سلامت را بررسی کنید:
+
+~~~bash
+curl -i http://127.0.0.1:8080/health
+~~~
+
+پاسخ سالم باید HTTP موفق و وضعیت **healthy** داشته باشد. این فقط سلامت برنامهٔ وب را نشان می‌دهد، نه اتصال بیرونی VPN.
+
+<h3><img src="assets/readme-headings/heading-34.svg" alt="مرحلهٔ ۵ — دامنه و HTTPS"></h3>
+
+پورت 8080 را مستقیماً به‌عنوان جایگزین HTTPS عمومی در نظر نگیرید. برای استفادهٔ عمومی، دامنه را به سرور متصل کنید و با Reverse Proxy مانند Caddy یا Nginx گواهی TLS معتبر بگیرید. سپس پنل را از طریق HTTPS باز کنید و WebSocket/Upgrade را در Reverse Proxy مسدود نکنید.
+
+<h3><img src="assets/readme-headings/heading-35.svg" alt="فرمان‌های نگهداری"></h3>
+
+| کار | فرمان |
+|---|---|
+| مشاهدهٔ لاگ | **docker logs -f pompnet-mohammad** |
+| راه‌اندازی مجدد | **docker restart pompnet-mohammad** |
+| توقف | **docker stop pompnet-mohammad** |
+| وضعیت کانتینر | **docker ps --filter name=pompnet-mohammad** |
+
+برای به‌روزرسانی، ابتدا از Volume نسخهٔ پشتیبان بگیرید، سپس کد جدید را دریافت و ایمیج را دوباره بسازید. کانتینر را با همان Volume قبلی اجرا کنید؛ Volume را حذف نکنید.
+
+> **هشدار حفظ داده:** حذف کانتینر با حذف Volume یکسان نیست. اطلاعات پایدار در Volume با نام **pompnet-data** نگهداری می‌شود؛ حذف Volume یا ساخت Volume تازه می‌تواند باعث از دست‌رفتن داده‌ها یا نمایش دیتابیس خالی شود.
+
+<a name="pompnet-env-reference"></a>
+
+<h2><img src="assets/readme-headings/heading-36.svg" alt="⚙️ مرجع متغیرهای محیطی"></h2>
+
+| متغیر | مقدار/کاربرد | وضعیت |
+|---|---|---|
+| **PORT** | پورت وب؛ پیش‌فرض 8080 | اصلی |
+| **DATA_DIR** | مسیر داده؛ در کانتینر **/data** | اصلی |
+| **ADMIN_USERNAME** | نام مدیر | تنظیم امن پیش از انتشار |
+| **ADMIN_PASSWORD** | رمز مدیر | تنظیم امن پیش از انتشار |
+| **POMPNET_STATUS_TOKEN** | توکن محرمانه برای API وضعیت Xray | اختیاری؛ برای API وضعیت |
+| **POMPNET_XRAY_PORT** | پورت محلی Xray؛ پیش‌فرض 10000 | پیشرفته |
+| **POMPNET_ALLOWED_HOSTS** | فهرست Hostهای مجاز، جداشده با کاما | اختیاری |
+| **POMPNET_MAX_WS_CONNECTIONS** | سقف WebSocket هم‌زمان؛ پیش‌فرض 256 | پیشرفته |
+| **POMPNET_WS_HANDSHAKE_LIMIT** | سقف handshake در بازهٔ زمانی | پیشرفته |
+| **POMPNET_WS_HANDSHAKE_WINDOW** | طول بازهٔ محدودیت بر حسب ثانیه | پیشرفته |
+| **POMPNET_HSTS** | فعال‌سازی HSTS با مقدار **1** | فقط پشت HTTPS معتبر |
+
+**APIهای بررسی:**
+- **GET /health** — بررسی فرایند وب، بدون نیاز به ورود.
+- **GET /api/pompnet/security** — اطلاعات وضعیت لایهٔ امنیت.
+- **GET /api/pompnet/xray** — وضعیت Xray؛ فقط با Header به نام **X-Pompnet-Token** و مقدار برابر با **POMPNET_STATUS_TOKEN**.
+
+توکن وضعیت را در مرورگر عمومی، لینک، اسکرین‌شات یا کد فرانت‌اند قرار ندهید.
+
+<a name="pompnet-release-check"></a>
+
+<h2><img src="assets/readme-headings/heading-37.svg" alt="🧪 چک‌لیست انتشار و عیب‌یابی سریع"></h2>
+
+<h3><img src="assets/readme-headings/heading-38.svg" alt="ترتیب تست انتشار"></h3>
+1. **Build:** ساخت Docker image بدون خطا.
+2. **Boot:** کانتینر بدون Crash بالا بیاید.
+3. **Health:** مسیر **/health** پاسخ سالم بدهد.
+4. **Login:** ورود مدیر با رمز تنظیم‌شده انجام شود.
+5. **Dashboard:** صفحهٔ اصلی و عملیات پایه باز شوند.
+6. **Persistence:** پس از Restart داده‌ها باقی بمانند.
+7. **Subscription:** لینک واقعی کاربر در مرورگر باز شود.
+8. **Client:** کانفیگ در کلاینت وارد و اتصال واقعی برقرار شود.
+9. **Network:** DNS، TLS، WebSocket و فایروال از شبکهٔ بیرونی بررسی شوند.
+
+<h3><img src="assets/readme-headings/heading-39.svg" alt="جدول عیب‌یابی"></h3>
+
+| نشانه | علت‌های محتمل | بررسی |
+|---|---|---|
+| Build شکست می‌خورد | دسترسی GitHub، دانلود وابستگی یا نسخهٔ Xray | Build Logs و اتصال خروجی سرور |
+| سرویس بالا نمی‌آید | متغیر PORT، خطای Python یا فایل داده | Deploy Logs و **docker logs** |
+| دامنه باز نمی‌شود | دامنه/TLS یا پورت مقصد | تنظیمات Networking و DNS |
+| ورود رد می‌شود | نام کاربری/رمز اشتباه یا متغیرهای تنظیم‌نشده | Variables و مسیر Login |
+| بعد از Restart داده نیست | Volume به **/data** متصل نیست یا Volume عوض شده | Mount Path و Volume قبلی |
+| اشتراک 404 می‌دهد | UUID اشتباه، کاربر حذف/غیرفعال یا لینک ناقص | UUID و وضعیت همان کاربر |
+| اشتراک باز است ولی VPN وصل نمی‌شود | inbound، Xray، پورت، TLS، transport یا فایروال | تست مستقل سرور و کلاینت |
+| GitHub Actions قرمز است | شکست یکی از تست‌های CI یا ناسازگاری سورس | بازکردن همان Run و خواندن اولین خطا |
+
 <a name="data-security"></a>
 
-## 🔐 حفظ داده و امنیت
+<h2><img src="assets/readme-headings/heading-40.svg" alt="🔐 حفظ داده و امنیت"></h2>
 
 - هسته و مسیرهای اصلی را با یک صفحهٔ نمایشی جایگزین نکنید.
 - Volume فعلی را بدون تهیهٔ نسخهٔ پشتیبان حذف نکنید.
@@ -294,24 +517,66 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 <a name="test-status"></a>
 
-## 🧪 وضعیت تست
+<h2><img src="assets/readme-headings/heading-41.svg" alt="🧪 وضعیت تست و آخرین بررسی ثبت‌شده"></h2>
 
-وضعیت لحظه‌ای Build و بررسی‌های خودکار را از صفحهٔ زیر ببینید:
+با هر Push به شاخهٔ **main** یا بازشدن Pull Request به **main**، Workflow تعریف‌شده در مخزن اجرا می‌شود. وضعیت لحظه‌ای Build و بررسی‌های خودکار را از صفحهٔ زیر ببینید:
 
-[مشاهده GitHub Actions](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
+[مشاهده همهٔ اجراهای GitHub Actions](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions)
 
-چک‌لیست انتشار:
+<h3><img src="assets/readme-headings/heading-42.svg" alt="🟢 آخرین اجرای تأییدشده در این مستندات"></h3>
 
-- [ ] Build ایمیج Docker موفق
-- [ ] اجرای کانتینر و پاسخ `/health`
-- [ ] ورود موفق به داشبورد اصلی
-- [ ] ساخت کاربر آزمایشی
-- [ ] دریافت اشتراک واقعی
-- [ ] تست QR و افزودن در کلاینت
-- [ ] تست اتصال واقعی هر inbound و پروتکل
-- [ ] تأیید ماندگاری داده پس از Restart
+در اجرای **#168** از Workflow با نام **POMP NET MOHAMMAD — Build and Runtime Verification**، نتیجهٔ Job با وضعیت `SUCCESS` ثبت شده است.
 
-## 🧰 نقشهٔ فایل‌های کلیدی
+[مشاهده جزئیات اجرای #168 و مراحل آن](https://github.com/uxurx7rh7e7xr73uue73e8/-MohammadAmir-PompNet-Panel/actions/runs/49173236369)
+
+مواردی که این اجرای CI واقعاً بررسی کرده است:
+
+- ساخت ایمیج Docker بدون انتشار آن به Registry
+- اجرای کانتینر آزمایشی روی Runner گیت‌هاب
+- دریافت پاسخ موفق از `GET /health`
+- بازشدن مسیر `/pompnet-preview` و بررسی نشان READ ONLY
+- بازشدن صفحهٔ `/login` و بررسی متن و نشان برند
+- بررسی وجود مسیرهای `/sub/{uuid}`، `/info/{uid}` و `/pass/{uid}` در Routeهای برنامه
+- بررسی چند رشتهٔ برندینگ ربات و فایل اطلاعیه درون ایمیج
+
+**مرز این تست را دقیق بدانید:** این Workflow فرم ورود را با اطلاعات مدیر Submit نمی‌کند؛ فقط صفحهٔ ورود و برندینگ آن را بررسی می‌کند. مسیرهای اشتراک را نیز از نظر ثبت‌شدن Route بررسی می‌کند، نه با UUID یک کاربر واقعی. این اجرا تست اتصال VPN، تست بیرونی Xray، تست ماندگاری Volume پس از Restart یا Deploy روی دامنهٔ عمومی نیست.
+
+<h3><img src="assets/readme-headings/heading-43.svg" alt="🚧 وضعیت استقرار عمومی"></h3>
+
+در آخرین تلاش ثبت‌شده برای ایجاد پروژهٔ Railway، سرویس Railway پیام زیر را برگرداند:
+
+`Your trial has expired. Please select a plan to continue using Railway.`
+
+بنابراین ایجاد پروژه و Deploy عمومی از آن تلاش انجام نشد و در این مستندات هیچ URL عمومی فعال یا ورود موفق به پنل منتشرشده ادعا نمی‌شود. دکمهٔ Railway بالای README فقط میان‌بُر آغاز فرایند Deploy از مخزن است؛ نشان‌دهندهٔ Deploy موفق یا فعال‌بودن سرویس نیست. پس از فراهم‌شدن دسترسی Railway یا انتخاب میزبان دیگر، باید Build، دامنه، HTTPS، ورود، Volume و اشتراک‌ها روی سرویس منتشرشده جداگانه بررسی شوند.
+
+<h3><img src="assets/readme-headings/heading-44.svg" alt="🟡 وضعیت قابلیت‌ها"></h3>
+
+| بررسی | وضعیت فعلی |
+|---|---|
+| Docker Build در CI | 🟢 موفق در اجرای #168 |
+| اجرای کانتینر آزمایشی | 🟢 موفق در اجرای #168 |
+| `/health` در کانتینر آزمایشی | 🟢 پاسخ موفق در اجرای #168 |
+| صفحهٔ ورود و برندینگ HTML | 🟢 بررسی شده؛ ورود واقعی Submit نشده |
+| مسیرهای Subscription در برنامه | 🟢 وجود Routeها بررسی شده؛ UUID واقعی آزمایش نشده |
+| انیمیشن در مرورگرهای واقعی | 🟡 هنوز بررسی بصری نشده |
+| Deploy عمومی و دامنهٔ فعال | 🔴 تأیید نشده |
+| اتصال واقعی VPN از کلاینت | 🔴 آزمایش و تأیید نشده |
+| ماندگاری Volume پس از Restart | 🟡 در این اجرای CI آزمایش نشده |
+
+<h3><img src="assets/readme-headings/heading-45.svg" alt="چک‌لیست باقی‌مانده برای انتشار واقعی"></h3>
+
+- [ ] Deploy موفق روی میزبان و دریافت URL عمومی
+- [ ] اتصال دامنه و TLS/HTTPS معتبر
+- [ ] Submit واقعی فرم ورود و بازشدن داشبورد با رمز تنظیم‌شده
+- [ ] ساخت کاربر آزمایشی از داخل پنل
+- [ ] دریافت اشتراک با UUID واقعی همان کاربر
+- [ ] تست QR و افزودن کانفیگ در V2RayNG
+- [ ] تست اتصال واقعی هر inbound و پروتکل از شبکهٔ بیرونی
+- [ ] بررسی Volume و باقی‌ماندن داده پس از Restart
+- [ ] بررسی بصری انیمیشن‌ها و دکمهٔ تلگرام در مرورگر موبایل و دسکتاپ
+
+
+<h2><img src="assets/readme-headings/heading-46.svg" alt="🧰 نقشهٔ فایل‌های کلیدی"></h2>
 
 | فایل | نقش |
 |---|---|
@@ -321,9 +586,10 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 | `pompnet_brand.py` | وصله‌های برندینگ |
 | `pompnet_subscription_ui.py` | تغییرات رابط POMPNET PASS |
 | `pompnet_integrations_brand.py` | وصله‌های هویت و نام کانفیگ در ادغام‌ها |
+| `pompnet_premium_finish.py` | اعمال نهایی تم رنگی و لینک‌های رسمی روی چهار صفحهٔ اصلی در زمان Build |
 | `README.md` | راهنمای پروژه |
 
-## 🛰️ مسیرهای توسعهٔ بعدی
+<h2><img src="assets/readme-headings/heading-47.svg" alt="🛰️ مسیرهای توسعهٔ بعدی"></h2>
 
 این موارد به‌عنوان مسیر توسعه ثبت می‌شوند و تا زمان پیاده‌سازی و تست، قابلیت فعال محسوب نمی‌شوند:
 
@@ -335,13 +601,27 @@ POMP NET یک تجربهٔ مدیریتی مستقل است: هستهٔ عملی
 
 <a name="support-contact"></a>
 
-## 🤝 پشتیبانی و ارتباط
+<h2><img src="assets/readme-headings/heading-48.svg" alt="🤝 پشتیبانی و ارتباط"></h2>
 
 <div align="center">
 
 **🚀 POMP NET MOHAMMAD**
 
-[کانال تلگرام](https://t.me/pompnet) · [گروه تلگرام](https://t.me/PompNett) · [پشتیبانی](https://t.me/NovaTunneli)
+### 📣 اطلاعیه‌ها و شبکه‌های رسمی POMP NET
+
+<div align="center">
+
+<a href="https://t.me/pompnet">📢 کانال اخبار و اطلاعیه‌ها</a> ·
+<a href="https://t.me/PompNett">👥 گروه تلگرام</a> ·
+<a href="https://t.me/Myporoxy18">🛰️ کانال پروکسی</a>
+
+<a href="https://chat.whatsapp.com/Fj15hGxZPjc4mvMdE3Fkbn?s=cl&p=a&iam=2">🟢 گروه واتساپ</a> ·
+<a href="https://www.instagram.com/mohammad_panel_pomp_net?knvt=MW9sZTNyNHMxcGQ3ag==">📸 اینستاگرام</a> ·
+<a href="https://youtube.com/@pompnetmohammad_m?si=M0M4RXEhIkfuOTfI">▶️ یوتیوب</a>
+
+<a href="https://t.me/NovaTunneli">🛟 پشتیبانی تلگرام @NovaTunneli</a>
+
+</div>
 
 [وب‌سایت رسمی](https://pomp-net.botpool.ai/) · [سازمان GitHub](https://github.com/uxurx7rh7e7xr73uue73e8)
 

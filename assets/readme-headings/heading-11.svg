@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="82" viewBox="0 0 1200 82" role="img" aria-labelledby="t d">
+<title id="t">💎 صفحهٔ اشتراک POMPNET PASS</title><desc id="d">POMP NET MOHAMMAD animated champagne gold, emerald, royal violet and heartbeat red gradient heading</desc>
+<defs>
+ <linearGradient id="pnFlow" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#D8B66A"><animate attributeName="stop-color" values="#D8B66A;#36D6A0;#A78BFA;#D8B66A" dur="8s" repeatCount="indefinite"/></stop>
+  <stop offset=".36" stop-color="#36D6A0"><animate attributeName="stop-color" values="#36D6A0;#A78BFA;#FF465C;#36D6A0" dur="8s" repeatCount="indefinite"/></stop>
+  <stop offset=".70" stop-color="#A78BFA"><animate attributeName="stop-color" values="#A78BFA;#D8B66A;#36D6A0;#A78BFA" dur="8s" repeatCount="indefinite"/></stop>
+  <stop offset="1" stop-color="#FF465C"><animate attributeName="stop-color" values="#FF465C;#D8B66A;#A78BFA;#FF465C" dur="8s" repeatCount="indefinite"/></stop>
+ </linearGradient>
+ <filter id="pnGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<text x="1160" y="52" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Vazirmatn,Noto Sans Arabic,Arial,sans-serif" font-size="32" font-weight="800" fill="url(#pnFlow)" filter="url(#pnGlow)" textLength="1100" lengthAdjust="spacingAndGlyphs">💎 صفحهٔ اشتراک POMPNET PASS</text>
+<path d="M24 72 H1176" stroke="url(#pnFlow)" stroke-width="2" opacity=".62" stroke-dasharray="80 24"><animate attributeName="stroke-dashoffset" values="104;0" dur="7s" repeatCount="indefinite"/></path>
+</svg>
